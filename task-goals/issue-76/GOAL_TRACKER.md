@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP3（WP2保留缺口）；requirements_revision: 1
+- 创建/更新：2026-11-30；阶段：WP4（WP2/3保留缺口）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -40,23 +40,24 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP0 | 原研究恢复 | 01 | PASS（读取） |
 | WP1 | 理论及同期政策证据 | 01/06 | PARTIAL |
 | WP2 | 1500—1815八案例及财政贸易补证 | 02 | PARTIAL（八案例、六财政窗口、四贸易锚点；支付和净收益未决） |
-| WP3 | 1815—1914相对国力与外交 | 03 | PARTIAL（588国家年、同期钢铁、6外交节点） |
-| WP4–5 | 两次大战与战间期关键决策 | 04 | NOT_RUN |
+| WP3 | 1815—1914相对国力与外交 | 03 | PARTIAL（588国家年、同期钢铁、6外交节点、海军财政与GDP锚点；有界补证结束） |
+| WP4–5 | 两次大战与战间期关键决策 | 04 | WP4 NEXT；WP5 NOT_RUN |
 | WP6–7 | 财政、贸易、工业、战略负担面板及复算 | 05 | NOT_RUN |
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | NOT_RUN |
 
 ## 4. 当前检查点
-2026-11-30 [WP3国力与外交](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-capability-and-diplomacy-20261130.md)，报告commit da1289b4f1e4d327616152ebe8c506b5ec91610e；[派生面板](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-cow-v6-relative-capability-1816-1913.csv) commit e5fd01239da5becc42f46d454e012ae857963ebf。COW v6公开镜像实际588行，1项军费缺失，其余6字段非负齐全（不等于逐条质量复核）；英国CINC 1816 33.66%、1913 11.27%，德国14.33%、美国21.99%；1911英国议会原表独立核实1910钢产量德卢/英2.25、美/英4.35。六个外交节点含1870中立、1901英美协定、1902英日、1904英法、1907英俄和1900德国海军备忘录。英美合作是单纯国力阈值反例；英法/英俄并非自动参战盟约。AC03 PARTIAL；D0推进原AC03、CONSISTENT与前次证据及合同相容。GDP、海军专属指标、全大陆HHI和官方COW原包校验未完成。
+2026-11-30 [WP3海军与GDP补证](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-naval-gdp-bridge-20261130.md)，commit ce769c49ea18b27a81ee79e6b151f8aaf68a09，blob f8075657afa1e801bff22148458d99c4327a2abd。实际转录德国22财政年海军支出、英国10财政年（9实支1估计），同期议会1911/12可比预算德/英59.31%、1908/09–1910/11新舰建设支出85.04%，人员预算比例1904/05 29.08%→1912/13 48.57%。Maddison 2001 OECD原书PDF p184/261截图核对1820/1870/1913 GDP锚点，1913德国/英1.057、美/英2.303，疆界不同不并入COW政体；不冒称MPD2023。1913丘吉尔议会陈述与Maurer 1992摘要支持有限克制与海军自主并存；Oxford学术摘要提出英方主动施加成本约束，正文不可读，非因果确认。AC03 PARTIAL；D0直接推进原目标，CONSISTENT：既有合同及证据相容。本轮有界补证结束，转WP4。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
-- COW v7官方ZIP网页不支持、本容器DNS失败；v6镜像尚无官方逐条校验，MPD官方原表未取，OWID CSV失败，第三方人均GDP无人口，故不拼接口径。AC03 PARTIAL；GDP与海军指标缺失不阻断同期外交档案；AC05完整序列尚缺。
+- COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和逐年联盟编码缺失，AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
 - 独立审查未运行：AC06/07；不宣布历史结论已成立。
 ## 6. 路径调整
 2026-11-30：由会话中的WP2候选计划转为独立Issue管理；不迁移原专题。
 2026-11-30 WP2-FISCAL：按已规定止损转WP3，实际支付缺口并非国力面板前置；不改变AC。
 2026-11-30 WP3-CAPABILITY：官方二进制访问失败，采用标记版本和blob的v6公开镜像及独立同期统计；不将其冒称官方v7，未降低GDP等未满足验收。
+2026-11-30 WP3-NAVAL-GDP：以同期议会海军数据及Maddison 2001原书建立补充锚点；不静默替换MPD2023或混合疆界。按预定止损转WP4，保留AC03缺口。
 ## 7. 下一步（唯一动态权威）
-WP3/AC03：一次有界补齐MPD 2023原表（GDP/人口及各国来源工作表、历史疆界审查）和1900—1913英德海军可比能力（舰艇分类、吨位/支出、时点）；交付实际国力指标或逐字段UNKNOWN及来源、独立核查COW官方版本。如原表下载仍阻断，不继续机械重试，保留缺口并转WP4/AC04的1914同期决策过程追踪；该行动不依赖完整GDP。优先因钢铁与综合国力已取得，但英国海上安全的特异威胁尚未量化。若官方v7可取，单独比较v6镜像差异，不静默替换版本。
+WP4/AC04：1914年英国参战决策过程追踪。冻结至少两个关键节点（7月危机英国调停、对法承诺及内阁分歧、比利时中立与参战）；逐节点核同期电报、内阁/议会史料和独立历史研究，分离决策当时意图、实际行动、后果及反事实（更早明确立场能否威慑或升级）。交付来源定位与H01/H02/H03/H06/H07裁决，明确无法识别的战争概率；不以参战后获利证明事前策划。优先于GDP或舰队局部补缺，因直接回答一战角色；不依赖完整AC03。若某档案不可读，保留缺口并核其他节点。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -66,5 +67,6 @@ WP3/AC03：一次有界补齐MPD 2023原表（GDP/人口及各国来源工作表
 | 2026-11-30 WP2-BASELINE | 八案例证据账、4个债务窗口重算，实际文件回读通过 | AC02 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp2-eight-case-evidence-20261130.md) | D0/CONSISTENT；缺支付及净收益，独立审查未运行 | 有界补证实际支付与财政贸易 |
 | 2026-11-30 WP2-FISCAL | 六财政窗口复算、北美贸易四锚点、支付证据分级 | AC02 PARTIAL/AC05探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp2-fiscal-trade-comparison-20261130.md) | D0/CONSISTENT；实际支付和净收益未决 | 转WP3 |
 | 2026-11-30 WP3-CAPABILITY | 588国家年派生面板、1911议会原表、6外交节点 | AC03 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-capability-and-diplomacy-20261130.md) | D0/CONSISTENT；GDP、海军、官方包缺 | 有界补证后WP4 |
+| 2026-11-30 WP3-NAVAL-GDP | 英德海军财政、人员、Maddison旧版锚点与有限军控证据 | AC03 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-naval-gdp-bridge-20261130.md) | D0/CONSISTENT；新版GDP及吨位等缺 | 转WP4 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC03:WP3-CAPABILITY-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7274898150；claim blob 2880bd78d0a8dfa498f99fe821e9cdb7222981d2；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；§1/3/4/5/6/7/9相容；AC03 PARTIAL。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC03:WP3-NAVAL-GDP-20261130; writer_owner: chatgpt-web-wp3-naval-gdp-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 62d5b8090291ae2109033b6f29f4225b3161ef29；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；前次WP3-CAPABILITY事件已回读、Writer已清理；PR未建；等待事件回读。
