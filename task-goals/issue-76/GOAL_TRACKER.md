@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP8（1914与1939关键决策定向补证结束，待独立审查）；requirements_revision: 1
+- 创建/更新：2026-11-30；阶段：WP8（两战外部金融地位定向补证，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -46,7 +46,7 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较、V1.0-stage阶段验收；独立审查NOT_RUN） |
 
 ## 4. 当前检查点
-2026-11-30 [1914德奥内部决策及英国信号](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1914-german-austrian-decisions-20261130.md) commit 67a1998208762b297426f8ea47a6e16d3a19d229，blob 8063f77f0e0acefe522520a06b5c668b8dc846e4；主稿blob 50bbb137b5731861960812cc51b48e84a0002d19，逐字回读。GHDI 7/5与7/10秘密电报及奥地利科学院7/7与7/19联合部长会议记录（印刷页142/148/151截图核验）；德奥早期接受风险及奥方主动谋求英国中立有直接同期证据，早于英主要后期警告；7/29–30英方Nos.87/89/98仅检索摘录、全文503/403，私人内阁及德方内部全集仍缺。1914敌手干预预期与1939伙伴替代选择对照；H01仍UNIDENTIFIED，H06/H07加强，早承诺阻战反事实未知。W4细化不重计34节点。PR #77基线708e9fbdfc3389b03fa2ba02cc2ed2325f3058fc结构CI PASS，review/comments均0，独立审查NOT_RUN。D0/CONSISTENT，AC04/06 PARTIAL，原Goal/AC、#20/#30不变。
+2026-11-30 [两战外部金融地位对照](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-external-position-war-comparison-20261130.md) commit 265ec513243485bdc9ba80d86e9bdbfd12fa3eb3、blob d27e79cc86a3377903c341626ed621c532d23a39；255条分口径CSV commit c9ba33cc655233e89ccb3ace59c91bd68203ff3c、21空值、主键唯一，主稿/字典逐字回读。1953 Fed报告T1/2/3/4/10原图及注（6页），1949 Hansard、1944 FRUS。1913–20私人海外投资估计下降7.5–20%；1938–45 BoE覆盖证券名义值−30.74%、美国分项−64.8%、净投资收益−44.57%；1938–46英镑负债6.22倍；1944英财政大臣已预期支付压力，预测与实际分列。T3 1936、T10 1913印刷分项加总异常标FAIL，不修造数据；储备定义及黄金价格断点隔离。非完整NIIP、净收益或独立因果。PR #77基线f3f0e08ce6ff328b6f08664bdd49e13c967ae3e9 review/comments 0，独立审查NOT_RUN。D0/CONSISTENT，AC05/06 PARTIAL，原合同与#20/#30不变。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和逐年联盟编码缺失，AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
@@ -55,7 +55,7 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 - WP5战中：1940年CAB65/13未读原件、部分论文403或摘要，英苏英美谈判全集及实际战后结果待交叉核验。租借双向估值非现金债务；统一外汇/海外资产序列缺失，影响AC04/05/06，不阻断WP6现有数据复算。
 - WP6：A28/A28a 1916/17范围一致性FAIL，未重取原Excel；BoE海外证券原PDF超大小限制未截图，底层资产表及同口径1815外储、海外净资产缺；1956即时IMF因果及债息独立挤出NOT_IDENTIFIED。原#20判决保留，不阻断WP7。
 - WP7：ICPSR原ZIP未取得，底层分类及作者代码NOT_RUN；发表数表复算PASS不等原始复现。按有界止损不再重复下载；完整跨世纪面板及净收益仍缺。
-- WP8：主报告与审查交接已形成，独立Agent/人工审查NOT_RUN；正式图谱编号待审核，未擅自注册；基线head 708e9fbd结构CI已PASS，本轮1914补证后的head CI待核；Codex Exec targets worker unavailable，独立评审未提交；无独立审查，不宣布结论成立或可合并。
+- WP8：主报告与审查交接已形成，独立Agent/人工审查NOT_RUN；正式图谱编号待审核，未擅自注册；基线head 708e9fbd结构CI已PASS，本轮外部金融地位补证后的head CI待核；Codex Exec targets worker unavailable，独立评审未提交；无独立审查，不宣布结论成立或可合并。
 ## 6. 路径调整
 2026-11-30：由会话中的WP2候选计划转为独立Issue管理；不迁移原专题。
 2026-11-30 WP2-FISCAL：按已规定止损转WP3，实际支付缺口并非国力面板前置；不改变AC。
@@ -74,8 +74,9 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 2026-11-30 WP8-1939-ALLIANCE：发现新可得同期外交文件，按阶段验收P2补I05/W02，保留独立评审阻断，非重新启动无界搜寻。
 2026-11-30 WP8-1939-MANDATE：定位具体档号及授权变化，补德国同期外交原文；两轮1939定向工作结束，原授权待新可得性，不再重复局部检索。
 2026-11-30 WP8-1914：新增德奥两电报及两会议记录，关键页图核验，比较两战有限承诺机制；停止同类局部重复检索。
+2026-11-30 WP8-EXTERNAL-POSITION：新增历史表图和同期估计，资产、收益及负债分开复算，隔离原表异常；不扩大原范围。
 ## 7. 下一步（唯一动态权威）
-WP8/AC05/06–07：优先核PR #77实际独立评审，按具体意见修订。若无评审，且出现能改变核心AC裁决的新可得证据，按阶段验收优先补同口径外部资产、负债、外汇与全球承诺，再补官方国力及联盟面板；1914/1939同类局部检索结束，仅在原件新可得时复核。无新证据或可行性变化不刷进度、不重复自审/拆窗/下载；原合同不变，不合并、不关闭。独立审查NOT_RUN至实际记录出现。
+WP8/AC03/06–07：优先核PR #77实际独立评审，按具体意见修订。若无评审且有新可得官方国力或联盟数据，定向补1815–1914面板以检验威胁及联盟切换；外部资产同类局部检索结束，原件新可得才复核。无新证据或可行性变化不刷进度、不重复自审/拆窗/下载；不改原合同、不合并、不关闭。独立审查NOT_RUN至实际记录出现。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -99,5 +100,6 @@ WP8/AC05/06–07：优先核PR #77实际独立评审，按具体意见修订。�
 | 2026-11-30 WP8-1939-ALLIANCE | 9份FRUS与德苏秘密议定书、1940有限转录补证 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1939-alliance-failure-primary-evidence-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或有新证据的英国原授权档案 |
 | 2026-11-30 WP8-1939-MANDATE | 英方授权档号与变化、Hansard及4份德国外交原文 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1939-negotiation-authority-and-german-alternative-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得1914内部档案 |
 | 2026-11-30 WP8-1914-CONTINENTAL | 两份外交电报、两份奥匈内部会议记录与两战对照 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1914-german-austrian-decisions-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得外部资产负债证据 |
+| 2026-11-30 WP8-EXTERNAL-POSITION | 255分口径记录、资产收益负债复算及1944预期 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-external-position-war-comparison-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得官方国力联盟数据 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-1914-CONTINENTAL-DECISIONS-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7278432052；claim blob a8b6778cda059731ba0f2873e2985e480bcdb7fd；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC04/06 PARTIAL；独立审查NOT_RUN。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-EXTERNAL-POSITION-20261130; writer_owner: chatgpt-web-wp8-external-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 4c296919064527e76dcc628c1129fe0e15b28bd5；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线f3f0e08ce6ff328b6f08664bdd49e13c967ae3e9；等待事件回读。
