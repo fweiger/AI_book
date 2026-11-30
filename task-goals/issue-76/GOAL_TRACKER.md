@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP8（联盟年度面板定向补证完成，待独立审查）；requirements_revision: 1
+- 创建/更新：2026-12-01；阶段：WP8（战间期联盟资源情景与融资桥补证完成，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
-- Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- Issue 最新读取：2026-12-01，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
+- D0（纠正前轮D2重复工业革命支线后，回到两战战略效果与联盟可用性AC04/05/06）；状态一致性：CONSISTENT（原合同与已回读证据相容；本轮同步待完成）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -46,12 +46,12 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较、V1.0-stage阶段验收；独立审查NOT_RUN） |
 
 ## 4. 当前检查点
-2026-11-30 [CF多模型文献线索试验](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-cf-multimodel-literature-pilot-20261130.md) commit 334fcb0ba38bb3069a24573342d967d0e74cd061，blob 181207b5b2b29af61d6e82489e085ee9cf95797c，逐字回读。用户授权A/B/C/D四方向，8种模型请求均exit=0，首轮1/4完整，总4/8完整正文；四次因length截断或空正文。实际返回模型别名、输出上限、neurons、书目核验及错误均记录；Warwick数据入口真实，是否与#30重复未核；Kennedy及Cairncross年份错误，Cairncross范围错配，Gordon论文未确认。CF仅文本推理，无浏览/文件/复现；本次是独立模型推理与线索试验，不是AC06/07独立学术审查，不修改H01–H07裁决。D0（响应用户授权的独立论证探索），CONSISTENT；整体PARTIAL、独立审查NOT_RUN。原Goal/AC及#20/#30不变。
+2026-12-01 [战间期联盟可用性与一战融资桥](https://github.com/fweiger/AI_book/blob/f3fd50216b4123634c43dc2e30cf829671c77ded/topics/uk-offshore-balancing/data/wp8-interwar-coalition-finance-20261201.md) commit f3fd50216b4123634c43dc2e30cf829671c77ded，blob 2f5dc1083e9e499e2e0cbee325b1f6258efdfa7d，逐字回读PASS。Harrison原表p3/p10与Rokoský p173图核，1938固定GDP情景A/B/C/D/E分别1.3315/1.2508/1.2023/0.9098/2.2066，非实际军力或战争胜率；3份FRUS同期外交报告；重新核源1917纽约账户685/1169=58.60%，1927回款41/170.5=24.05%，1938国防优先级与1939贷款上限、NASA与Postan航空生产/存量文本（两PDF截图超限）。前轮D2重复工业起源停止，直接继承#30与#76 V0.8；#20不变。原AC04/05/06 PARTIAL，独立审查NOT_RUN；D0/CONSISTENT，本轮写入事务待完成。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和官方/方向性联盟编码仍缺（本轮已生成镜像双边年度及98年汇总），AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
 - WP4：Blue Book原版全集、德奥原始内部决策档案及英国档案手稿未逐页核验，部分论文仅摘要/脚注或403；反事实战争概率UNKNOWN。影响AC04/06，不阻断战间期/二战。
-- WP5：战间期完整内阁/法德苏原档、1939谈判原件未逐份核查，部分论文仅摘要；英德相对战力及绥靖反事实净收益UNKNOWN，不阻断战中节点。
+- WP5：战间期完整内阁/法德苏原档、1939谈判原件未逐份核查，部分论文仅摘要；英德航空生产与部分存量已复核、固定联盟GDP情景完成；实际综合战力及绥靖反事实净收益UNKNOWN，不阻断战中节点。
 - WP5战中：1940年CAB65/13未读原件、部分论文403或摘要，英苏英美谈判全集及实际战后结果待交叉核验。租借双向估值非现金债务；统一外汇/海外资产序列缺失，影响AC04/05/06，不阻断WP6现有数据复算。
 - WP6：A28/A28a 1916/17范围一致性FAIL，未重取原Excel；BoE海外证券原PDF超大小限制未截图，底层资产表及同口径1815外储、海外净资产缺；1956即时IMF因果及债息独立挤出NOT_IDENTIFIED。原#20判决保留，不阻断WP7。
 - WP7：ICPSR原ZIP未取得，底层分类及作者代码NOT_RUN；发表数表复算PASS不等原始复现。按有界止损不再重复下载；完整跨世纪面板及净收益仍缺。
@@ -76,8 +76,9 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 2026-11-30 WP8-1914：新增德奥两电报及两会议记录，关键页图核验，比较两战有限承诺机制；停止同类局部重复检索。
 2026-11-30 WP8-EXTERNAL-POSITION：新增历史表图和同期估计，资产、收益及负债分开复算，隔离原表异常；不扩大原范围。
 2026-11-30 WP8-ALLIANCE-PANEL：官方ZIP不可读，明确版本镜像真实构造年度关系及网络计数，补AC03描述性缺口，区分条约义务与广义合作；停止同类下载排障。
+2026-12-01 WP8-COALITION：纠正此前工业革命前置条件重复调查，继承#30与#76 V0.8；复核未落库两战融资和战间国防证据，新增固定1938联盟资源情景。结束战间同类指标扩张，不改变原AC。
 ## 7. 下一步（唯一动态权威）
-WP8/AC06–07：优先核PR #77真实独立评审；若延续用户批准的CF试验，先查重Warwick数据与#30，仅对可改变AC的新增证据有界检索核实，以冻结同题来源包开展独立反证对照；不把裸文本推理冒称联网Agent。无独立评审、新证据或可行性变化则不刷进度、不重复推理或下载。不创建新服务、不改CF配置、不改变原合同、不合并、不关闭。独立审查NOT_RUN至真实记录出现。
+WP8/AC06–07：优先真实独立评审PR #77，使用现有证据包（含本轮固定联盟资源情景与融资桥）针对H02/H05/H06开展独立来源和反事实审查，验收为具有身份、具体claim、原文页/表、反例与判决的实际记录。无独立审查资源或新证据则保持PARTIAL，不重复扩张工业革命或战间期指标，不刷进度；不把模型裸文本当联网独立审核。不创建服务、不修改协议/原合同、不合并关闭。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -104,5 +105,6 @@ WP8/AC06–07：优先核PR #77真实独立评审；若延续用户批准的CF�
 | 2026-11-30 WP8-EXTERNAL-POSITION | 255分口径记录、资产收益负债复算及1944预期 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-external-position-war-comparison-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得官方国力联盟数据 |
 | 2026-11-30 WP8-ALLIANCE-PANEL | 490双边年度、98网络汇总及条约义务原文对照 | AC03/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-alliance-capability-panel-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 真实独立审查或新可得实质证据 |
 | 2026-11-30 WP8-CF-MULTIMODEL-PILOT | 8次真实模型推理、4完整正文、书目核验及错误隔离 | AC06/07 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-cf-multimodel-literature-pilot-20261130.md) | D0/CONSISTENT；独立学术审核NOT_RUN | 真实评审或可核新增证据 |
+| 2026-12-01 WP8-COALITION | 1938固定GDP联盟五情景、捷克经济损失及外交过程；1917/1927融资、1938/39国防和航空文本复核落库 | AC04/05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/f3fd50216b4123634c43dc2e30cf829671c77ded/topics/uk-offshore-balancing/data/wp8-interwar-coalition-finance-20261201.md) | D0；纠正此前D2重复研究，独立审核NOT_RUN | 独立审查 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-CF-MULTIMODEL-PILOT-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7283700467；claim blob 0ad42d9f04e926828ac6e681ed177a8145cea1d6；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC06/07 PARTIAL；独立学术审查NOT_RUN。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-COALITION-20261201; writer_owner: chatgpt-web-wp8-coalition-20261201; write_state: CLAIMED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-CF-MULTIMODEL-PILOT-20261130；上一事件 https://github.com/fweiger/AI_book/issues/76#issuecomment-7283700467；tracker_sha_before b7e65ed8fcde28004281434c77562b4c0e5518d1；PR基线 aefe61e2bead3546d326bd1f55f723ff3d2c9078；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮事件待发布。
