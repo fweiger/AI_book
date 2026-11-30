@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（联盟年度面板定向补证完成，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -105,4 +105,4 @@ WP8/AC06–07：优先核PR #77真实独立评审；若延续用户批准的CF�
 | 2026-11-30 WP8-ALLIANCE-PANEL | 490双边年度、98网络汇总及条约义务原文对照 | AC03/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-alliance-capability-panel-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 真实独立审查或新可得实质证据 |
 | 2026-11-30 WP8-CF-MULTIMODEL-PILOT | 8次真实模型推理、4完整正文、书目核验及错误隔离 | AC06/07 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-cf-multimodel-literature-pilot-20261130.md) | D0/CONSISTENT；独立学术审核NOT_RUN | 真实评审或可核新增证据 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-CF-MULTIMODEL-PILOT-20261130; writer_owner: chatgpt-web-wp8-cf-pilot-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 7d2c92e00500bf7a7c7500f61ac939640701dd49；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-CF-MULTIMODEL-PILOT-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7283700467；claim blob 0ad42d9f04e926828ac6e681ed177a8145cea1d6；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC06/07 PARTIAL；独立学术审查NOT_RUN。
