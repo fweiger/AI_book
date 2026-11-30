@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP8（V0.9战和财政比较，阶段验收与独立审查待做）；requirements_revision: 1
+- 创建/更新：2026-11-30；阶段：WP8（V1.0-stage阶段交接就绪，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -38,15 +38,15 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | 阶段 | 目标与交付 | AC | 状态 |
 |---|---|---|---|
 | WP0 | 原研究恢复 | 01 | PASS（读取） |
-| WP1 | 理论及同期政策证据 | 01/06 | PARTIAL |
+| WP1 | 理论及同期政策证据 | 01/06 | AC01定义层PASS；AC06 PARTIAL |
 | WP2 | 1500—1815八案例及财政贸易补证 | 02 | PARTIAL（八案例、六财政窗口、四贸易锚点；支付和净收益未决） |
 | WP3 | 1815—1914相对国力与外交 | 03 | PARTIAL（588国家年、同期钢铁、6外交节点、海军财政与GDP锚点；有界补证结束） |
 | WP4–5 | 两次大战与战间期关键决策 | 04 | PARTIAL（三时期节点数量达标：4+5+7；质量复核待做） |
 | WP6–7 | 财政、贸易、工业、战略负担面板及复算 | 05 | PARTIAL（WP6 148行；WP7 S07发表数表复算PASS、作者代码NOT_RUN） |
-| WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较；独立审查NOT_RUN） |
+| WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较、V1.0-stage阶段验收；独立审查NOT_RUN） |
 
 ## 4. 当前检查点
-2026-11-30 [WP8战和财政税基V0.9](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-war-peace-fiscal-tax-bridge-20261130.md) commit fbd5d57f0bdda1367790425f357fe6106ae6a469，blob 4dde1148c5e31a21ec87c4b7c0791c2aa28ad632；116年度表commit 3472c8bcc5fc88a9f620abadf5d313d425053f47、16汇总表48326471c8f83405ada1e25ac8b6ce255c3b697a，主稿blob cbc4c686f78ff7c1eabebd54af1871e4f951d066；逐字回读。既有十窗1703–1818，61战/55相对和平，贸易税完整113，贸易名义log增长4.245/1.764%、公债6.490/−0.099%、赤字年98.36/30.91%；95中央财政完整年赤字/GDP5.486/0.634%，收入8.454/8.210、支出13.939/8.844；边界及18世纪匹配样本方向一致。美国独立战争及战后税增长0.69→4.42，债增长6.94→0.41。战争成本早期即存在；税收增长非实际贸易/净收益/因果，税制物价趋势未控制。PR #77基线3b23cb3fd537fc305893cd29ec01af0cd4a5bb1d review及评论0，独立审查NOT_RUN。D0直接推进原H03/H04/H05，CONSISTENT，AC05/06/07 PARTIAL；原#30/#20不改。
+2026-11-30 [第一阶段验收V1.0-stage](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/STAGE_ACCEPTANCE_20261130.md) commit 69a576de99d50c7979278c0624422855196a376f，blob 122b563c2c91aff21670dd5a32b450f7061a9b1b；数据字典blob 626b3c36756f79279b6c1ef3f0e1be273ddb1d80，主稿blob 06712f4f34b530baf784249b348fc6c53e46c1dc，均逐字回读。按原AC实际回读12工作包、7 CSV及主报告/证据账/字典/图谱/交接；34事件唯一，H01–07/A–G齐，5跨期反例；补后三份财政比较CSV的字典与主稿入口。AC01定义层PASS，AC02–07 PARTIAL；原合同不变，未识别地理/工业因果、净收益与反转点。PR #77基线head ed94343582a288d3c3a588d1c96058620eed4a3f 结构CI PASS、review和评论0，独立审查NOT_RUN。阶段交接STAGE_HANDOFF_READY / AWAITING_INDEPENDENT_REVIEW，非任务完成。D0推进原AC验收，CONSISTENT；原#30/#20不改。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和逐年联盟编码缺失，AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
@@ -55,7 +55,7 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 - WP5战中：1940年CAB65/13未读原件、部分论文403或摘要，英苏英美谈判全集及实际战后结果待交叉核验。租借双向估值非现金债务；统一外汇/海外资产序列缺失，影响AC04/05/06，不阻断WP6现有数据复算。
 - WP6：A28/A28a 1916/17范围一致性FAIL，未重取原Excel；BoE海外证券原PDF超大小限制未截图，底层资产表及同口径1815外储、海外净资产缺；1956即时IMF因果及债息独立挤出NOT_IDENTIFIED。原#20判决保留，不阻断WP7。
 - WP7：ICPSR原ZIP未取得，底层分类及作者代码NOT_RUN；发表数表复算PASS不等原始复现。按有界止损不再重复下载；完整跨世纪面板及净收益仍缺。
-- WP8：主报告与审查交接已形成，独立Agent/人工审查NOT_RUN；正式图谱编号待审核，未擅自注册；旧head 3f2afe51结构CI已PASS，V0.9最新head CI待核；无独立审查，不宣布结论成立或可合并。
+- WP8：主报告与审查交接已形成，独立Agent/人工审查NOT_RUN；正式图谱编号待审核，未擅自注册；基线head ed943435结构CI已PASS，V1.0-stage更新后head CI待核；无独立审查，不宣布结论成立或可合并。
 ## 6. 路径调整
 2026-11-30：由会话中的WP2候选计划转为独立Issue管理；不迁移原专题。
 2026-11-30 WP2-FISCAL：按已规定止损转WP3，实际支付缺口并非国力面板前置；不改变AC。
@@ -70,8 +70,9 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 2026-11-30 WP8-ADVERSARIAL：反证自审修订目标/工具区分，新增1748附加案例，派生数据复核，保留独立审查NOT_RUN。
 2026-11-30 WP8-FIVE-COUNTRY：复用#30已存证据，新增两口径财政比较及产业转化反例，V0.8，不改变原任务。
 2026-11-30 WP8-WAR-PEACE：冻结十窗复算税基与财政负担，主稿V0.9，描述实算通过但净收益未识别；停止同类窗口拆分。
+2026-11-30 WP8-STAGE-ACCEPTANCE：完成原AC逐项阶段验收及数据字典补齐；独立审查仍NOT_RUN，阶段交接就绪，不再重复自审。
 ## 7. 下一步（唯一动态权威）
-WP8/AC01–07：优先检查PR #77真实独立审查并针对具体意见修订；如无，则逐条以原AC和实际WP2–8文件、数据、来源与PR证据作阶段验收矩阵，明确已满足子项、未满足子项、真正依赖与所需独立评审/新增资料的边际价值，形成阶段交接及明确退出门。不得继续同类窗口拆分、反复自审或无边界下载；不改原Goal/AC，不把阶段交接当原AC完成，不合并、不关闭。独立审查仍NOT_RUN直至实际证据出现。
+WP8/AC06–07：AWAITING_INDEPENDENT_REVIEW。恢复时先核PR #77实际独立Agent/人工评审；取得具体claim/source/复算/反例后按原AC执行对应修订。若无实际评审、新证据或可行性变化，不重复自审、拆窗或下载，不刷进度；如有实质证据可用，按阶段验收P2优先补两战事前内部档案、其次资产负债及外汇承诺、再国力联盟、S07原代码，不另立目标。不改变原Goal/AC，不合并、不关闭；独立审查NOT_RUN直至真实记录出现。阶段验收并非最终任务完成。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -91,5 +92,6 @@ WP8/AC01–07：优先检查PR #77真实独立审查并针对具体意见修订�
 | 2026-11-30 WP8-ADVERSARIAL | V0.7理论反证、1748案例、派生数据回读复算及旧head CI核验 | AC06/07 PARTIAL | [自审](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-adversarial-self-review-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或有限跨国对照 |
 | 2026-11-30 WP8-FIVE-COUNTRY | 63行五国财政比较、产业转化反例、V0.8 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-five-country-conversion-mechanisms-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或战和财政税基窗口对照 |
 | 2026-11-30 WP8-WAR-PEACE | 116年战和财政与贸易税、16汇总窗、V0.9 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-war-peace-fiscal-tax-bridge-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或原AC阶段验收交接 |
+| 2026-11-30 WP8-STAGE-ACCEPTANCE | 原AC逐项裁决、字典及数据入口补齐、V1.0-stage | AC01定义PASS/AC02–07 PARTIAL | [验收](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/STAGE_ACCEPTANCE_20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 待真实独立评审 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-WAR-PEACE-FISCAL-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7277810857；claim blob 6b18312a1a8602da901e76beea3e6de84fd380de；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC05/06/07 PARTIAL；独立审查NOT_RUN。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC01-07:WP8-STAGE-ACCEPTANCE-20261130; writer_owner: chatgpt-web-wp8-stage-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob bef55845ea48f18fa13faf1e496a3eb45d1dee3d；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线ed94343582a288d3c3a588d1c96058620eed4a3f；等待事件回读。
