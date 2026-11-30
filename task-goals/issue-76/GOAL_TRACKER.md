@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（V0.7反证自审，独立审查待做）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -88,4 +88,4 @@ WP8/AC06–07：优先检查PR #77独立评审并取得实际独立Agent/人工�
 | 2026-11-30 WP8-SYNTHESIS | 主报告V0.6、H01–H07/A–G、34节点、字典、图谱候选与审查交接；草稿PR #77 | AC06/07 PARTIAL | [PR #77](https://github.com/fweiger/AI_book/pull/77) | D0/CONSISTENT；独立审核NOT_RUN | 独立审查与针对性修订 |
 | 2026-11-30 WP8-ADVERSARIAL | V0.7理论反证、1748案例、派生数据回读复算及旧head CI核验 | AC06/07 PARTIAL | [自审](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-adversarial-self-review-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或有限跨国对照 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-ADVERSARIAL-REVIEW-20261130; writer_owner: chatgpt-web-wp8-adversarial-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob a09b7d2e3e558a393878cc58a4d282b986449754；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77审查基线head 3f2afe51fc6f0f42b90fd042bb7041055bdf37d0；前次事件已回读，等待本轮事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-ADVERSARIAL-REVIEW-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7277425377；claim blob 64b36d085aa4962bef324aaa1e0939cbd3676501；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC06/07 PARTIAL；独立审查NOT_RUN。
