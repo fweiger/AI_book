@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP6（WP2–5保留证据缺口）；requirements_revision: 1
+- 创建/更新：2026-11-30；阶段：WP7（WP2–6保留证据缺口）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -42,17 +42,18 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP2 | 1500—1815八案例及财政贸易补证 | 02 | PARTIAL（八案例、六财政窗口、四贸易锚点；支付和净收益未决） |
 | WP3 | 1815—1914相对国力与外交 | 03 | PARTIAL（588国家年、同期钢铁、6外交节点、海军财政与GDP锚点；有界补证结束） |
 | WP4–5 | 两次大战与战间期关键决策 | 04 | PARTIAL（三时期节点数量达标：4+5+7；质量复核待做） |
-| WP6–7 | 财政、贸易、工业、战略负担面板及复算 | 05 | WP6 NEXT；前期探索已有，WP7 NOT_RUN |
+| WP6–7 | 财政、贸易、工业、战略负担面板及复算 | 05 | WP6 PARTIAL（148行分口径锚点）；WP7 NEXT |
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | NOT_RUN |
 
 ## 4. 当前检查点
-2026-11-30 [WP5二战战中战略与自主性](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp5-wwii-autonomy-20261130.md)，commit 43bbd36a050efcf3725bbdd8e73d33329b1013a0，blob a699aa1a1144f99eae10ca84461bf4b4e933dc3e。六个新增节点（1940议和争论与美元资金、基地及美援、英苏互助、宪章与互助协定、雅尔塔波兰、法国占领区），17同期来源组（部分摘录）、8研究组（多摘要）。1940丘吉尔信直接证实外汇支付警告及大陆威胁判断；1942英苏条约共同媾和；英美第VII条减少歧视但罗斯福明确不要求预先废除帝国特惠；1945英国争取法国占领区及管制席位，反证自主性完全丧失。Winant 1945-12-14 FRUS d99估计美→英租借出口及服务>200亿美元、英→美逆向援助<50亿美元，粗略比值>4，非现金债务或全帝国账。AC04三时期节点数量4+5+7达标，1940内阁原档及多篇全文缺、独立核验未完成，仍PARTIAL；D0推进核心目标，CONSISTENT合同与证据相容。下一阶段验证跨时期资源及自主性成本。
+2026-11-30 [WP6财政外汇及自主性](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp6-fiscal-external-autonomy-20261130.md) commit 17b825c864350750141f06d34b64e245b93553d3，blob a5881fbea1914801f375648332d1d0f3280934e6；[148行数据](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp6-fiscal-external-anchors-20261130.csv) commit 1dcccf81f8c99b3f33818858b695604ffce699ab。1815–1850 36年历史债务率复算；1815 164.643%、1850 134.915%；PSND 1946/47 251.8%→1955/56 132.5%；A28a 1916/17比值>100%口径FAIL，保留标记，不作战争份额比较。1945末英镑负债£3.7bn/储备£620m=5.9677；1946余额£3.48bn不同范围；1945信贷$3.75bn与结算负债$0.65bn分列；1947希土援助退出原文、1956年11月外储$2244→1965m（−12.433%）、12月IMF已提561m/备用739m分列；1956经常账户盈余£209m。即时禁贷致停火未识别，债息独立挤出及帝国净收益反转点仍UNKNOWN。D0推进核心财政机制；CONSISTENT原合同及同步证据相容，AC05 PARTIAL，转WP7 S07复算。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和逐年联盟编码缺失，AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
 - WP4：Blue Book原版全集、德奥原始内部决策档案及英国档案手稿未逐页核验，部分论文仅摘要/脚注或403；反事实战争概率UNKNOWN。影响AC04/06，不阻断战间期/二战。
 - WP5：战间期完整内阁/法德苏原档、1939谈判原件未逐份核查，部分论文仅摘要；英德相对战力及绥靖反事实净收益UNKNOWN，不阻断战中节点。
 - WP5战中：1940年CAB65/13未读原件、部分论文403或摘要，英苏英美谈判全集及实际战后结果待交叉核验。租借双向估值非现金债务；统一外汇/海外资产序列缺失，影响AC04/05/06，不阻断WP6现有数据复算。
+- WP6：A28/A28a 1916/17范围一致性FAIL，未重取原Excel；BoE海外证券原PDF超大小限制未截图，底层资产表及同口径1815外储、海外净资产缺；1956即时IMF因果及债息独立挤出NOT_IDENTIFIED。原#20判决保留，不阻断WP7。
 - 独立审查未运行：AC06/07；不宣布历史结论已成立。
 ## 6. 路径调整
 2026-11-30：由会话中的WP2候选计划转为独立Issue管理；不迁移原专题。
@@ -62,8 +63,9 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 2026-11-30 WP4：四个1914决策节点初步形成，按合同继续WP5；不将一战史料研究称为AC04整体PASS，后续复核保留。
 2026-11-30 WP5-INTERWAR：按原AC先完成战间期政策证据与财政对照，下一步转战中战略及联盟资源依赖；不将参战入口单节点冒称二战子项完成。
 2026-11-30 WP5-WARTIME：完成六新增战中节点，保留原档/独立审查缺口；按原合同转WP6，避免反复局部补档。
+2026-11-30 WP6：完成分口径锚点与同期外汇机制；识别历史国防份额异常，保持原源文件不变；转WP7复算早期贸易税贡献。
 ## 7. 下一步（唯一动态权威）
-WP6/AC05：复用#20/#30实际债务、GDP、国防/财政与外汇、海外资产资料，形成1815、1913/18、1938/45、1947、1956同口径或明确分口径对照。核1940美元短缺、租借终止、1945贷款、1947希土援助退出、1956苏伊士外汇压力的同期机制链，区分债务存量、外币流动性、援助、实际支出。交付可复算锚点、出处及缺失，不能用债务单指标确认反转。优先于局部内阁档案排障，因为直接回答英国为何难以独立执行原战略。S07复算留WP7；不可访问数据留UNKNOWN，不阻断其他证据。
+WP7/AC05：S07 Dal Bó et al. 2025 JEH DOI 10.1017/S0022050725000117，开放复现包 DOI 10.3886/E203841V1。一次有界取得原始税收分类数据和代码，验证版本、样本及口径，实际复算国际贸易商品相关税收增长占海关税+消费税增长的贡献（约54%，不是政府总收入或殖民净利润）；如包无法取得则降级为论文公开表图数值复核，明确原代码NOT_RUN，不循环下载。优先该项因直接连接早期贸易财政正反馈与后期外汇约束、AC05明确要求S07复现；之后整合A–G证据矩阵及独立审查。既有海外资产、军费口径缺口不阻断。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -77,5 +79,6 @@ WP6/AC05：复用#20/#30实际债务、GDP、国防/财政与外汇、海外资�
 | 2026-11-30 WP4-1914-DECISIONS | 四决策节点、同期电报条约、三反事实及竞争解释 | AC04 PARTIAL/AC06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp4-1914-decision-process-20261130.md) | D0/CONSISTENT；原档及独立审核缺 | 转WP5 |
 | 2026-11-30 WP5-INTERWAR | 五战间期节点、二战入口、十年财政复算、竞争解释 | AC04 PARTIAL/AC05探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp5-interwar-strategic-reversal-20261130.md) | D0/CONSISTENT；原档及独立审核缺 | WP5战中决策 |
 | 2026-11-30 WP5-WARTIME | 六战中节点、条约及同期记录、双向租借估值锚、自主性维度 | AC04 PARTIAL/AC05–06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp5-wwii-autonomy-20261130.md) | D0/CONSISTENT；内阁原档及独立审核缺 | WP6财政与战略负担 |
+| 2026-11-30 WP6-FISCAL-EXTERNAL | 148行跨期分口径锚点，国防口径异常及外汇机制 | AC05 PARTIAL/AC06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp6-fiscal-external-autonomy-20261130.md) | D0/CONSISTENT；资产原表及独立因果缺 | WP7 S07复算 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04:WP5-WARTIME-AUTONOMY-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7275694600；claim blob 5b0dc80075cdcc7f826561d2812b4465c184c227；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；§1/3/4/5/6/7/9相容；AC04 PARTIAL，WP6待执行。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05:WP6-FISCAL-EXTERNAL-20261130; writer_owner: chatgpt-web-wp6-fiscal-external-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 143e1c064152d324917210e05d060604381ea536；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；前次WP5-WARTIME事件已回读、Writer已清理；PR未建；等待事件回读。
