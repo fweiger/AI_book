@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（V0.9战和财政比较，阶段验收与独立审查待做）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -92,4 +92,4 @@ WP8/AC01–07：优先检查PR #77真实独立审查并针对具体意见修订�
 | 2026-11-30 WP8-FIVE-COUNTRY | 63行五国财政比较、产业转化反例、V0.8 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-five-country-conversion-mechanisms-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或战和财政税基窗口对照 |
 | 2026-11-30 WP8-WAR-PEACE | 116年战和财政与贸易税、16汇总窗、V0.9 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-war-peace-fiscal-tax-bridge-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或原AC阶段验收交接 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-WAR-PEACE-FISCAL-20261130; writer_owner: chatgpt-web-wp8-war-peace-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 2c69e4826fd6b2c9054f41a2f5efe4925ca9eb12；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线3b23cb3fd537fc305893cd29ec01af0cd4a5bb1d；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-WAR-PEACE-FISCAL-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7277810857；claim blob 6b18312a1a8602da901e76beea3e6de84fd380de；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC05/06/07 PARTIAL；独立审查NOT_RUN。
