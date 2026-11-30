@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（两战外部金融地位定向补证，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -102,4 +102,4 @@ WP8/AC03/06–07：优先核PR #77实际独立评审，按具体意见修订。�
 | 2026-11-30 WP8-1914-CONTINENTAL | 两份外交电报、两份奥匈内部会议记录与两战对照 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1914-german-austrian-decisions-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得外部资产负债证据 |
 | 2026-11-30 WP8-EXTERNAL-POSITION | 255分口径记录、资产收益负债复算及1944预期 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-external-position-war-comparison-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得官方国力联盟数据 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-EXTERNAL-POSITION-20261130; writer_owner: chatgpt-web-wp8-external-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 4c296919064527e76dcc628c1129fe0e15b28bd5；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线f3f0e08ce6ff328b6f08664bdd49e13c967ae3e9；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05-06:WP8-EXTERNAL-POSITION-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7278772178；claim blob ead41b0d34d3c549fc4051a04155075969b7b863；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC05/06 PARTIAL；独立审查NOT_RUN。
