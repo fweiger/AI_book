@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP5（WP2/3/4保留缺口）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -72,4 +72,4 @@ WP5/AC04：战间期与二战的战略转向。先冻结1919巴黎和会、1935�
 | 2026-11-30 WP3-NAVAL-GDP | 英德海军财政、人员、Maddison旧版锚点与有限军控证据 | AC03 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-naval-gdp-bridge-20261130.md) | D0/CONSISTENT；新版GDP及吨位等缺 | 转WP4 |
 | 2026-11-30 WP4-1914-DECISIONS | 四决策节点、同期电报条约、三反事实及竞争解释 | AC04 PARTIAL/AC06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp4-1914-decision-process-20261130.md) | D0/CONSISTENT；原档及独立审核缺 | 转WP5 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04:WP4-1914-DECISIONS-20261130; writer_owner: chatgpt-web-wp4-1914-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob fc51de6f8be7d7d20471f0e22e6556fcb707caf1；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；前次WP3-NAVAL-GDP事件已回读、Writer已清理；PR未建；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04:WP4-1914-DECISIONS-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7275266084；claim blob 8970bc5541e192dcc290602126d03d0ae35740d7；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；§1/3/4/5/6/7/9相容；AC04 PARTIAL，WP5待执行。
