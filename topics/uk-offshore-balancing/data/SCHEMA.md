@@ -12,3 +12,6 @@ COW：year/cow_state/cow_code/historical_state为国家年主键及历史疆界�
 权力分布：同年同指标同疆界集份额及HHI，明确全集/子集和分母；不等敌对威胁。战争强度：参战状态与持续时长、真实资源损耗是不同量；本项目只有近似战和窗口与部分财政代理，未构建年度强度，不用战争次数或军费替代伤亡或战损。政策意图：事前可见同期记录与决策者表达，公开辩护、私人意图、后见解释分别分级；行动：条约、补贴拨款/实付、外交承诺、参战等可观察事实，结果另记。主动促战：需要战前主动破坏可行和平且无敌对霸权威胁的证据；利用既有冲突：冲突起源与介入后利益分离；维持多极和平：共同安排与调停证据、并检验其实际效果。战略自主性拆为融资支付、伙伴/退出选择、基地资源、制度议价及战后政治安排，不合成无权重指数。定义层PASS不代表每项测量已完成。
 
 - wp8-external-position-historical-anchors-20261130.csv：255条，主键source_table/period/measure，21空值，GBP_m/USD_m名义；T1名义投资范围1938断点，T2黄金价格1934及统计基础1945断点，T3/T10 1936/1913原表加总异常FAIL，T4经常账户1938分类断点，1952初值；FRUS1944D15预测与当时估计分列，HANSARD1949私人估计及流量分开。严禁跨表相减成NIIP；详见对应报告。
+
+- wp8-uk-alliance-capability-dyad-year-1816-1913.csv：490行，主键year/partner_code；any_coded_year_end及defense/neutrality/nonaggression/entente/asymmetric为年末COW无向义务0/1，alliance_ids以分号连接；*_during_year为年内任一有效区间；lag1_*为上年同国相对英国国力值，6行部分缺失。0非敌对、非无外交关系。
+- wp8-uk-alliance-network-summary-1816-1913.csv：98年唯一；uk_*_partners为全球镜像有效关系的不同伙伴数，义务重叠；strongest_continent4_code与cinc_ratio_uk为四大陆国子集最高CINC及对英比；uk_*_with_strongest为对应年末编码，germany_austria_defense及france_russia_defense为年末防御标志，非联盟动员实力。1816左删失、1913截止；原官方ZIP未核、年度生成规则见报告。
