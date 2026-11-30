@@ -35,6 +35,8 @@
 - [五国63条财政相对锚点](data/wp8-five-country-fiscal-relative-anchors-20261130.csv)
 - [116年战和年度表](data/wp8-war-peace-annual-1703-1818.csv)
 - [16组战和统计](data/wp8-war-peace-window-summary-20261130.csv)
+## 第二阶段定向补证
+[1939年英法苏联盟失败与英国拖延](data/wp8-1939-alliance-failure-primary-evidence-20261130.md)：FRUS d287提供8月8日美方同期报告英团被要求延长谈判至10月1日，d281/d284反映间接侵略条款与英方风险判断，波兰拒绝苏军通行、德苏秘密协议及各方归责提供竞争机制。强化英国主动拖延的证据，不证明英国蓄意促战；I05/W02细化，不重计历史节点。独立评审仍NOT_RUN。
 ## 第一阶段验收
 [AC01–07阶段验收及退出门](STAGE_ACCEPTANCE_20261130.md)：AC01定义层PASS、AC02–07 PARTIAL；阶段交接就绪，不等任务完成。独立评审NOT_RUN。优先核真实独立意见，不再重复同类窗口/自审。
 ## 当前判决
