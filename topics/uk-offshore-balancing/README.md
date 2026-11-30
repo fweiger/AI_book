@@ -1,5 +1,5 @@
 # 英国离岸均势战略：岛国、工业革命、两次世界大战与霸权转型（1500—1956）
-**研究草稿 V0.9｜2026-11-30｜[唯一规范 Issue #76](https://github.com/fweiger/AI_book/issues/76)｜L，DISCUSSION_ONLY / NEEDS_EVIDENCE**
+**研究草稿 V1.0-stage｜2026-11-30｜[唯一规范 Issue #76](https://github.com/fweiger/AI_book/issues/76)｜L，DISCUSSION_ONLY / NEEDS_EVIDENCE**
 关联而不替代 [#30 工业革命](https://github.com/fweiger/AI_book/issues/30)、[#20 霸权衰落](https://github.com/fweiger/AI_book/issues/20)。原合同不改，所有结论待独立审查。
 ## 研究发现
 1. 地理约束与战略意图：1907 Crowe备忘录[原文](https://policymemos.hks.harvard.edu/resource/memorandum-present-state-british-relations-france-and-germany)（本轮重新截图核第6、7页）明确把岛国、海外依赖、海权、国家独立及反对支配联系起来；这是一名官员的理论与政策辩护，而非1500–1956所有决策者的共同私下意图。英国寻求敌对霸权不出现，不等于偏好持续战争。
@@ -32,5 +32,10 @@
 - [COW 588国家年](data/wp3-cow-v6-relative-capability-1816-1913.csv)
 - [财政外汇148条锚点](data/wp6-fiscal-external-anchors-20261130.csv)
 - [S07 135年发表税表](data/wp7-s07-published-tax-series-1689-1823.csv)
+- [五国63条财政相对锚点](data/wp8-five-country-fiscal-relative-anchors-20261130.csv)
+- [116年战和年度表](data/wp8-war-peace-annual-1703-1818.csv)
+- [16组战和统计](data/wp8-war-peace-window-summary-20261130.csv)
+## 第一阶段验收
+[AC01–07阶段验收及退出门](STAGE_ACCEPTANCE_20261130.md)：AC01定义层PASS、AC02–07 PARTIAL；阶段交接就绪，不等任务完成。独立评审NOT_RUN。优先核真实独立意见，不再重复同类窗口/自审。
 ## 当前判决
-AC01 定义初稿可核；AC02/03/04/05 PARTIAL；AC06/07 PARTIAL（本轮证据整合，独立审查尚未运行）。AC04节点数量达标不等原始与独立研究全部核完；S07表格复算PASS、作者代码NOT_RUN。不得提前合并或关闭。
+AC01 定义层PASS（不等指标测量完整）；AC02/03/04/05 PARTIAL；AC06/07 PARTIAL（本轮证据整合，独立审查尚未运行）。AC04节点数量达标不等原始与独立研究全部核完；S07表格复算PASS、作者代码NOT_RUN。不得提前合并或关闭。
