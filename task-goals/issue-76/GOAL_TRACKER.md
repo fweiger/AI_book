@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（阶段交接就绪，1939年定向补证，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -96,4 +96,4 @@ WP8/AC04/06–07：优先核PR #77实际独立评审，取得具体意见再修�
 | 2026-11-30 WP8-STAGE-ACCEPTANCE | 原AC逐项裁决、字典及数据入口补齐、V1.0-stage | AC01定义PASS/AC02–07 PARTIAL | [验收](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/STAGE_ACCEPTANCE_20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 待真实独立评审 |
 | 2026-11-30 WP8-1939-ALLIANCE | 9份FRUS与德苏秘密议定书、1940有限转录补证 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1939-alliance-failure-primary-evidence-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或有新证据的英国原授权档案 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-1939-ALLIANCE-PRIMARY-20261130; writer_owner: chatgpt-web-wp8-1939-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 40aaa363a06a746561cfc3a43511014fbe971749；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线506c616777ad690a1c5788ddd809ea142ca21320；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-1939-ALLIANCE-PRIMARY-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7278108015；claim blob c52ecf55b9666976127eeafc9e8c009eccf1d7b8；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC04/06 PARTIAL；独立审查NOT_RUN。
