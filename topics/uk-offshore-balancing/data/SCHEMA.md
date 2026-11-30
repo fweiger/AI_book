@@ -10,3 +10,5 @@ COW：year/cow_state/cow_code/historical_state为国家年主键及历史疆界�
 - wp8-war-peace-window-summary-20261130.csv：主键id/phase，16行（10主窗+6汇总）；start/end是组内最早/末年，汇总非连续参战区间；years为样本数，tax_n/trade_growth_n/borrow_n/central_n为各字段有效数；trade_share=100*sum(T)/sum(N)，trade_log_growth为growth均值；borrow_avg=-mean(lending)，deficit_share为lending<0比例（0–1，不是百分数）；annual_debt_change=mean(debt-open)，debt_log_growth=mean(100*ln(debt/open))，yield_avg百分数；central_rev_gdp/central_spend_gdp/central_deficit_gdp按共同完整年累计分子/累计GDP*100。TRIM_BOUNDARIES去当年首尾，增长仍可引用原窗上年；MATCH只限制当年中央财政完整。名义增长不等真实贸易量；不估计战争因果。
 ## AC01操作定义
 权力分布：同年同指标同疆界集份额及HHI，明确全集/子集和分母；不等敌对威胁。战争强度：参战状态与持续时长、真实资源损耗是不同量；本项目只有近似战和窗口与部分财政代理，未构建年度强度，不用战争次数或军费替代伤亡或战损。政策意图：事前可见同期记录与决策者表达，公开辩护、私人意图、后见解释分别分级；行动：条约、补贴拨款/实付、外交承诺、参战等可观察事实，结果另记。主动促战：需要战前主动破坏可行和平且无敌对霸权威胁的证据；利用既有冲突：冲突起源与介入后利益分离；维持多极和平：共同安排与调停证据、并检验其实际效果。战略自主性拆为融资支付、伙伴/退出选择、基地资源、制度议价及战后政治安排，不合成无权重指数。定义层PASS不代表每项测量已完成。
+
+- wp8-external-position-historical-anchors-20261130.csv：255条，主键source_table/period/measure，21空值，GBP_m/USD_m名义；T1名义投资范围1938断点，T2黄金价格1934及统计基础1945断点，T3/T10 1936/1913原表加总异常FAIL，T4经常账户1938分类断点，1952初值；FRUS1944D15预测与当时估计分列，HANSARD1949私人估计及流量分开。严禁跨表相减成NIIP；详见对应报告。
