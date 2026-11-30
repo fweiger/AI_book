@@ -7,7 +7,7 @@
 - 创建/更新：2026-12-01；阶段：WP8（战间期联盟资源情景与融资桥补证完成，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-12-01，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（纠正前轮D2重复工业革命支线后，回到两战战略效果与联盟可用性AC04/05/06）；状态一致性：CONSISTENT（原合同与已回读证据相容；本轮同步待完成）。
+- D0（纠正前轮D2重复工业革命支线后，回到两战战略效果与联盟可用性AC04/05/06）；状态一致性：CONSISTENT（原合同与已回读证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -46,7 +46,7 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较、V1.0-stage阶段验收；独立审查NOT_RUN） |
 
 ## 4. 当前检查点
-2026-12-01 [战间期联盟可用性与一战融资桥](https://github.com/fweiger/AI_book/blob/f3fd50216b4123634c43dc2e30cf829671c77ded/topics/uk-offshore-balancing/data/wp8-interwar-coalition-finance-20261201.md) commit f3fd50216b4123634c43dc2e30cf829671c77ded，blob 2f5dc1083e9e499e2e0cbee325b1f6258efdfa7d，逐字回读PASS。Harrison原表p3/p10与Rokoský p173图核，1938固定GDP情景A/B/C/D/E分别1.3315/1.2508/1.2023/0.9098/2.2066，非实际军力或战争胜率；3份FRUS同期外交报告；重新核源1917纽约账户685/1169=58.60%，1927回款41/170.5=24.05%，1938国防优先级与1939贷款上限、NASA与Postan航空生产/存量文本（两PDF截图超限）。前轮D2重复工业起源停止，直接继承#30与#76 V0.8；#20不变。原AC04/05/06 PARTIAL，独立审查NOT_RUN；D0/CONSISTENT，本轮写入事务待完成。
+2026-12-01 [战间期联盟可用性与一战融资桥](https://github.com/fweiger/AI_book/blob/f3fd50216b4123634c43dc2e30cf829671c77ded/topics/uk-offshore-balancing/data/wp8-interwar-coalition-finance-20261201.md) commit f3fd50216b4123634c43dc2e30cf829671c77ded，blob 2f5dc1083e9e499e2e0cbee325b1f6258efdfa7d，逐字回读PASS。Harrison原表p3/p10与Rokoský p173图核，1938固定GDP情景A/B/C/D/E分别1.3315/1.2508/1.2023/0.9098/2.2066，非实际军力或战争胜率；3份FRUS同期外交报告；重新核源1917纽约账户685/1169=58.60%，1927回款41/170.5=24.05%，1938国防优先级与1939贷款上限、NASA与Postan航空生产/存量文本（两PDF截图超限）。前轮D2重复工业起源停止，直接继承#30与#76 V0.8；#20不变。原AC04/05/06 PARTIAL，独立审查NOT_RUN；D0/CONSISTENT，本轮事件已回读。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和官方/方向性联盟编码仍缺（本轮已生成镜像双边年度及98年汇总），AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
@@ -107,4 +107,4 @@ WP8/AC06–07：优先真实独立评审PR #77，使用现有证据包（含本�
 | 2026-11-30 WP8-CF-MULTIMODEL-PILOT | 8次真实模型推理、4完整正文、书目核验及错误隔离 | AC06/07 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-cf-multimodel-literature-pilot-20261130.md) | D0/CONSISTENT；独立学术审核NOT_RUN | 真实评审或可核新增证据 |
 | 2026-12-01 WP8-COALITION | 1938固定GDP联盟五情景、捷克经济损失及外交过程；1917/1927融资、1938/39国防和航空文本复核落库 | AC04/05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/f3fd50216b4123634c43dc2e30cf829671c77ded/topics/uk-offshore-balancing/data/wp8-interwar-coalition-finance-20261201.md) | D0；纠正此前D2重复研究，独立审核NOT_RUN | 独立审查 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-COALITION-20261201; writer_owner: chatgpt-web-wp8-coalition-20261201; write_state: CLAIMED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-CF-MULTIMODEL-PILOT-20261130；上一事件 https://github.com/fweiger/AI_book/issues/76#issuecomment-7283700467；tracker_sha_before b7e65ed8fcde28004281434c77562b4c0e5518d1；PR基线 aefe61e2bead3546d326bd1f55f723ff3d2c9078；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮事件待发布。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-COALITION-20261201；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7289622775；claim blob bdbb5fc11d61f0c237d45492e098b7707bb35de9；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC04/05/06/07 PARTIAL；独立学术审查NOT_RUN。
