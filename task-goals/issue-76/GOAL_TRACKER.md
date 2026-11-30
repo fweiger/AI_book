@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP7–8（WP2–7保留证据缺口）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -84,4 +84,4 @@ WP7–8/AC01/06/07：读取WP2–7实际报告与表格，整合A–G分维证�
 | 2026-11-30 WP6-FISCAL-EXTERNAL | 148行跨期分口径锚点，国防口径异常及外汇机制 | AC05 PARTIAL/AC06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp6-fiscal-external-autonomy-20261130.md) | D0/CONSISTENT；资产原表及独立因果缺 | WP7 S07复算 |
 | 2026-11-30 WP7-S07-PUBLISHED-TABLE | 135年附录数据、54.009%复算及窗口敏感性 | AC05 PARTIAL/H04证据 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp7-s07-recalculation-20261130.md) | D0/CONSISTENT；作者代码NOT_RUN | WP7–8证据整合及独立审查 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05:WP7-S07-PUBLISHED-TABLE-20261130; writer_owner: chatgpt-web-wp7-s07-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob cbaf8c0ef1d3dabbca5f9077c85a6702a3fe50b5；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；前次WP6-FISCAL-EXTERNAL事件已回读、Writer已清理；PR未建；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC05:WP7-S07-PUBLISHED-TABLE-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7277016192；claim blob 184fdeb1c859ac751e18a0537b420b1c5895f59e；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；§1/3/4/5/6/7/9相容；AC05 PARTIAL，WP7–8整合与审查待执行。
