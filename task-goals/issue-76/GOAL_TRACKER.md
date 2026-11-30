@@ -7,7 +7,7 @@
 - 创建/更新：2026-12-01；阶段：WP8（V1.1-stage 综合稿冻结，待独立来源审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-12-01，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（按AC06/07整合近三轮真实证据，避免重复研究）；状态一致性：CONSISTENT（原合同与已回读证据相容；本轮同步待完成）。
+- D0（按AC06/07整合近三轮真实证据，避免重复研究）；状态一致性：CONSISTENT（原合同与已回读证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -46,7 +46,7 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | PARTIAL（主报告、证据账、34节点事件表、知识图谱候选及草稿PR #77；V0.7反证自审、V0.8五国对照、V0.9战和财政比较、V1.0-stage阶段验收、V1.1-stage五文件整合与F01–08证据子项；独立审查NOT_RUN） |
 
 ## 4. 当前检查点
-2026-12-01 [V1.1-stage唯一综合稿](https://github.com/fweiger/AI_book/blob/98c895b76d99954970db3cf878d0b755df16d498/topics/uk-offshore-balancing/README.md) 冻结资料commit 98c895b76d99954970db3cf878d0b755df16d498。实际CAS更新README、claims、REVIEW_HANDOFF、knowledge-map、STAGE_ACCEPTANCE五文件，逐字回读5/5 PASS；原H01–07保持，新增F01–08限定主张、原始位置/来源等级/反例与证伪条件，三份既有补证归入同一研究叙述。原34节点及CSV不重计；无新增外部史料或独立审稿。冻结commit的Knowledge-base integrity workflow 46499557459 completed/success；非史学因果验收。独立来源审稿NOT_RUN，AC01定义PASS、AC02–07 PARTIAL，原合同、协议、#30/#20不改；D0/CONSISTENT，本轮同步待完成。
+2026-12-01 [V1.1-stage唯一综合稿](https://github.com/fweiger/AI_book/blob/98c895b76d99954970db3cf878d0b755df16d498/topics/uk-offshore-balancing/README.md) 冻结资料commit 98c895b76d99954970db3cf878d0b755df16d498。实际CAS更新README、claims、REVIEW_HANDOFF、knowledge-map、STAGE_ACCEPTANCE五文件，逐字回读5/5 PASS；原H01–07保持，新增F01–08限定主张、原始位置/来源等级/反例与证伪条件，三份既有补证归入同一研究叙述。原34节点及CSV不重计；无新增外部史料或独立审稿。冻结commit的Knowledge-base integrity workflow 46499557459 completed/success；非史学因果验收。独立来源审稿NOT_RUN，AC01定义PASS、AC02–07 PARTIAL，原合同、协议、#30/#20不改；D0/CONSISTENT，本轮事件已回读。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和官方/方向性联盟编码仍缺（本轮已生成镜像双边年度及98年汇总），AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
@@ -111,4 +111,4 @@ WP8/AC06–07：针对冻结资料commit 98c895b76d99954970db3cf878d0b755df16d49
 | 2026-12-01 WP8-CABINET | CAB23/97 2月2日会议OCR政策备选与财政约束、2月22日二手档案研究、4月25日Hansard预算对照 | AC04/05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/1d0fe545b3b3d24cc861d8590e049fb1c8722c8e/topics/uk-offshore-balancing/data/wp8-cabinet-constraints-1939-20261201.md) | D0；原图及独立审核NOT_RUN | 综合稿/claims/审查包整合 |
 | 2026-12-01 WP8-V11-INTEGRATION | 五份原文件整合、F01–08证据子项与原H01–07校验、冻结资料CI PASS | AC06/07 PARTIAL | [V1.1综合稿](https://github.com/fweiger/AI_book/blob/98c895b76d99954970db3cf878d0b755df16d498/topics/uk-offshore-balancing/README.md) | D0；独立来源审查NOT_RUN | 按冻结交接独立审稿 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-V11-INTEGRATION-20261201; writer_owner: chatgpt-web-wp8-v11-integration-20261201; write_state: CLAIMED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-CABINET-1939-20261201；上一事件 https://github.com/fweiger/AI_book/issues/76#issuecomment-7289889130；tracker_sha_before 08325e02feeb61da38572f9ba1d4575bb5689763；PR基线 cf83fd4e075cbff2a0bd08dcc19e328aa82c9b54；冻结资料commit 98c895b76d99954970db3cf878d0b755df16d498；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮事件待发布。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC06-07:WP8-V11-INTEGRATION-20261201；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7290034761；claim blob 03c90dc1fcdc112708968739c746231c3db9ac03；冻结资料commit 98c895b76d99954970db3cf878d0b755df16d498；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC01定义PASS、AC02–07 PARTIAL；独立学术审查NOT_RUN。
