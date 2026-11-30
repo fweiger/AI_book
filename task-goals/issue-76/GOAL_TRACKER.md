@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（联盟年度面板定向补证完成，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -104,4 +104,4 @@ WP8/AC06–07：优先实际独立评审PR #77，按具体证据意见修订；�
 | 2026-11-30 WP8-EXTERNAL-POSITION | 255分口径记录、资产收益负债复算及1944预期 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-external-position-war-comparison-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得官方国力联盟数据 |
 | 2026-11-30 WP8-ALLIANCE-PANEL | 490双边年度、98网络汇总及条约义务原文对照 | AC03/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-alliance-capability-panel-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 真实独立审查或新可得实质证据 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC03-06:WP8-ALLIANCE-PANEL-20261130; writer_owner: chatgpt-web-wp8-alliance-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 28f6cc08d15f722e384bec2ce3b0c37db0454a5c；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线844dd35c4146cb4d81274a98eb05bd1ad06af44a；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC03-06:WP8-ALLIANCE-PANEL-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7279513981；claim blob e72d4cfb1978cadeabf9e80af8910ca79a06cae4；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC03/06 PARTIAL；独立审查NOT_RUN。
