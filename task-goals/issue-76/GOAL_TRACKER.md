@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（V1.0-stage阶段交接就绪，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -94,4 +94,4 @@ WP8/AC06–07：AWAITING_INDEPENDENT_REVIEW。恢复时先核PR #77实际独立A
 | 2026-11-30 WP8-WAR-PEACE | 116年战和财政与贸易税、16汇总窗、V0.9 | AC05/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-war-peace-fiscal-tax-bridge-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立审核或原AC阶段验收交接 |
 | 2026-11-30 WP8-STAGE-ACCEPTANCE | 原AC逐项裁决、字典及数据入口补齐、V1.0-stage | AC01定义PASS/AC02–07 PARTIAL | [验收](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/STAGE_ACCEPTANCE_20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 待真实独立评审 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC01-07:WP8-STAGE-ACCEPTANCE-20261130; writer_owner: chatgpt-web-wp8-stage-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob bef55845ea48f18fa13faf1e496a3eb45d1dee3d；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线ed94343582a288d3c3a588d1c96058620eed4a3f；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC01-07:WP8-STAGE-ACCEPTANCE-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7277949949；claim blob adc64919e94ec66ede90f3ce17cecf21988994b8；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC01定义PASS/AC02–07 PARTIAL；独立审查NOT_RUN；阶段交接就绪。
