@@ -7,7 +7,7 @@
 - 创建/更新：2026-11-30；阶段：WP8（1939年授权与竞争机制有界补证结束，待独立审查）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -98,4 +98,4 @@ WP8/AC04/06–07：优先核PR #77实际独立评审，取得具体意见再修�
 | 2026-11-30 WP8-1939-ALLIANCE | 9份FRUS与德苏秘密议定书、1940有限转录补证 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1939-alliance-failure-primary-evidence-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或有新证据的英国原授权档案 |
 | 2026-11-30 WP8-1939-MANDATE | 英方授权档号与变化、Hansard及4份德国外交原文 | AC04/06 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp8-1939-negotiation-authority-and-german-alternative-20261130.md) | D0/CONSISTENT；独立审核NOT_RUN | 独立评审或新可得1914内部档案 |
 ## 10. 最近一次状态一致性回读
-active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-1939-MANDATE-ALTERNATIVE-20261130; writer_owner: chatgpt-web-wp8-1939-mandate-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 9d3e7b438d87858ae3d830d740a294174913a90d；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；PR #77基线9546ebe3a694b9712640bedce54bd2d29cecae7e；等待事件回读。
+active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04-06:WP8-1939-MANDATE-ALTERNATIVE-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7278278447；claim blob 5059d49aef117b79e539daa672498fce26a17c97；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；PR #77 DRAFT OPEN；AC04/06 PARTIAL；独立审查NOT_RUN。
