@@ -1,0 +1,20 @@
+# 1914年德奥内部决策、英国信号与战争风险｜定向补证
+2026-11-30｜#76 / Draft PR #77｜AC04/06 PARTIAL。原Goal/AC不变。恢复基线head 708e9fbdfc3389b03fa2ba02cc2ed2325f3058fc，review/comments均0，Knowledge-base integrity success；独立评审NOT_RUN。已有WP4 W4-01–04及1939两轮报告不改；本轮细化事前过程，不重计34节点。
+## 1. 新增同期原始文件：决策意图与当时预期
+|日期|文献及实际读取|证据与限制|
+|---|---|---|
+|7/5|[GHDI document-800](https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-800)，Szögyény致Berchtold，秘密电报237，L30–43；原刊Österreich-Ungarns Aussenpolitik VIII 10058；英译Adam Blauhut|德皇在咨询首相前先给予政治保证，预计首相赞同，认为俄国未准备充分，接受德奥可能与俄作战的风险。奥方大使同期转述，不是德国首相内阁全部记录；不能由此认定德国已决定必然引发世界大战。早于英国危机后期警告。|
+|7/7|[奥地利科学院联合部长会议记录，Komjáthy编，1966](https://hw.oeaw.ac.at/ministerrat/serie-2/oe_hu_mrp_VII/pdf/oe_hu_mrp_VII_z1.pdf)，K.Z.58/G.M.K.P.Z.512；实际读取德文L22–76、148–175、305–331；截图印刷页142、148（PDF 0基页3、9）|Berchtold引用德方支持，认为奥匈与塞尔维亚冲突可能引发对俄战争，并担心未来形势恶化；Tisza反对未经外交步骤的突然行动。会议总结：除匈首相外，与会者认为仅外交成功不够，希望提出预计会被拒绝的要求，为军事解决创造条件；Tisza接受严厉要求但反对明显不可接受的形式。并非全体一致主张开战。编辑本为同期会议原件整理、非手稿原件；有关机密讨论未全部入录。|
+|7/10|[GHDI document-801](https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-801)，Tschirschky致Jagow电报85，L31–43；Die Deutschen Dokumente zum Kriegsausbruch V p29|Berchtold认为先提出要求可以将责任转给塞方、便于英国和罗马尼亚中立；担心塞方全部接受，考虑无法接受的要求，并愿谨慎影响英国舆论。是奥方主动塑造英中立条件的证据，不能把对英预期当作英国已承诺中立。电文有德皇批注与报告主体，须分开；GHDI页作者标签与文献题名不一致，按电报及底本归属，不按页面标签。|
+|7/19|[奥地利科学院会议记录](https://hw.oeaw.ac.at/ministerrat/serie-2/oe_hu_mrp_VII/pdf/oe_hu_mrp_VII_z2.pdf)，K.Z.50/G.M.K.P.Z.513，L12–32，截图印刷页151（PDF 0基页1）|联合部长会议确认对塞外交照会的递交安排，Berchtold不愿继续延迟，提及柏林不安及消息外泄；会议一致同意该安排。照会最终文本未收入会议记录；反映危机决策已在英国主要警告前展开，不等同于所有成员均愿全面战争。|
+## 2. 英国警告与德国接收：证据级别
+- 7/29–30 British diplomatic correspondence Nos.87/89/98：Oxford Faculty 1914《Why We Are at War》[公开再版](https://www.gutenberg.org/cache/epub/10809/pg10809-images.html)及[镜像](https://readingroo.ms/1/0/8/0/10809/10809-h/10809-h.htm)检索摘录显示Grey提醒Lichnowsky不能把英德合作调停误解为英国会袖手旁观；7/30 Goschen转述Jagow已收到报告，认为英国态度并非完全出乎意料。两全文页实际打开503/403，故本轮B级摘录，不冒称完整独立核查原电报。No.89是否实际寄出另有史学争论，不把写成的英方公文等同送达德国；No.98是接收证据线索。
+- 前轮已核[7/30英方拒绝中立交易的议会转录](https://hansard.parliament.uk/lords/1914-08-06/debates/f09ded21-9a3a-4918-8ee8-7a90f188c530/TheEuropeanCrisis)及[8/3 Grey讲话](https://hansard.parliament.uk/commons/1914-08-03/debates/d0615753-a6a6-4101-b937-2a22b4ce3514/StatementBySirEdwardGrey)。沿用而非计新增原件。英国尚无无条件参战承诺，内阁授权有约束；不能称英国完全没有警告或德国对参战风险完全不知情。
+## 3. 竞争性研究
+- Annika Mombauer 2016 [Sir Edward Grey, Germany, and the Outbreak of the First World War](https://doi.org/10.1080/07075332.2015.1134622)，出版检索摘要认为别国政府升级决策并不取决于Grey立场；正文403，非精读。其[2015综述](https://www.cambridge.org/core/journals/central-european-history/article/guilt-or-responsibility-the-hundredyear-debate-on-the-origins-of-world-war-i/35B5E58FD27F872B9B2AF3D5DB552661)前轮核过，强调长期反德外交可能加剧紧张与德方真实威胁可并存。同一作者不计独立复核。
+- [The Illusion of Limited War: Chancellor Bethmann Hollweg's Calculated Risk, July 1914](https://www.cambridge.org/core/journals/central-european-history/article/abs/illusion-of-limited-war-chancellor-bethmann-hollwegs-calculated-risk-july-1914/BE8C06EEFA9F937271B7CD20BD06C1B3)，实际读公开注40、59、73、77–78（L623–624、693–695、741–760）。有德国早期局部化指令和后期内部分歧的档案定位；只读脚注，不称阅读全文。关于7/30施压维也纳的动机（真正降级或责任归属）仍有竞争解释，未取原电报。 
+## 4. 两次世界大战对照与原目标贡献
+1914：德奥事前风险偏好、预防性机会窗口、奥匈国内治理与盟友保证，已在英主要危机警告之前出现。奥方主动谋求英国中立和责任归属。英国法律/内阁授权与实际战略承诺之间存在差距，可能留下对手误判空间，但晚期警告不能反推早期政策意图，更不能确定更早承诺即可避免战争。1939：此前FRUS与Carley表明英国主动控制谈判进度及后期放宽权限（后者B级），德国/苏联有自主替代协议，第三国主权条件限制合作。共同机制：有限承诺可能降低短期直接成本，同时降低可信度或错失伙伴；差异：1914主要是敌手对干预风险、1939主要是潜在伙伴对联盟可信度的预期。两个事件不是独立统计样本，不能由共同机制推出战争概率或责任份额。
+H01（无敌对威胁时英国主动促战）仍UNIDENTIFIED；H02/H03不等纯离岸及始终和平；H06/H07有新增直接过程证据。CF01更早明确英方支持法国可能提高威慑，也可能强化法国/俄罗斯不妥协激励；德奥早期决定亦可能不变。此反事实未识别；德国和奥匈的自主责任不能被英国政策失误替代。AC04/06 PARTIAL。未获英国私人内阁手稿、德方全套内部电报，No.87/89/98本轮仅检索摘录；独立评审NOT_RUN。
+## 5. 退出门
+新增两份德奥同期外交电报及两份奥匈内部会议记录（关键印刷页142、148、151已截图），直接补事前意图与竞争机制；不重计节点、不重复搜同一英国电报。下一步优先真正独立评审；无评审时，只有出现新的可得原始证据、且能改变核心AC裁决，才转下一项未满足AC（阶段验收优先同口径外部资产负债、再国力联盟）；不自动扩大或反复检索、不改原合同、不合并/关闭。
