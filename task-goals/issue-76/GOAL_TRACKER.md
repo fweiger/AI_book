@@ -4,10 +4,10 @@
 - 规范 Issue：[AI_book #76](https://github.com/fweiger/AI_book/issues/76)
 - 唯一源仓库：fweiger/AI_book；研究分支：research/issue-76-uk-offshore-balancing-20261130
 - 本文件：task-goals/issue-76/GOAL_TRACKER.md
-- 创建/更新：2026-11-30；阶段：WP5（WP2/3/4保留缺口）；requirements_revision: 1
+- 创建/更新：2026-11-30；阶段：WP5（战间期初稿，战中研究待执行）；requirements_revision: 1
 - 选定协议：[ENTRY](https://github.com/fweiger/AI_tasks/blob/f0e5ccb90c54265dcd07abb9a975c903eb031ccf/task-center/v1.2.2/ENTRY.md)；锁定 commit：f0e5ccb90c54265dcd07abb9a975c903eb031ccf；本轮候选HEAD同一 SHA；非生产试点。
 - Issue 最新读取：2026-11-30，OPEN；本文件 blob 由每轮 GET 获取，不自引用。
-- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；本轮事件已回读）。
+- D0（创建独立专题与用户要求一致；未扩大#20/#30）；状态一致性：CONSISTENT（Issue合同、Tracker基线、已登记回链和实际证据相容；前次事件已回读，本轮待发布）。
 
 ## 1. 批准目标基线（来自规范 Issue）
 ## 1. Goal / Scope / Non-goals
@@ -41,16 +41,17 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 | WP1 | 理论及同期政策证据 | 01/06 | PARTIAL |
 | WP2 | 1500—1815八案例及财政贸易补证 | 02 | PARTIAL（八案例、六财政窗口、四贸易锚点；支付和净收益未决） |
 | WP3 | 1815—1914相对国力与外交 | 03 | PARTIAL（588国家年、同期钢铁、6外交节点、海军财政与GDP锚点；有界补证结束） |
-| WP4–5 | 两次大战与战间期关键决策 | 04 | WP4 PARTIAL（四节点）；WP5 NEXT |
+| WP4–5 | 两次大战与战间期关键决策 | 04 | WP4 PARTIAL（四节点）；WP5 PARTIAL（战间期五节点、二战入口一节点） |
 | WP6–7 | 财政、贸易、工业、战略负担面板及复算 | 05 | NOT_RUN |
 | WP8 | 独立质疑、裁决和草稿PR | 06/07 | NOT_RUN |
 
 ## 4. 当前检查点
-2026-11-30 [WP4 1914决策过程](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp4-1914-decision-process-20261130.md)，commit 686003cc0f1a565fa14ce038ee8ceda070b383db，blob dac85a57d1c4afd6fb0f2e6a79881544ed852832。四决策节点：7月调停（FRUS d48）；拒绝有条件中立（7/30 No.101由8/6 Hansard转录，拒绝法国失去独立大国地位）；1912信件及8/2条件性对法海上保护承诺；8/3–4比利时条约与参战（Hansard、FRUS d97/d93）。H02/H03有直接政策证据，H06/H07制度/信誉/国内分歧；H01不足，长期竞争可能加剧紧张。CF01早威慑、CF02中立、CF03比利时中立未破坏均未识别反事实。Grey亦明确预期即使中立大陆战争仍损害贸易，不等实际成本。AC04一战四节点初稿，整体PARTIAL；D0推进原AC04，CONSISTENT原合同及证据相容。档案手稿及部分论文全文未读，研究/因果独立审查未运行。
+2026-11-30 [WP5战间期战略转向](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp5-interwar-strategic-reversal-20261130.md)，commit 05f153a329240c768e86f75d151c0992a23e597c，blob 07c1309a9d60b0e455d3af07ee71531680e9e4b5。实际完成5个战间期节点及1个二战入口：1919巴黎和会FRUS d46/d19、1935英德海军协定、1938慕尼黑、1939波兰保证、英法苏谈判、9/3参战；11组同期来源（部分摘录）、8组学术来源（多摘要）、政府史家材料。BoE既有A28/A28a 1930–39十年复算完整，国防/公共支出恒等式PASS；1933–38名义国防102→352百万英镑、占公支出9.04→22.48%；不证明相对军力改善或绥靖最优。1919同时限制德国及法国占领要求、1935有限军控、1939反扩张，支持H02/H03/H06/H07竞争机制；H01证据不足；反共并非唯一，1939寻求苏联合作但未成功。AC04 PARTIAL；D0直接推进核心目标，CONSISTENT：合同、证据及前次同步相容。二战战中节点及独立复核未完成。
 ## 5. 阻断与未受影响工作
 - 1758/1814逐国实际支付、殖民净收益、部分英国同期意图和学术全文仍缺；Gayer Table235 PDF截图因大小失败，保留候选。影响AC02/05/06，不阻断WP3；本轮有界补证结束，不继续同类搜寻。
 - COW v7官方包未验证，MPD2023原表及各国Sources表未取得（已定位公开镜像manifest，未验字节）；Maddison 2001独立原书锚点非新版。全舰队同类吨位、跨年同口径海军支出、全欧洲HHI和逐年联盟编码缺失，AC03 PARTIAL；不阻断WP4。结束同类数据下载局部排障，AC05完整序列仍缺。
 - WP4：Blue Book原版全集、德奥原始内部决策档案及英国档案手稿未逐页核验，部分论文仅摘要/脚注或403；反事实战争概率UNKNOWN。影响AC04/06，不阻断战间期/二战。
+- WP5：战间期完整内阁/法德苏原档、1939谈判原件未逐份核查，部分论文仅摘要；英德相对战力及绥靖反事实净收益UNKNOWN，不阻断战中节点。
 - 独立审查未运行：AC06/07；不宣布历史结论已成立。
 ## 6. 路径调整
 2026-11-30：由会话中的WP2候选计划转为独立Issue管理；不迁移原专题。
@@ -58,8 +59,9 @@ WP0 原框架恢复（PASS，仅仓库读取）；WP1 理论文献与同期证�
 2026-11-30 WP3-CAPABILITY：官方二进制访问失败，采用标记版本和blob的v6公开镜像及独立同期统计；不将其冒称官方v7，未降低GDP等未满足验收。
 2026-11-30 WP3-NAVAL-GDP：以同期议会海军数据及Maddison 2001原书建立补充锚点；不静默替换MPD2023或混合疆界。按预定止损转WP4，保留AC03缺口。
 2026-11-30 WP4：四个1914决策节点初步形成，按合同继续WP5；不将一战史料研究称为AC04整体PASS，后续复核保留。
+2026-11-30 WP5-INTERWAR：按原AC先完成战间期政策证据与财政对照，下一步转战中战略及联盟资源依赖；不将参战入口单节点冒称二战子项完成。
 ## 7. 下一步（唯一动态权威）
-WP5/AC04：战间期与二战的战略转向。先冻结1919巴黎和会、1935—38德国复兴与绥靖、1939波兰保证与参战等节点，逐项核同期原始文件和不同学者竞争解释（均势、财政军备、帝国约束、买时间/误判），分离当时意图、行动与结果；至少2个战间期节点及2个二战节点分阶段完成。优先战间期，因为检验英国一战胜利后为何未持续强硬压制德国，直接连接两战。若特定原档/全文无法访问，标证据等级并继续其他节点，不反复局部查找；不依赖WP2/3数据缺口。
+WP5/AC04：战中战略决策，选择至少两个独立节点：1940是否寻求议和、1941对苏合作与英美援助及大西洋宪章、1943–45战后安排。读取同期内阁/FRUS/条约与学术研究，逐节点记录意图、实际行动、观察结果、约束与反例，检验英国是否由自主制衡者变成依赖盟友资源的联盟参与者。优先于继续局部战间期补档，直接衔接AC05财政、外汇与霸权自主性；未取得档案标证据层级，其他节点继续，不预设结论。
 ## 8. 恢复核对
 每次继续按锁定协议读取最新#76、此Tracker的最新blob、实际研究分支和来源；核对Goal/AC、D0/D1/D2/UNKNOWN与CONSISTENT/STATE_CONFLICT/UNKNOWN；重新裁决下一步，按CAS与稳定事件键单Writer同步；无新结果不刷进度；不自动变更授权或协议。
 ## 9. 检查点历史
@@ -71,5 +73,6 @@ WP5/AC04：战间期与二战的战略转向。先冻结1919巴黎和会、1935�
 | 2026-11-30 WP3-CAPABILITY | 588国家年派生面板、1911议会原表、6外交节点 | AC03 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-capability-and-diplomacy-20261130.md) | D0/CONSISTENT；GDP、海军、官方包缺 | 有界补证后WP4 |
 | 2026-11-30 WP3-NAVAL-GDP | 英德海军财政、人员、Maddison旧版锚点与有限军控证据 | AC03 PARTIAL | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp3-naval-gdp-bridge-20261130.md) | D0/CONSISTENT；新版GDP及吨位等缺 | 转WP4 |
 | 2026-11-30 WP4-1914-DECISIONS | 四决策节点、同期电报条约、三反事实及竞争解释 | AC04 PARTIAL/AC06探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp4-1914-decision-process-20261130.md) | D0/CONSISTENT；原档及独立审核缺 | 转WP5 |
+| 2026-11-30 WP5-INTERWAR | 五战间期节点、二战入口、十年财政复算、竞争解释 | AC04 PARTIAL/AC05探索 | [报告](https://github.com/fweiger/AI_book/blob/research/issue-76-uk-offshore-balancing-20261130/topics/uk-offshore-balancing/data/wp5-interwar-strategic-reversal-20261130.md) | D0/CONSISTENT；原档及独立审核缺 | WP5战中决策 |
 ## 10. 最近一次状态一致性回读
-active_event_key: none; writer_owner: none; write_state: SYNCED; last_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04:WP4-1914-DECISIONS-20261130；事件唯一且已回读：https://github.com/fweiger/AI_book/issues/76#issuecomment-7275266084；claim blob 8970bc5541e192dcc290602126d03d0ae35740d7；锁定协议 f0e5ccb90c54265dcd07abb9a975c903eb031ccf。单Writer已清理；§1/3/4/5/6/7/9相容；AC04 PARTIAL，WP5待执行。
+active_event_key: AI-BOOK-UK-OFFSHORE-BALANCING-001:AC04:WP5-INTERWAR-20261130; writer_owner: chatgpt-web-wp5-interwar-20261130; write_state: CLAIMED; ISSUE_SYNC_PENDING；更新前blob 02207679b5491968dfdf0fefafe728a256200828；protocol_commit f0e5ccb90c54265dcd07abb9a975c903eb031ccf；前次WP4-1914-DECISIONS事件已回读、Writer已清理；PR未建；等待事件回读。
