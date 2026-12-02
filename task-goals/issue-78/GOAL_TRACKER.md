@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: R4原因综合首稿；继续根因证据收敛。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差：R3下一步偏离用户明确意图，已撤销；revision 2当前动作D0（只回答WHY）。状态一致性：新Issue合同已回读，待本轮同步结算。
-- Issue同步状态: CLAIMED / 待R4唯一事件回读结算。
+- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差：R3下一步偏离用户明确意图，已撤销；revision 2当前动作D0（只回答WHY）。状态一致性：CONSISTENT（新Issue合同与R4事件均已回读）。
+- Issue同步状态: SYNCED（R4唯一事件7335558847已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -90,13 +90,13 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-02 / R4 | 用户纠偏WHY-only；revision 2；S17与七项原因综合；直接触发因素、实际技术缺陷及反证 | AC01–05 | [原因综合](../../topics/frontier-ai-pacing/why-frontier-ai-pacing-20261202.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-r4-why-pacing.md) | 旧下一步撤销；新动作D0；独立QA未做 | 围绕七项根因进行证据收敛：优先核查对齐、监测、解释、评价与验证为何跟不上能力增长，补充直接触发降速的已发生技术案例及反证，形成原因—问题—证据—为什么时间相关—未知矩阵的独立审查版；不进入任何降速方案研究。 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R4-WHY-SCOPE-20261202
-- active_digest: evidence_git_blob:044deb9e62c66db6b6c29deb5a7fa67abfbb5811; session_git_blob:ae41d02ddea86172400881dcc0fa32132c0bdc18
-- writer_owner: web-chat-TOPIC-019-R4-WHY-SCOPE-20261202
-- writer_epoch: none (original direct channel)
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
+- writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-M0-R3-20261202
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7335434136
-- claim_tracker_blob: 18769cec59d2fd3f03415b18fe610549a58f16fd
-revision 2 Issue合同已回读，原R3已结算；本轮原授权直接通道CAS声明，随后单次发布R4事件并回读结算，不声称网关fencing。
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R4-WHY-SCOPE-20261202
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7335558847
+- claim_tracker_blob: none
+revision 2合同已回读；CAS声明b05ef6704ff7e4d06809029f761d3817c547326a、R4唯一评论7335558847（完整评论窗口回读）、原因综合blob 044deb9e62c66db6b6c29deb5a7fa67abfbb5811；评论正文SHA256 2d0aa510574b5d7d55e7c1efde0f83b1b2ea33d1b7643c6c9fa805579d0c58fe。仅释放本轮自己的声明；无网关租约或外部fencing宣称。
