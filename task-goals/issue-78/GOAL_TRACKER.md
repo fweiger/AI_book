@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: M0。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差 D0（首批来源直接对应AC01）；状态一致性 UNKNOWN（初始化回读未结算）。
-- Issue同步状态: ISSUE_SYNC_PENDING（待初始化回链，不代表旧Writer未决）。
+- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差 D0（首批来源直接对应AC01）；状态一致性 CONSISTENT（初始合同、阶段与Issue/Tracker双向引用已回读；不代表独立QA）。
+- Issue同步状态: 初始登记回链已回读；无历史事件或Writer事务，不声称正式进度事件已结算。
 
 ## 1. 批准目标基线
 ## Goal
@@ -57,7 +57,7 @@
 - 本轮实际完成：通过用户授权的 Ubuntu MCP 完整读取本地转写；核对公开来源 S01–S08 的关键主张；定位 S09–S11 独立研究及代码。原始私人文件及路径不发布。
 - 纠正：log-perplexity 非概率；AL4 非AL5；零干预成功率非整个研发成功率；延迟预训练非停全部研发；实际事故非必然灾难。
 - 未完成：全文逐图表与方法审查、独立验证、比较竞争解释、知识图谱和独立QA。
-- D0：均直接服务原目标；一致性待初始化回链回读。
+- D0：均直接服务原目标；初始目标与AC、阶段、双向链接已回读一致；独立研究审查尚未完成。
 - 经验：沿用 AI_book AGENTS 的原文/观点/待验证分层，旧量化RSI仅作概念对照。
 
 ## 5. 阻断与未受影响工作
@@ -88,8 +88,8 @@
 - writer_owner: none
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: ISSUE_SYNC_PENDING
+- write_state: SYNCED
 - last_synced_event_key: none
 - issue_event: none
 - claim_tracker_blob: none
-初始化提交后须核对 Issue 回链、文件实际 SHA 与状态；不得自报已同步。
+本项是新任务G1初始化，不是已有正式进度事件的Writer接管/结算。原Issue #78 已回读同一protocol_commit、tracker_branch、tracker_path、Draft PR #79；AI_tasks唯一导航已回读。未进行正式增量事件事务。
