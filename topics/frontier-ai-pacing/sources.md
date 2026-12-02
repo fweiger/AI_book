@@ -21,3 +21,7 @@
 
 ## 2026-12-02 R3 补记
 [H2安全—能力时间差机制卡](h2-safety-capability-gap-20261202.md) 对S12/S13方法及反例、S05正文与S10稳健性作进一步核查；新登记S14 GPT-6.2系统卡UK AISI评估、S15 AISI 11月30日技术综述、S16 AISI 11月23日监测试验。累计16项来源，均按实际阅读深度标记；非16篇独立全文复现。
+
+
+## R4 原因综合
+新增S17：[Anthropic 2026-07-30三起评估事件调查](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)，2026-08-03更新。关键原文分析及与S01–03直接原因的联系见[原因综合](why-frontier-ai-pacing-20261202.md)。累计17项来源，阅读深度不同。
