@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: R5五项用户观点登记与三方讨论框架；待真实独立讨论。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差：D0（用户要求把WHY相关五项观点写入专题，组织正反方及独立审查；原revision 2不变）。状态一致性：原R4已核；R5待同步结算。
-- Issue同步状态: CLAIMED / 待R5事件回读结算。
+- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差：D0（用户要求把WHY相关五项观点写入专题，组织正反方及独立审查；原revision 2不变）。状态一致性：CONSISTENT（原合同、R5证据和唯一事件已回读）。
+- Issue同步状态: SYNCED（R5唯一事件7336664571已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -94,13 +94,13 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-02 / R5 | 用户五项观点与反假说登记；三方任务书；S18证据线索 | AC01–05 | [问题](../../topics/frontier-ai-pacing/questions.md) · [讨论任务书](../../topics/frontier-ai-pacing/debates/round-01.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-r5-user-hypotheses.md) | D0；独立角色实际运行NOT_RUN | 围绕Q01–Q05开展正方、反方和独立证据审查的开放讨论，按Round 01任务书分别收集原始证据、反证和否证条件；真实独立AI投稿尚未收到时记NOT_RUN，不把单模型模拟辩论当独立验证。继续WHY-only，不启动Codex Exec或远程执行。 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R5-USER-HYPOTHESES-20261202
-- active_digest: questions_git_blob:caf2d373cae67ad439de8d44c968d63fa412f39b; debate_git_blob:4f34ffbf48d3c1d84f683dca83d9d9933fde70d4
-- writer_owner: web-chat-TOPIC-019-R5-20261202
-- writer_epoch: none (original direct channel)
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
+- writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-R4-WHY-SCOPE-20261202
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7335558847
-- claim_tracker_blob: 0c41284f67fb1bb50218d39b1221da091d2004f4
-原授权直接通道，CAS声明后只发一次本轮评论；原R4已结算，不声明网关fencing。
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R5-USER-HYPOTHESES-20261202
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7336664571
+- claim_tracker_blob: none
+原revision 2不变；CAS声明32c447b1425706b90b521808e5142e8dc6b9d489、R5唯一评论7336664571已完整回读；questions blob caf2d373cae67ad439de8d44c968d63fa412f39b，debate blob 4f34ffbf48d3c1d84f683dca83d9d9933fde70d4；评论正文SHA256 022def49675a4c19e657a10a0839f7ba252294e8525b0cfd5d35c725d9e5f9cb。仅释放本轮自己的声明，不声称网关租约或外部fencing。独立Agent实际讨论NOT_RUN。
