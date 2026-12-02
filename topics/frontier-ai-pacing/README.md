@@ -35,3 +35,9 @@
 
 - [R4：为什么降速——七项技术根因与直接触发因素](why-frontier-ai-pacing-20261202.md)
 - [R4用户纠偏与研究记录](sessions/2026-12-02-r4-why-pacing.md)
+
+## 用户观点与独立讨论（R5）
+- [Q01–Q05：用户观点、正反假说与否证条件](questions.md)
+- [Round 01：正方、反方、独立证据审查任务书](debates/round-01.md)
+- [R5讨论记录](sessions/2026-12-02-r5-user-hypotheses.md)
+以上为待证讨论，非已验收结论；独立角色尚无执行回执。只研究为什么降速。
