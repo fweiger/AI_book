@@ -25,3 +25,6 @@
 
 ## R4 原因综合
 新增S17：[Anthropic 2026-07-30三起评估事件调查](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals)，2026-08-03更新。关键原文分析及与S01–03直接原因的联系见[原因综合](why-frontier-ai-pacing-20261202.md)。累计17项来源，阅读深度不同。
+
+## R5 外部监督与责任动机证据线索
+S18：[METR 对 Anthropic AI 研发加速的独立评估（2026-11-05）](https://metr.org/zh-hans/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)；此前讨论核对到企业数据访问及删节限制，评估方保留结论编辑权等关键条款。完整方法、访问协议及相关公司公开声明需正反方与独立审查再核。不得从第三方评估直接推断企业免责或真实动机。详见[Q04/Q05](questions.md)。
