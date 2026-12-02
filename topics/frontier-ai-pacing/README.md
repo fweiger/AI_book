@@ -28,3 +28,8 @@
 - [首轮研究记录](sessions/2026-12-02-m0-source-seed.md)
 - [唯一 GOAL_TRACKER](../../task-goals/issue-78/GOAL_TRACKER.md)
 - 关联而不重复：TOPIC-004 的量化RSI #3/#4；TOPIC-011的宏观AI投资周期 #41。
+
+## 当前研究草稿（未合并）
+- [M0-R2：原始资料证据矩阵](evidence-matrix-20261202.md)
+- [M0-R3：安全与能力增长时间差、H2机制卡](h2-safety-capability-gap-20261202.md)
+- [R3研究记录](sessions/2026-12-02-m0-r3-safety-gap.md)
