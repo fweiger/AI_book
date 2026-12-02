@@ -10,7 +10,7 @@
 - 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: M0。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
 - 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差 D0（11项原始来源矩阵直接推进AC01，S12/S13推进AC02/03）；状态一致性 CONSISTENT（合同与证据相容；独立QA未做）。
-- Issue同步状态: CLAIMED / 待本轮唯一事件回读结算。
+- Issue同步状态: SYNCED（R2唯一事件7335313610已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -83,13 +83,13 @@
 | 2026-12-02 / M0-R2 | S01–S11逐项关键原文核对；S12/13新增；更正RSI归因与AL4分母；明确METR反证及监测性限制 | AC01/02/03/05 | [证据矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-m0-source-audit-r2.md) | D0；完整方法/独立复现未完 | 完成M0剩余原始方法核查，优先精读S12监测性及S13 AI辅助安全研发原研究（含反例、方法边界、独立评估），结合S05与S10的统计口径，形成可证伪的H2安全/能力增速差机制卡；保留S06/S07首发日期及原始数据不可得的缺口。 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-M0-R2-20261202
-- active_digest: evidence_git_blob:5c8b1472d12f6255919db1bbb118a72a16638e1c; session_git_blob:edd63551204ba8089298f55007262895b9c814b8
-- writer_owner: web-chat-TOPIC-019-M0-R2-20261202
-- writer_epoch: none (original direct channel; no gateway fencing claimed)
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
+- writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: none
-- issue_event: none
-- claim_tracker_blob: 32765bd08f4d482b97aca51cc13a07a2678c88b7
-直接原授权GitHub渠道，采用同一Tracker当前SHA/CAS和稳定事件键；未创建新Writer网关分配，不将直接声明冒充服务端租约。回读后单次发布同键Issue事件，实际回执核对后结算并释放。
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-M0-R2-20261202
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7335313610
+- claim_tracker_blob: none
+原授权直接通道；Tracker CAS声明8185adb107b82bf94f732bd4f505155c62068b5a、普通评论回执7335313610（独立回读完整评论窗口唯一匹配）、证据矩阵blob 5c8b1472d12f6255919db1bbb118a72a16638e1c；实际评论正文SHA256 5a54d74ad86ba8d5f3dc6f142595e76272f23375d2c5c22d15cbf60d97284a0c。仅释放本轮自己的声明；无网关租约或外部fencing宣称。
