@@ -7,10 +7,10 @@
 - requirements_revision: 1
 - tracker_branch: topic/TOPIC-019/frontier-ai-pacing-20261202
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
-- 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: M0。
+- 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: M0-R3完成关键方法与H2卡；M0剩余缺口保留PARTIAL，推进M2/M3。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差 D0（11项原始来源矩阵直接推进AC01，S12/S13推进AC02/03）；状态一致性 CONSISTENT（合同与证据相容；独立QA未做）。
-- Issue同步状态: SYNCED（R2唯一事件7335313610已回读）。
+- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差 D0（H2机制卡推进AC01/02/03；原目标不变）；状态一致性 CONSISTENT（原R2事件已核，R3证据已回读；独立QA未做）。
+- Issue同步状态: CLAIMED / 待R3唯一事件回读结算。
 
 ## 1. 批准目标基线
 ## Goal
@@ -36,8 +36,8 @@
 | AC ID | 验证方式 | 当前状态 | 证据 |
 |---|---|---|---|
 | AC01 | 原文URL、主张与方法对照 | PARTIAL | [R2证据矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md)；11/11原URL关键段落，方法与日期缺口仍在 |
-| AC02 | 公开报告与独立评估交叉核验 | PARTIAL | [R2矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md) S04–07、S10、S13 |
-| AC03 | 事件/政策/技术门槛核查 | PARTIAL | [R2矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md) S01–03、S08–09、S12 |
+| AC02 | 公开报告与独立评估交叉核验 | PARTIAL | [H2机制卡](../../topics/frontier-ai-pacing/h2-safety-capability-gap-20261202.md)；S13独立盲测/生产迁移边界、S05/S10方法 |
+| AC03 | 事件/政策/技术门槛核查 | PARTIAL | [H2机制卡](../../topics/frontier-ai-pacing/h2-safety-capability-gap-20261202.md)；S12代理反例、S14–S16外部证据 |
 | AC04 | 竞争解释与反证审查 | NOT_RUN | 假说见 Issue |
 | AC05 | 文件回读、结构检查及独立审核 | PARTIAL | 本文件及专题草稿 |
 
@@ -49,29 +49,30 @@
 |---|---|---|---|
 | M0 原始资料 | 逐条来源及主张证据矩阵、方法限制 | AC01 | PARTIAL |
 | M1 研发机制 | 能力—R&D—反馈环；验证瓶颈 | AC02 | PARTIAL（M0交叉核对） |
-| M2 风险与治理 | 事件、监控、闸门、规则适用 | AC03 | PARTIAL（M0交叉核对） |
+| M2 风险与治理 | 事件、监控、闸门、规则适用 | AC03 | PARTIAL（H2机制卡已形成，待政策映射） |
 | M3 竞争解释 | 多假说、反证与开放讨论 | AC04 | NOT_RUN |
 | M4 审查入库 | 结构化知识草稿、独立审核 | AC05 | PARTIAL |
 
 ## 4. 当前检查点
-- R2实际完成：[11项原始来源主张—证据矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md)，11/11已访问关键段落；新增S12监测性原研究与S13安全研发原研究线索；[本轮记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-m0-source-audit-r2.md)。未冒称11篇全文/附录精读或独立复现。
-- 核心校正：S04脚注5明确既有训练损失加速主要来自长期研发与算力；S07的26%是冻结任务篮子的加权AL4比例；S10独立能力评估的长任务倍增快但公开模型综合指标未显示强整体加速；S12监测性代理可能恶化但非普遍监督失效；S13为安全研发也能加速的反证。
-- 阻断：S06/S07首次发布日期、S05折叠方法、S09/S10完整附录、S12独立评估、S13完整原研究与数据复现待核。AC01/02/03/05 PARTIAL，AC04 NOT_RUN。
-- D0；仍是原降速技术机制/竞争解释主线，尚无独立QA；不以公司自述或AI一致作独立证据。
+- R3实际完成：[H2机制卡](../../topics/frontier-ai-pacing/h2-safety-capability-gap-20261202.md)及[研究记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-m0-r3-safety-gap.md)，S12/S13方法及反例、S05正文和S10稳健性审查；新增S14 UK AISI系统卡外部评估、S15 11月30日技术综述、S16 11月23日独立监测试验。累计16项来源，阅读深度各异。
+- S13 PGR0.23→0.97是特定实验结果，评分反复反馈不构成真正盲测，生产迁移+0.5分噪声内；S12 Fig7–8同能力对照否定单代理普适；S14同系审核相关失效；S16单配置测试漏检率0.2%–23%，不外推生产概率。
+- 建立T_gen、T_assure、时间余量M、有效验收吞吐/积压、观测—检测—干预条件链、独立迁移质量等可证伪定义；未拟合或复现，不宣称安全必然落后。
+- AC01/02/03/05 PARTIAL，AC04 NOT_RUN；M0仍有S05折叠方法、S06/S07/S13首发日期、S09日志/附录、S12图表精确数据及独立复现缺口。D0：证据直接推进原Goal，原合同不变；独立QA、结构验证未做。
 
 ## 5. 阻断与未受影响工作
 | 问题 | 影响 | 可继续工作 | 决定 |
 |---|---|---|---|
-| 内部日志/评估集不可独立访问 | AC02/03独立复现 | 公开技术方法、METR、反例与外部审查 | 保留证据级别 |
-| 完整方法、首发日期、附录未核 | AC01/02 | 优先S12/S13和S05/S10统计口径 | M0 PARTIAL |
-| 公开仓库边界 | 不上传私人转写、攻击细节、内部路径 | 原创短摘要、合法公开链接 | 脱敏 |
+| 内部数据、部分方法与发布日期不可得 | AC01/02/03完整复现与日期核对 | 政策机制、外部资料、反证 | 记录缺口，不重复阻断主线 |
+| 实际安全和能力时间序列不可得 | 无法拟合时间差和真实事故概率 | 可证伪指标与公开证据矩阵 | 模型仍候选 |
+| 公共仓库边界 | 不公开私人转写和攻击细节 | 原创分析、公开来源链接 | 不改变权限 |
 
 ## 6. 执行路径调整记录
-2026-12-02 R2：增加S12/S13作为直接相关的机制证据/反证，不改变Goal/Scope/AC。保留原M0未完成项，不提前断言降速合理。
+2026-12-02 R2：增加S12/S13作为直接相关的机制证据/反证，不改变Goal/Scope/AC。
+2026-12-02 R3：H2机制卡完成候选版，新增S14–S16；M0剩余缺口保留PARTIAL，下一步从重复资料核查转向政策机制与竞争性反证审查，仍在原Scope，不降低验收。
 
 ## 7. 下一步
-**当前唯一下一步：** 完成M0剩余原始方法核查，优先精读S12监测性及S13 AI辅助安全研发原研究（含反例、方法边界、独立评估），结合S05与S10的统计口径，形成可证伪的H2安全/能力增速差机制卡；保留S06/S07首发日期及原始数据不可得的缺口。
-对应AC01/02/03，仍以M0原文方法与H2机制为主。验收：原文数据/图表定位、分母、混杂、监测覆盖与有效性区别、反例及独立验证边界形成一张可审查机制卡；缺失数据列UNKNOWN，不无限排障。
+**当前唯一下一步：** 进入M2/M3的首轮政策机制审查：逐项核对原声明S01–S03与S15，建立措施—作用对象—H2机制—安全验收指标—竞争性反证矩阵，区分自愿承诺、实际行动和立法建议，比较减速、冷却期、能力闸门、限制内部使用、独立评估；保留M0剩余日期/折叠方法/原始数据缺口而不反复停滞。
+对应AC03/04（AC01余项保留）；验收：逐项原文定位、实施日期/范围、措施实际或建议状态、风险边与可衡量反证；不能从机构政策推出其唯一真实动机。优先级：已具备关键H2证据，政策映射比重复追索不可得的内部日志更能推进未完成AC。
 
 ## 8. 每次继续前恢复核对
 读取原 Issue、唯一 Tracker 及锁定 SHA 的 ENTRY/CONTINUE；核实真实证据与状态；判断目标偏差和一致性；重新决定最高价值动作；按实际权限提交并双回读；未知外部效果不重复写。
@@ -81,15 +82,16 @@
 |---|---|---|---|---|---|
 | 2026-12-02 / M0-R1 | 完整转写阅读、核心来源注册、初步核对、研究入口 | AC01/05 | [#78](https://github.com/fweiger/AI_book/issues/78) | D0；独立审查未完成 | 逐项原文矩阵 |
 | 2026-12-02 / M0-R2 | S01–S11逐项关键原文核对；S12/13新增；更正RSI归因与AL4分母；明确METR反证及监测性限制 | AC01/02/03/05 | [证据矩阵](../../topics/frontier-ai-pacing/evidence-matrix-20261202.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-m0-source-audit-r2.md) | D0；完整方法/独立复现未完 | 完成M0剩余原始方法核查，优先精读S12监测性及S13 AI辅助安全研发原研究（含反例、方法边界、独立评估），结合S05与S10的统计口径，形成可证伪的H2安全/能力增速差机制卡；保留S06/S07首发日期及原始数据不可得的缺口。 |
+| 2026-12-02 / M0-R3 | S12/S13方法及反例、S05/S10补核；S14–16外部来源；H2可证伪机制卡、时间余量和有效监督指标 | AC01/02/03/05 | [机制卡](../../topics/frontier-ai-pacing/h2-safety-capability-gap-20261202.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-m0-r3-safety-gap.md) | D0；未拟合、独立QA未做 | 进入M2/M3的首轮政策机制审查：逐项核对原声明S01–S03与S15，建立措施—作用对象—H2机制—安全验收指标—竞争性反证矩阵，区分自愿承诺、实际行动和立法建议，比较减速、冷却期、能力闸门、限制内部使用、独立评估；保留M0剩余日期/折叠方法/原始数据缺口而不反复停滞。 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: none
-- active_digest: none
-- writer_owner: none
-- writer_epoch: none
+- active_event_key: TOPIC-019-M0-R3-20261202
+- active_digest: evidence_git_blob:ed6b5f08c0f7df766eb0c7233dd38ded01eb6893; session_git_blob:1eeb4e2f386ff713e0b59fd7cdb3142e54fb3b8d
+- writer_owner: web-chat-TOPIC-019-M0-R3-20261202
+- writer_epoch: none (original direct channel)
 - lease_expires_at: none
-- write_state: SYNCED
+- write_state: CLAIMED
 - last_synced_event_key: TOPIC-019-M0-R2-20261202
 - issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7335313610
-- claim_tracker_blob: none
-原授权直接通道；Tracker CAS声明8185adb107b82bf94f732bd4f505155c62068b5a、普通评论回执7335313610（独立回读完整评论窗口唯一匹配）、证据矩阵blob 5c8b1472d12f6255919db1bbb118a72a16638e1c；实际评论正文SHA256 5a54d74ad86ba8d5f3dc6f142595e76272f23375d2c5c22d15cbf60d97284a0c。仅释放本轮自己的声明；无网关租约或外部fencing宣称。
+- claim_tracker_blob: e0e70923e1514f1d90193662e2614095a0ba9ac6
+原授权直接通道；原R2唯一事件和空闲声明已核，不声称网关外部fencing。CAS声明回读后单次发R3事件，回读后结算并释放本轮声明。
