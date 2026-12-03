@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R8 双公司真实研发中断与财务/能力对齐；待七项根因及Q01–06综合证据审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R8真实研发中断与经济约束证据，推进AC01–05，revision 2不变）；状态一致性：R8同步待结算，原R7已结算。
-- Issue同步状态: ISSUE_SYNC_PENDING（本轮原通道CAS事务，待唯一事件回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R8真实研发中断与经济约束证据，推进AC01–05，revision 2不变）；状态一致性：CONSISTENT（R8证据和Issue事件已回读，原合同不变）。
+- Issue同步状态: SYNCED（R8事件7364266399已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -113,13 +113,15 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-03 / R8 | 双公司实际研发中断、季度能力与财务对齐；SEC与外部反证核查 | AC01–05 | [R8](../../topics/frontier-ai-pacing/r8-event-economics-20261203.md) | D0；描述性PASS_WITH_LIMITS；私有成本、真实动机及独立审查未知 | 七根因/Q01–06统一候选原因证据矩阵与专题入口结构审计 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R8-EVENT-ECONOMICS-20261203
-- active_digest: evidence_blob:4547d06daddf86b5f157ce4eed3efc131fdfca75
-- writer_owner: web-r8-20261203
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-R7-RL-MARGINAL-RETURN-20261203
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364096627
-- claim_tracker_blob: none
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R8-EVENT-ECONOMICS-20261203
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364266399
+- claim_tracker_blob: adb6fad665447fd9dff0d8a3ad0c49b848ef1b73
 原通道CAS声明；未声称网关租约或外部fencing。R8证据blob 4547d06daddf86b5f157ce4eed3efc131fdfca75；R7结算保留在§9及历史快照。
+
+R8结算回执：评论7364266399，正文SHA256 76cc48ec6ae5c32bc41bb0a4d9224be695fcf4ff68b3d836fb9a6708fc54313f；评论写入后已验证，按原CAS声明结算并释放本轮owner。
