@@ -7,10 +7,10 @@
 - requirements_revision: 2
 - tracker_branch: topic/TOPIC-019/frontier-ai-pacing-20261202
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
-- 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R7 强化学习边际收益与真实训练环境验证瓶颈证据；待两公司事件与机制综合审查。
+- 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R8 双公司真实研发中断与财务/能力对齐；待七项根因及Q01–06综合证据审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06训练效率与Q01–03真实机制证据推进AC01–05，revision 2不变）；状态一致性：CONSISTENT（R7证据和Issue事件已回读，原合同不变）。
-- Issue同步状态: SYNCED（R7事件7364096627已回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R8真实研发中断与经济约束证据，推进AC01–05，revision 2不变）；状态一致性：R8同步待结算，原R7已结算。
+- Issue同步状态: ISSUE_SYNC_PENDING（本轮原通道CAS事务，待唯一事件回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -66,6 +66,8 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 - R7：[强化学习边际收益证据矩阵与真实瓶颈](../../topics/frontier-ai-pacing/r7-rl-marginal-returns-20261203.md) 已写入并回读；15项来源定位（含既有同源来源，非15项独立证据），5模型×3数学基准表格重算：普通RLVR pass@1 +4.83pp、pass@256 −0.52pp；额外教师指导的课程RL +9.50/+9.76pp。ScaleRL固定配置条件饱和有支持；ProRL、CoT验证、工具交互等反例限制强命题。GRPO二元奖励混合组概率理论计算；真实公司信号分布UNKNOWN。Anthropic自报2月回退3天、4月生产RL环境变更冻结约1月、超过10%环境被标记有问题，春季审核赶不上环境建设；OpenAI 8-26调查明确训练奖励错配、部分RL暂停与返工。H6a条件支持，不能推出H6b持续整体减速或H6c经济动机；独立复现与独立Agent审查NOT_RUN，AC01–05仍PARTIAL。
 
+- R8：[双公司实际研发中断、能力与经济约束](../../topics/frontier-ai-pacing/r8-event-economics-20261203.md) 已写入并回读。18组来源注册（含既有及同事件资料），按事件/披露/行动/恢复时间区分11项记录。OpenAI官方确认9-20→10-01暂停11天；Anthropic招股书承认历史失败或不达预期训练造成资源损失，10月超过1个月延期与11月最少6周计划是否重叠未知，不累加。Anthropic Q2→Q3收入/算力及基础设施费用2.08→1.72（未舍入值环比−17.31%），SEC归因高价短期算力等；OpenAI收入与能力增量Q3反弹。外部反证METR Anthropic AECI1.9倍、OpenAI固定留出集损失下降斜率4–10倍；AISI 12-01同一受控任务两代模型推理估计成本下降60.84%。真实局部工程约束有据，经济动机及私有同预算效率UNKNOWN，独立Agent审查未完成。AC01–05 PARTIAL。
+
 ## 5. 阻断与未受影响工作
 | 问题 | 影响 | 继续工作 | 决定 |
 |---|---|---|---|
@@ -87,8 +89,10 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 2026-12-03 R7：固定配置RL收益证据与反例已核对、表格与理论计算完成；回到WHY-only主线，将奖励设计、验证吞吐、实际返工与公开降速行动的时间链整合，避免只围绕RL局部扩展。原合同不变。
 
+2026-12-03 R8：核对原始公司披露、独立调查与SEC财务，完成实际事件与季度公开能力/经济时间对齐；将H6局部研究收敛至原WHY-only综合，保留强反证与缺失字段，原合同不变。
+
 ## 7. 下一步
-**当前唯一下一步：** 沿AC03/04/05建立2026年OpenAI/Anthropic训练环境缺陷与奖励错配→发现→回退/冻结/暂停→实际成本及恢复的双公司事件—机制—反证时间线；区分事件日、披露日、公司自报与外部调查，核对直接原因并与R6能力曲线、公开财务/成本观察对齐，缺项NA。以原七项根因及Q01–06为框架；不推断未披露经济动机、不将相关性视为因果、不进入降速方案。独立投稿未取得时NOT_RUN，不启动远程执行。
+**当前唯一下一步：** 依原AC01–05及Q01–06三方审查框架，整合R4七项根因、R5–8增量为可审阅原因—实际问题—证据强度—因果箭头—为何时间相关—最强反证—缺口矩阵；逐条核查原始来源与同源依赖，更新专题README和来源索引并检查链接/结构。独立投稿和未执行的复现如实NOT_RUN，不能冒充独立审查；不新增无边界子研究，不研究降速方案，不远程执行，不擅自合并PR。
 
 ## 8. 每次继续前恢复核对
 读取原 Issue、唯一 Tracker 及锁定 SHA 的 ENTRY/CONTINUE；核实真实证据与状态；判断目标偏差和一致性；重新决定最高价值动作；按实际权限提交并双回读；未知外部效果不重复写。
@@ -106,16 +110,16 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 | 2026-12-03 / R7 | RL边际收益原始证据及反例；15格重算；二元奖励信号概率；真实RL训练验证/返工瓶颈 | AC01–05 | [R7](../../topics/frontier-ai-pacing/r7-rl-marginal-returns-20261203.md) | D0；描述性PASS_WITH_LIMITS；未训练/未独立复现，私有成本/奖励分布UNKNOWN | 双公司真实事件与原因时间线综合审查 |
 
+| 2026-12-03 / R8 | 双公司实际研发中断、季度能力与财务对齐；SEC与外部反证核查 | AC01–05 | [R8](../../topics/frontier-ai-pacing/r8-event-economics-20261203.md) | D0；描述性PASS_WITH_LIMITS；私有成本、真实动机及独立审查未知 | 七根因/Q01–06统一候选原因证据矩阵与专题入口结构审计 |
+
 ## 10. 最近一次状态一致性回读
-- active_event_key: none
-- active_digest: none
-- writer_owner: none
+- active_event_key: TOPIC-019-R8-EVENT-ECONOMICS-20261203
+- active_digest: evidence_blob:4547d06daddf86b5f157ce4eed3efc131fdfca75
+- writer_owner: web-r8-20261203
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: SYNCED
+- write_state: CLAIMED
 - last_synced_event_key: TOPIC-019-R7-RL-MARGINAL-RETURN-20261203
 - issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364096627
-- claim_tracker_blob: 7e7a8f36baf4981b3641f6282cb8c2ece072dd1c
-原通道CAS声明；未声称网关租约或外部fencing。R7证据blob 8bd0893ab05699eb93ee8cf79d224bd79341a7d5；R6结算保留在§9及历史快照。
-
-R7结算回执：评论7364096627，正文SHA256 d50442b1b2bcddaf65e401b5844482d486a5d10ac06ba089e6ed3a910b3e348f；评论写入后已验证，按原CAS声明结算并释放本轮owner。
+- claim_tracker_blob: none
+原通道CAS声明；未声称网关租约或外部fencing。R8证据blob 4547d06daddf86b5f157ce4eed3efc131fdfca75；R7结算保留在§9及历史快照。
