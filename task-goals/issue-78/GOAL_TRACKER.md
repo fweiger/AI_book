@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R9 七项根因与Q01–Q06统一综合候选稿完成；待真实独立正反方与证据审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R9根因、因果边及反证综合，AC01–05，revision 2不变）；状态一致性：R9同步待结算，原R8已结算。
-- Issue同步状态: ISSUE_SYNC_PENDING（本轮原通道CAS事务，待唯一事件回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R9根因、因果边及反证综合，AC01–05，revision 2不变）；状态一致性：CONSISTENT（R9证据和Issue事件已回读，原合同不变）。
+- Issue同步状态: SYNCED（R9事件7364429687已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -119,13 +119,15 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-03 / R9 | 七根因及六问题综合候选矩阵；13组来源分级及同源映射；专题入口、来源索引和三方任务书；5文件、51相对链接/15唯一目标结构核验 | AC01–05 | [R9](../../topics/frontier-ai-pacing/r9-integrated-causes-20261203.md) | D0；结构PASS；综合PASS_WITH_LIMITS；独立角色NOT_RUN、内部数据/完整复现仍缺 | 原三方真实独立审查与有界异议处理 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R9-INTEGRATED-CAUSES-20261203
-- active_digest: evidence_blob:9a8b608a70ad29c51069aaff21f91bb32417cf63
-- writer_owner: web-r9-20261203
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-R8-EVENT-ECONOMICS-20261203
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364266399
-- claim_tracker_blob: none
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R9-INTEGRATED-CAUSES-20261203
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364429687
+- claim_tracker_blob: 25fbb7a6f80de9193e336fda759b7c2e62f32495
 原通道CAS声明；未声称网关租约或外部fencing。R9综合证据blob 9a8b608a70ad29c51069aaff21f91bb32417cf63；README 614ac3e4b2aa970b24364c19ed5e09b4f1657f4f；sources 829f7037799b1294dd7daee11cea7fdf672866f0；questions 9de2cdb75039ed5b08acb41e89ae25d2a6064319；Round 01 a02e3385fc0cb53c065c12ffd1c39ba914272ac3。R8结算保留在§9及历史快照。
+
+R9结算回执：评论7364429687，正文SHA256 b77bd1aa96d9e2671463e103b496cd71322920f01a04cfcf2d2a7a8c81192e96；评论写入后已验证，按原CAS声明结算并释放本轮owner。
