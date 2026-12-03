@@ -7,10 +7,10 @@
 - requirements_revision: 2
 - tracker_branch: topic/TOPIC-019/frontier-ai-pacing-20261202
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
-- 所属源仓库: fweiger/AI_book；创建与更新: 2026-12-02；当前阶段: R5五项用户观点登记与三方讨论框架；待真实独立讨论。
+- 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R6 Q06公开能力前沿实算；待固定预算训练收益证据和真实独立审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-02 GET 回读；tracker blob 以每次 GET 为准；目标偏差：D0（用户要求把WHY相关五项观点写入专题，组织正反方及独立审查；原revision 2不变）。状态一致性：CONSISTENT（原合同、R5证据和唯一事件已回读）。
-- Issue同步状态: SYNCED（R5唯一事件7336664571已回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06证据检验推进AC01/02/04/05，revision 2不变）；状态一致性：当前R6同步待结算，原R5已结算。
+- Issue同步状态: ISSUE_SYNC_PENDING（本轮直接CAS事务，尚待唯一事件回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -62,6 +62,8 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 - AC01–05 PARTIAL。内部数据、部分方法/首发日期、实际安全时间差、独立QA仍未验证。不得声称降速唯一必要、完整RSI实现或所有模型更不安全。
 - R5实际完成：[Q01–Q05用户观点与可证伪假说](../../topics/frontier-ai-pacing/questions.md)、[三方任务书](../../topics/frontier-ai-pacing/debates/round-01.md)、[R5讨论记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-r5-user-hypotheses.md)；新增S18外部评估证据线索。正方、反方、独立证据审查为三类讨论角色，覆盖五项问题；独立Agent实际讨论NOT_RUN。未把责任动机写成事实；不调用Codex Exec或远程电脑继续本任务。
 
+- R6：[Q06与反证](../../topics/frontier-ai-pacing/questions.md)、[历史ECI实算](../../topics/frontier-ai-pacing/r6-eci-growth-20261203.md) 已回读；公开镜像257条、目标73条（46/27）、共同41月。前后12月增量OpenAI 15.99→22.90、Anthropic 18.54→21.62；OpenAI 5–8月阶段性放缓，9–11月反转；固定窗口及不同终点结果，不支持持续减速。官方最新CSV未取回、历史评分会修订；METR独立MCI区间跨1；训练收益递减和真实经济动机仍UNKNOWN，独立Agent审查NOT_RUN。所有AC仍PARTIAL。
+
 ## 5. 阻断与未受影响工作
 | 问题 | 影响 | 继续工作 | 决定 |
 |---|---|---|---|
@@ -70,6 +72,8 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 用户排除方案研究 | 不再研究政策、冷却期等 | 仅WHY和实际问题 | 原R3动作撤销 |
 | 公开仓库边界 | 私人资料、攻击细节不得公开 | 原创分析与公开链接 | 脱敏 |
 
+| 官方12-02 CSV及私有训练成本/奖励日志未取得 | AC01/02/04的最新全量及单位投入因果验证 | 固定镜像实算、独立论文与同基础模型固定预算证据 | 明确版本，不补造数据 |
+
 ## 6. 执行路径调整记录
 2026-12-02 R2：新增S12/S13，保留原合同。
 2026-12-02 R3：H2机制卡及S14–16，曾提出政策机制比较。
@@ -77,9 +81,10 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 2026-12-02 R5：按用户要求将五项观点及正反方/独立审查框架作为原因证据收敛方法；原Goal/Scope/AC与等级不变。先保存观点，执行型Codex调用不必要，已停止该路径。
 
+2026-12-03 R6：据用户新增视角完成Q06公开能力增长检验；原三方审查继续，优先补上尚未可证的强化学习边际收益机制；不改变Goal/Scope/AC。
+
 ## 7. 下一步
-**当前唯一下一步：** 围绕Q01–Q05开展正方、反方和独立证据审查的开放讨论，按Round 01任务书分别收集原始证据、反证和否证条件；真实独立AI投稿尚未收到时记NOT_RUN，不把单模型模拟辩论当独立验证。继续WHY-only，不启动Codex Exec或远程执行。
-对应AC02/03/04/05；验收：每项原始定位、支持与反证、独立证据边界、可证伪条件；按角色保存真实来源与独立性。既有七项根因作为证据底座，不转向方案研究，不擅自启动执行型工具。
+**当前唯一下一步：** 在Q01–Q06正反方与独立证据审查框架内，优先核查Q06强化学习固定基础模型、固定训练及推理预算的pass@1与高k、样本外能力、单位算力增益的公开原始论文和反例；区分训练收益递减与公开能力增速，构建可证伪证据矩阵。对应AC01/02/04/05。验收：方法/任务/预算/样本外/反证逐项可回读，缺项NA；真实独立投稿未取得时NOT_RUN。保持WHY-only，不启动Codex Exec或远程执行。
 
 ## 8. 每次继续前恢复核对
 读取原 Issue、唯一 Tracker 及锁定 SHA 的 ENTRY/CONTINUE；核实真实证据与状态；判断目标偏差和一致性；重新决定最高价值动作；按实际权限提交并双回读；未知外部效果不重复写。
@@ -93,14 +98,16 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-02 / R4 | 用户纠偏WHY-only；revision 2；S17与七项原因综合；直接触发因素、实际技术缺陷及反证 | AC01–05 | [原因综合](../../topics/frontier-ai-pacing/why-frontier-ai-pacing-20261202.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-r4-why-pacing.md) | 旧下一步撤销；新动作D0；独立QA未做 | 围绕七项根因进行证据收敛：优先核查对齐、监测、解释、评价与验证为何跟不上能力增长，补充直接触发降速的已发生技术案例及反证，形成原因—问题—证据—为什么时间相关—未知矩阵的独立审查版；不进入任何降速方案研究。 |
 | 2026-12-02 / R5 | 用户五项观点与反假说登记；三方任务书；S18证据线索 | AC01–05 | [问题](../../topics/frontier-ai-pacing/questions.md) · [讨论任务书](../../topics/frontier-ai-pacing/debates/round-01.md) · [记录](../../topics/frontier-ai-pacing/sessions/2026-12-02-r5-user-hypotheses.md) | D0；独立角色实际运行NOT_RUN | 围绕Q01–Q05开展正方、反方和独立证据审查的开放讨论，按Round 01任务书分别收集原始证据、反证和否证条件；真实独立AI投稿尚未收到时记NOT_RUN，不把单模型模拟辩论当独立验证。继续WHY-only，不启动Codex Exec或远程执行。 |
 
+| 2026-12-03 / R6 | Q06登记；73条模型记录月末公开前沿、3/6/12月窗口、8–11月端点敏感性；METR交叉核验 | AC01/02/04/05 | [R6](../../topics/frontier-ai-pacing/r6-eci-growth-20261203.md) | D0；描述性PASS_WITH_LIMITS，官方新CSV及真实成本未取得，独立QA未做 | 固定预算RLVR边际收益原始证据审查 |
+
 ## 10. 最近一次状态一致性回读
-- active_event_key: none
-- active_digest: none
-- writer_owner: none
+- active_event_key: TOPIC-019-R6-ECI-GROWTH-20261203
+- active_digest: evidence_blob:758ead416acc80cdf13c3ea7a78f01ab7a415c52
+- writer_owner: web-r6-20261203
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: SYNCED
+- write_state: CLAIMED
 - last_synced_event_key: TOPIC-019-R5-USER-HYPOTHESES-20261202
 - issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7336664571
 - claim_tracker_blob: none
-原revision 2不变；CAS声明32c447b1425706b90b521808e5142e8dc6b9d489、R5唯一评论7336664571已完整回读；questions blob caf2d373cae67ad439de8d44c968d63fa412f39b，debate blob 4f34ffbf48d3c1d84f683dca83d9d9933fde70d4；评论正文SHA256 022def49675a4c19e657a10a0839f7ba252294e8525b0cfd5d35c725d9e5f9cb。仅释放本轮自己的声明，不声称网关租约或外部fencing。独立Agent实际讨论NOT_RUN。
+直接GitHub原通道CAS声明；未声称网关租约或外部fencing。R6证据blob 758ead416acc80cdf13c3ea7a78f01ab7a415c52；Q06问题文件blob 3c9d5634de49ea14bbc31db0c4af2e9221e10f14。原R5结算历史保留在§9及旧快照。
