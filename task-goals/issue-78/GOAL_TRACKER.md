@@ -7,10 +7,10 @@
 - requirements_revision: 2
 - tracker_branch: topic/TOPIC-019/frontier-ai-pacing-20261202
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
-- 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R8 双公司真实研发中断与财务/能力对齐；待七项根因及Q01–06综合证据审查。
+- 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R9 七项根因与Q01–Q06统一综合候选稿完成；待真实独立正反方与证据审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R8真实研发中断与经济约束证据，推进AC01–05，revision 2不变）；状态一致性：CONSISTENT（R8证据和Issue事件已回读，原合同不变）。
-- Issue同步状态: SYNCED（R8事件7364266399已回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（R9根因、因果边及反证综合，AC01–05，revision 2不变）；状态一致性：R9同步待结算，原R8已结算。
+- Issue同步状态: ISSUE_SYNC_PENDING（本轮原通道CAS事务，待唯一事件回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -68,6 +68,8 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 - R8：[双公司实际研发中断、能力与经济约束](../../topics/frontier-ai-pacing/r8-event-economics-20261203.md) 已写入并回读。18组来源注册（含既有及同事件资料），按事件/披露/行动/恢复时间区分11项记录。OpenAI官方确认9-20→10-01暂停11天；Anthropic招股书承认历史失败或不达预期训练造成资源损失，10月超过1个月延期与11月最少6周计划是否重叠未知，不累加。Anthropic Q2→Q3收入/算力及基础设施费用2.08→1.72（未舍入值环比−17.31%），SEC归因高价短期算力等；OpenAI收入与能力增量Q3反弹。外部反证METR Anthropic AECI1.9倍、OpenAI固定留出集损失下降斜率4–10倍；AISI 12-01同一受控任务两代模型推理估计成本下降60.84%。真实局部工程约束有据，经济动机及私有同预算效率UNKNOWN，独立Agent审查未完成。AC01–05 PARTIAL。
 
+- R9：[七项根因、六项用户研究问题、证据与反证综合候选稿](../../topics/frontier-ai-pacing/r9-integrated-causes-20261203.md) 已写入并回读；关键来源J01–13按事实/立场/机制/未知及同源关系分级。METR 11-20任务全生命周期成本估计：控制人类任务时长，高成本组平均2.9倍、50%时间跨度约为低成本组1/2.9，增长倍增期相近，R²残差关系约0.14；非公司实际训练成本。外部评估J11：11周、2.5 FTE，存在访问审批、删节与算力分配核验取消，但保留方法和结论独立权；不能推出外审无效或逃责动机。研发自动化、实际环境/验证积压及中断有证据；完整RSI、普遍不可预测、内部同预算RL效率、真实商业动机仍未知；持续整体能力减速未获支持。完成README/来源账本/Q01–06/原三方任务书更新；5个本轮修改文件逐一回读，51处仓内相对链接指向15个唯一文件，15/15可读，7/7根因、6/6问题、13/13来源组ID覆盖，5/5在原PR #79。结构核验PASS；综合PASS_WITH_LIMITS，独立投稿NOT_RUN、未核所有外链或全部全文、未合并PR，AC01–05整体仍PARTIAL。
+
 ## 5. 阻断与未受影响工作
 | 问题 | 影响 | 继续工作 | 决定 |
 |---|---|---|---|
@@ -91,8 +93,10 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 2026-12-03 R8：核对原始公司披露、独立调查与SEC财务，完成实际事件与季度公开能力/经济时间对齐；将H6局部研究收敛至原WHY-only综合，保留强反证与缺失字段，原合同不变。
 
+2026-12-03 R9：原R4–R8证据按原WHY-only合同收敛成候选综合，补充任务验证成本与外部审查边界，扩展原三角色任务书至Q06（3×6=18个审查单元而非18个Agent），同步专题索引并完成有界结构检查。研究合同不变，不继续无边界搜集。
+
 ## 7. 下一步
-**当前唯一下一步：** 依原AC01–05及Q01–06三方审查框架，整合R4七项根因、R5–8增量为可审阅原因—实际问题—证据强度—因果箭头—为何时间相关—最强反证—缺口矩阵；逐条核查原始来源与同源依赖，更新专题README和来源索引并检查链接/结构。独立投稿和未执行的复现如实NOT_RUN，不能冒充独立审查；不新增无边界子研究，不研究降速方案，不远程执行，不擅自合并PR。
+**当前唯一下一步：** 依原Round 01任务书收集真正独立的A/B/C对Q01–Q06逐项证据与反证投稿，以R9统一稿为候选、C先独立重建证据再核A/B；只针对实质异议补缺，不假造角色或回执。没有真实独立投稿时保留NOT_RUN，AC05不验收，不研究降速方案、不启动远程/Codex Exec、不擅自合并PR。
 
 ## 8. 每次继续前恢复核对
 读取原 Issue、唯一 Tracker 及锁定 SHA 的 ENTRY/CONTINUE；核实真实证据与状态；判断目标偏差和一致性；重新决定最高价值动作；按实际权限提交并双回读；未知外部效果不重复写。
@@ -112,16 +116,16 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 
 | 2026-12-03 / R8 | 双公司实际研发中断、季度能力与财务对齐；SEC与外部反证核查 | AC01–05 | [R8](../../topics/frontier-ai-pacing/r8-event-economics-20261203.md) | D0；描述性PASS_WITH_LIMITS；私有成本、真实动机及独立审查未知 | 七根因/Q01–06统一候选原因证据矩阵与专题入口结构审计 |
 
+| 2026-12-03 / R9 | 七根因及六问题综合候选矩阵；13组来源分级及同源映射；专题入口、来源索引和三方任务书；5文件、51相对链接/15唯一目标结构核验 | AC01–05 | [R9](../../topics/frontier-ai-pacing/r9-integrated-causes-20261203.md) | D0；结构PASS；综合PASS_WITH_LIMITS；独立角色NOT_RUN、内部数据/完整复现仍缺 | 原三方真实独立审查与有界异议处理 |
+
 ## 10. 最近一次状态一致性回读
-- active_event_key: none
-- active_digest: none
-- writer_owner: none
+- active_event_key: TOPIC-019-R9-INTEGRATED-CAUSES-20261203
+- active_digest: evidence_blob:9a8b608a70ad29c51069aaff21f91bb32417cf63
+- writer_owner: web-r9-20261203
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: SYNCED
+- write_state: CLAIMED
 - last_synced_event_key: TOPIC-019-R8-EVENT-ECONOMICS-20261203
 - issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364266399
-- claim_tracker_blob: adb6fad665447fd9dff0d8a3ad0c49b848ef1b73
-原通道CAS声明；未声称网关租约或外部fencing。R8证据blob 4547d06daddf86b5f157ce4eed3efc131fdfca75；R7结算保留在§9及历史快照。
-
-R8结算回执：评论7364266399，正文SHA256 76cc48ec6ae5c32bc41bb0a4d9224be695fcf4ff68b3d836fb9a6708fc54313f；评论写入后已验证，按原CAS声明结算并释放本轮owner。
+- claim_tracker_blob: none
+原通道CAS声明；未声称网关租约或外部fencing。R9综合证据blob 9a8b608a70ad29c51069aaff21f91bb32417cf63；README 614ac3e4b2aa970b24364c19ed5e09b4f1657f4f；sources 829f7037799b1294dd7daee11cea7fdf672866f0；questions 9de2cdb75039ed5b08acb41e89ae25d2a6064319；Round 01 a02e3385fc0cb53c065c12ffd1c39ba914272ac3。R8结算保留在§9及历史快照。
