@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R7 强化学习边际收益与真实训练环境验证瓶颈证据；待两公司事件与机制综合审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06训练效率与Q01–03真实机制证据推进AC01–05，revision 2不变）；状态一致性：R7同步待结算，原R6已结算。
-- Issue同步状态: ISSUE_SYNC_PENDING（本轮原通道CAS事务，待唯一事件回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06训练效率与Q01–03真实机制证据推进AC01–05，revision 2不变）；状态一致性：CONSISTENT（R7证据和Issue事件已回读，原合同不变）。
+- Issue同步状态: SYNCED（R7事件7364096627已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -107,13 +107,15 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-03 / R7 | RL边际收益原始证据及反例；15格重算；二元奖励信号概率；真实RL训练验证/返工瓶颈 | AC01–05 | [R7](../../topics/frontier-ai-pacing/r7-rl-marginal-returns-20261203.md) | D0；描述性PASS_WITH_LIMITS；未训练/未独立复现，私有成本/奖励分布UNKNOWN | 双公司真实事件与原因时间线综合审查 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R7-RL-MARGINAL-RETURN-20261203
-- active_digest: evidence_blob:8bd0893ab05699eb93ee8cf79d224bd79341a7d5
-- writer_owner: web-r7-20261203
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-R6-ECI-GROWTH-20261203
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7362863491
-- claim_tracker_blob: none
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R7-RL-MARGINAL-RETURN-20261203
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7364096627
+- claim_tracker_blob: 7e7a8f36baf4981b3641f6282cb8c2ece072dd1c
 原通道CAS声明；未声称网关租约或外部fencing。R7证据blob 8bd0893ab05699eb93ee8cf79d224bd79341a7d5；R6结算保留在§9及历史快照。
+
+R7结算回执：评论7364096627，正文SHA256 d50442b1b2bcddaf65e401b5844482d486a5d10ac06ba089e6ed3a910b3e348f；评论写入后已验证，按原CAS声明结算并释放本轮owner。
