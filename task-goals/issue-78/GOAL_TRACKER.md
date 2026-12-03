@@ -9,8 +9,8 @@
 - tracker_path: task-goals/issue-78/GOAL_TRACKER.md
 - 所属源仓库: fweiger/AI_book；创建: 2026-12-02；更新: 2026-12-03；当前阶段: R6 Q06公开能力前沿实算；待固定预算训练收益证据和真实独立审查。
 - 项目入口: [专题 README](../../topics/frontier-ai-pacing/README.md)
-- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06证据检验推进AC01/02/04/05，revision 2不变）；状态一致性：当前R6同步待结算，原R5已结算。
-- Issue同步状态: ISSUE_SYNC_PENDING（本轮直接CAS事务，尚待唯一事件回读）。
+- 最新规范 Issue: 2026-12-03 GET 回读；目标偏差：D0（Q06证据检验推进AC01/02/04/05，revision 2不变）；状态一致性：CONSISTENT（R6证据和Issue事件已回读，原合同不变）。
+- Issue同步状态: SYNCED（R6事件7362863491已回读）。
 
 ## 1. 批准目标基线
 ## Goal
@@ -101,13 +101,15 @@ revision 1原合同保留于[历史快照](https://github.com/fweiger/AI_book/bl
 | 2026-12-03 / R6 | Q06登记；73条模型记录月末公开前沿、3/6/12月窗口、8–11月端点敏感性；METR交叉核验 | AC01/02/04/05 | [R6](../../topics/frontier-ai-pacing/r6-eci-growth-20261203.md) | D0；描述性PASS_WITH_LIMITS，官方新CSV及真实成本未取得，独立QA未做 | 固定预算RLVR边际收益原始证据审查 |
 
 ## 10. 最近一次状态一致性回读
-- active_event_key: TOPIC-019-R6-ECI-GROWTH-20261203
-- active_digest: evidence_blob:758ead416acc80cdf13c3ea7a78f01ab7a415c52
-- writer_owner: web-r6-20261203
+- active_event_key: none
+- active_digest: none
+- writer_owner: none
 - writer_epoch: none
 - lease_expires_at: none
-- write_state: CLAIMED
-- last_synced_event_key: TOPIC-019-R5-USER-HYPOTHESES-20261202
-- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7336664571
-- claim_tracker_blob: none
+- write_state: SYNCED
+- last_synced_event_key: TOPIC-019-R6-ECI-GROWTH-20261203
+- issue_event: https://github.com/fweiger/AI_book/issues/78#issuecomment-7362863491
+- claim_tracker_blob: 601ddbdb8982bfe6d3b151faf0aa980e907f2101
 直接GitHub原通道CAS声明；未声称网关租约或外部fencing。R6证据blob 758ead416acc80cdf13c3ea7a78f01ab7a415c52；Q06问题文件blob 3c9d5634de49ea14bbc31db0c4af2e9221e10f14。原R5结算历史保留在§9及旧快照。
+
+R6结算回执：评论7362863491，正文SHA256 ea704f16549ce6e4ee935ad0de056e928976409335931c093d24e54dc861f334；评论写入后已验证，按原CAS声明结算并释放本轮owner。
