@@ -1,6 +1,6 @@
 # 翟东升：人口、货币、全球化与技术权力——文献地图与研究假说
 
-2026-12-06 · [研究入口 #80](https://github.com/fweiger/AI_book/issues/80) · V0.1 候选研究笔记（非正式知识图谱节点）
+2026-12-06 · [研究入口 #80](https://github.com/fweiger/AI_book/issues/80) · V0.2 候选研究笔记（非正式知识图谱节点）
 
 ## 1. 来源与证据边界
 
@@ -25,7 +25,7 @@ S01：新浪《一虎谈》2026-11-12，胡一虎对话翟东升：《当逆全�
 | ID | 文献/来源 | 已获得的证据级别 | 对应研究 |
 | --- | --- | --- | --- |
 | L01 | [人大作者主页](https://cesruc.ruc.edu.cn/info/1020/1038.htm) | 官方研究方向与书目 | 中国对外经济、货币金融国际政治经济学、战略思想史 |
-| L02 | 《货币、权力与人：全球货币与金融体系的民本主义政治经济学》（2019前后出版，版本待核）；[高校馆藏](https://opac.sicau.edu.cn/opac/book/da914504d29ae77205290557e93ddd6d)，[公开目录](https://www.yuntaigo.com/book.action?recordid=a21sbnpoaGM5Nzg3NTIwMzQ0MDI5) | 书目、目录、简介 | 货币国际化指数及幂律、债务计价币种、远端利率与人口春秋比、汇率定价 |
+| L02 | 《货币、权力与人：全球货币与金融体系的民本主义政治经济学》（2019，中国社会科学出版社，391页，ISBN 978-7-5203-4402-9）；[高校馆藏](https://opac.sicau.edu.cn/opac/book/da914504d29ae77205290557e93ddd6d)，[公开目录](https://www.yuntaigo.com/book.action?recordid=a21sbnpoaGM5Nzg3NTIwMzQ0MDI5) | 书目、目录、简介 | 货币国际化指数及幂律、债务计价币种、远端利率与人口春秋比、汇率定价 |
 | L03 | 《中国为什么有前途——对外经济关系及其战略潜能》；见L01 | 官方书目 | 对外经济关系、产业优势与国家战略 |
 | L04 | 《平行与竞争：双循环时代的中国治理》（2021）；[公开目录与前言节选](https://www.megbook.com.tw/mall/detail.jsp?proID=3659057) | 目录/节选 | 脱嵌、双循环、平行体系 |
 | L05 | 翟东升、朱煜《缠斗：中美经贸重构与全球经济新秩序》；[国家会计学院图书馆](https://www.nai.edu.cn/lib/info/1042/9991.htm)，[人大官方节选](https://www.sgas.ruc.edu.cn/xwgg/yjyxw/f1a3ff59a5894391b7b0db77951c08b4.htm) | 书目、目录与节选 | 主场全球化、AI竞争、金砖币、未来起点收入、无锚体系福利国家 |
@@ -72,3 +72,52 @@ S01：新浪《一虎谈》2026-11-12，胡一虎对话翟东升：《当逆全�
 ## 7. 下一轮验收
 
 优先取得L02相关章节，明确春秋比原始年龄定义、公式、样本、利率口径及原有证据；对照生命周期与自然利率研究，确定是否值得独立跨国样本外复现。预测账本保留原始日期、预测对象、窗口、方向、幅度缺失情况和结果标准；本次不事后修订作者原预测。所有模块当前 NOT_RUN（实证），文献地图为 PARTIAL（尚未全面检索/精读）。新专题编号、正式B/C节点在审核后决定；不另建多个子Issue。
+
+## 8. V0.2 文献复核：理论定义、竞争性机制及新增边界（2026-12-06）
+
+本轮是原合同下的文献研究，不是实证任务。核对公开作者文章、馆藏、目录与独立学术文献摘要；未取得L02完整章节的合法可读版本，不能宣称精读。原有Q-ID不变。
+
+### 8.1 L02 书目与原始定义
+
+- 2019，中国社会科学出版社，391页，ISBN 978-7-5203-4402-9。两处独立馆藏：[西北政法大学](https://libm.nwupl.edu.cn/bookInfo_01h0186212.html)、[山东财经大学](https://libsys.sdufe.edu.cn/mspace/searchDetailLocal/m4c89cfad8e497280512513052972a9d9)；后者注明参考文献在369—387页。
+- [公开目录](https://www.yuntaigo.com/book.action?recordid=a21sbnpoaGM5Nzg3NTIwMzQ0MDI5)确认第二章讨论货币国际化指数与幂律、第三章第三节讨论远端利率与人口春秋比、第五章讨论汇率实证及双层博弈、第六章讨论债务与评级。目录只能定位研究问题，不提供模型参数或实证结果。
+- **定义纠偏**：L12 [作者署名公开文章《不应以好坏论平民主义浪潮》](https://cesruc.ruc.edu.cn/info/1004/1411.htm)明确给出春季人口0—22岁（净消费者）、秋季人口42—65岁（净储蓄者）。故候选指标 SPR = N(0..22)/N(42..65)，年龄端点暂按包含处理。相比访谈的口语近似范围，应优先使用该书面口径；书内是否完全一致、原始数据和回归尚待精读核实。
+- 作者机制：年轻消费者减少、储蓄人口增加，资本相对充裕，长期利率下降；进一步推导消费市场相对重要性与金融资本权力变化。前者是待检验经济机制，后者是政治经济学推论，不能用同一回归证明二者。
+
+### 8.2 Q01：人口春秋比与长期利率的竞争性理论
+
+| ID | 独立文献（公开摘要已读） | 证据作用 |
+| --- | --- | --- |
+| E01 | Carvalho, Ferrero & Nechio (2016), Demographics and real interest rates: Inspecting the mechanism, European Economic Review. [DOI](https://doi.org/10.1016/j.euroecorev.2016.04.002) | 支持人口机制但不验证春秋比；寿命延长推动退休储蓄，人口增速下降同时提高人均资本并改变退休抚养比，后两者影响可能相反 |
+| E02 | Carvalho, Ferrero, Mazin & Nechio (2023，2025修订), Demographics and Real Interest Rates Across Countries and Over Time. [旧金山联储](https://www.frbsf.org/research-and-insights/publications/working-papers/2023/11/demographics-and-real-interest-rates-across-countries-and-over-time/) | 多国模型显示金融开放程度影响本国对全球人口与利率的敏感度；不宜把国内人口单独视为决定因素 |
+| E03 | Goodhart & Pradhan (2017), Demographics will reverse three multi-decade global trends. [BIS WP656](https://www.bis.org/publications/working-paper-656-demographics-will-reverse-three-multi-decade-global-trends) | 竞争性预测：劳动力供给收缩、老龄化可能抬升实际利率、工资与通胀，但债务存量可能约束此过程 |
+| E04 | Borio 等 (2017), Why so low for so long? A long-term view of real interest rates. [BIS WP685](https://www.bis.org/publications/working-paper-685-why-so-low-so-long-long-term-view-real-interest-rates) | 1870—2016年19国长期样本对传统储蓄投资解释提出反证，货币制度变化可能更重要；不能只看1980年代后的下降趋势 |
+| E05 | Monetary policy along the yield curve: why can central banks affect long-term real rates? [BIS WP1246](https://www.bis.org/publications/working-paper-1246-monetary-policy-along-yield-curve-why-can-central-banks-affect-long-term-real-rates) | 持久货币政策冲击可影响长期实际利率，提供央行政策与生命周期相互作用的替代解释 |
+
+候选研究分三层：A. 10年名义国债收益率 = 预期短期实际利率路径 + 预期通胀路径 + 期限溢价（简化分解）；B. 长端实际利率与远期实际利率分别建模，不混同不可观测r*；C. 政治经济权力须另用金融业利润、收入分配等指标检验。对人口比值建立简单基准：仅滞后利率/通胀/增长/财政和全球利率；加入SPR后比较滚动样本外误差。预先冻结0—22与42—65；其他年龄区间仅作敏感性分析；控制共同趋势、非平稳性、养老金制度及跨境资金流。没有增量解释力即削弱Q01，不以相关性证明因果。NOT_RUN。
+
+### 8.3 Q03：货币国际化的幂律与主导货币机制
+
+- [人大国际货币研究所RII介绍](https://www.imi.ruc.edu.cn/zjgzs/lj2/IMIsdlj1/59bb4160482644248992c2ce5ed0f7dd.htm)确认其综合贸易、投资、储备等维度。该机构指数是独立候选口径，不默认等于L02作者团队的指标，后者权重和样本仍待核对。
+- E06：Gopinath & Stein (2021), Banking, Trade, and the Making of a Dominant Currency, QJE 136(2), 783–830. [DOI](https://doi.org/10.1093/qje/qjaa036)。贸易计价与安全资产需求的互补能内生产生主导货币，且可带来融资优势。支持集中机制的可能性，不证明份额必然呈幂律。
+- E07：Gopinath et al., Dominant Currency Paradigm, [NBER WP22943](https://www.nber.org/papers/w22943)。使用覆盖全球约91%贸易的双边贸易数据等检验主导货币计价，美元汇率对价格传导的影响可能大于双边汇率。扩展Q04：必须区分结算、计价、债务币种与储备份额。
+- 可检验模型：份额排序s(r) = C*r^(-alpha)仅为候选形式，原书具体函数待核。每年按同一统计范围分别拟合储备、跨境支付、外汇交易、债券计价；和指数、对数正态等替代分布比较；样本货币少时明确无法稳健识别尾部。即使拟合通过，也不能直接推导未来人民币份额、跃迁时点或美元必然衰落。NOT_RUN。
+
+### 8.4 Q06：无锚货币与美债特权的两个作者论证
+
+- L07 [翟东升、梁坤，2023-03-16，《国际货币体系变革的可能方案》](https://news.ruc.edu.cn/687462339499462.html)，人大转载作者原文已读公开内容：提出商品篮子作为价值锚、可兑付安排及国际发行收益共享机制。这不等于恢复单一黄金本位；应检验商品价格波动、流动性、发行约束、治理和危机弹性。
+- L06 [翟东升、王雪莹，2024，《美国国债的嚣张特权与新时代的中国选择》](https://cnki.istiz.org.cn/kcms/detail/detailall.aspx?dbcode=CJFD&dbname=CJFD2024&filename=xdgg202404001)，摘要已读：作者提出既有国际货币制度下美债信用与扩张可持续性的强命题。研究者需区分名义本币偿付能力、实际购买力、通胀风险、期限溢价、债务利息负担和国际需求；E06的主导货币融资优惠不证明无上限的债务可持续。全文模型与证据未取得。
+- Q06增加反例：便利收益下滑、储备多元化、财政主导、实际利息/增长差、初级财政收支变化；不把作者的强主张当作会计恒等式。
+
+### 8.5 从原著目录补齐三个方向（原模块内扩展，不新增任务）
+
+| 子问题 | 定位 | 下一步 |
+| --- | --- | --- |
+| Q05a 可贸易/非贸易部门 | L02第一章第五节 | 区分生产率、价格水平、实际汇率与产业升级；对照Balassa–Samuelson理论，不能直接用PPP GDP推导国际权力 |
+| Q09a 金融权势与实体产业 | L02第四章 | 研究金融利润、监管、游说、产业投资、收入分配之间的关系；区分技术变迁、全球化、监管因果 |
+| Q06a 债务币种及评级权力 | L02第六章 | 研究债务币种错配、主权利差及信用评级的独立作用；区分本币债与外币债、再融资与偿付能力 |
+
+### 8.6 当前验收及唯一下一步
+
+- 书目核验 PASS；作者公开文章明确年龄定义 PASS（但不等于原书章节复核）；独立竞争性文献摘要对照 PASS；原著全文和相关回归表获取 PARTIAL；实证 NOT_RUN。
+- 下一步：通过馆藏/合法电子书渠道获得L02第二章第二节与第三章第三节原文，核对指标公式、货币份额权重、原始样本、图表及作者参考文献，再决定是否启动独立数据复现。不得把本轮设计写成回测结果。
