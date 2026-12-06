@@ -5,3 +5,5 @@
 - [2026-12-07：货币国际化历史及指标口径](2026-12-07-currency-history-and-metrics.md)
 
 - [2026-12-07：国际货币指数与幂律定义](2026-12-07-currency-index-and-power-law.md)
+
+- [2026-12-07：人口春秋比、生命周期与长期利率](2026-12-07-demographic-spring-autumn-rates.md)
