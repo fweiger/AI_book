@@ -9,3 +9,5 @@
 - [2026-12-07：人口春秋比、生命周期与长期利率](2026-12-07-demographic-spring-autumn-rates.md)
 
 - [2026-12-07：人口队列、住房与汇率](2026-12-07-demography-housing-and-fx.md)
+
+- [2026-12-07：经济冲击、制度适应与历史证据](2026-12-07-economic-shocks-and-institutions.md)
