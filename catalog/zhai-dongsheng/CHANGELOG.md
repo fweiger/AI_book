@@ -32,3 +32,5 @@
 - 2026-12-07：新增[17美国制造业、金融化、能源与人口](17-us-industry-finance-energy-demography.md)，核对课程第五、六节的BLS就业、BEA利润、Fed资产、IEA光伏与人口普查局预测表；区分历史版本、描述统计及因果解释，原图仍待核。[会话记录](sessions/2026-12-07-us-industry-finance-energy-demography.md)。
 
 - 2026-12-07：新增[18美元体系、全球资源动员与收入分配](18-us-global-income-and-dollar-system.md)，核对课程第一、二节的BEA历史版本、大象曲线原图、作者回应与独立反证；完成六节删节讲稿第一轮主题证据覆盖，不等于视频逐讲精读。[会话记录](sessions/2026-12-07-us-global-income-and-dollar-system.md)。
+
+- 2026-12-07：新增[19原始作品与资料缺口总表](19-source-works-and-gaps.md)及[机器可读来源登记](source-url-registry.json)，基于18份已合并笔记和29个目录条目审计233个不同URL，区分同源版本、合集与独立作品；未重新访问全部外部来源，不作实证。[会话记录](sessions/2026-12-07-source-works-and-gaps.md)。
