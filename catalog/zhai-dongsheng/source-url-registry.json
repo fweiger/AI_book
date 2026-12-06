@@ -1,0 +1,2993 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "723f327f4e1adc0b7e313e86c406a46b6af73eab",
+  "scope": "V/T table rows and numbered notes 01–18 only; not all repository files or all author works",
+  "counting_method": "Exact HTTP(S) URLs in inline Markdown links; no semantic or redirect normalization; repeated citations retained with original line positions; not independent work count or current link verification.",
+  "counts": {
+    "catalog_rows": 29,
+    "catalog_link_occurrences": 33,
+    "catalog_distinct_urls": 33,
+    "notes": 18,
+    "note_link_occurrences": 260,
+    "note_distinct_urls": 211,
+    "combined_distinct_urls": 233,
+    "combined_external_distinct_urls": 229,
+    "combined_internal_distinct_urls": 4
+  },
+  "documents": [
+    {
+      "path": "catalog/zhai-dongsheng-lectures.md",
+      "sha": "8502b9bd4162ae160e5544bf7ca5b1c38a1c07ed"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+      "sha": "aaa3fc920ce01d8466b1bd4b78b011e01a4a24df"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+      "sha": "0584e0d24f73ea1bc4a8c7d2e60a93ea44394534"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+      "sha": "e60962cc3cb0b2faf4cc3e1fe99f3cbffaf7c385"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+      "sha": "807c003e806622414d04a51b6cd7525059740cbb"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+      "sha": "5ba9b1b55ac6350e8dd753d8fe61b1c7e74cefd8"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+      "sha": "c0ed919e6427d04c2ad8481bbd3daca594d19cd3"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+      "sha": "9517fdc061483ee12ea1aaff4739da9643c727f0"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+      "sha": "308e094f357db21f0684735fb97724d195421098"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+      "sha": "5f23313d596f07e0ad4f9342beea7e0a0fdc7d9f"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+      "sha": "afa8352ca232463aab9a00598309b03d4c3ec9ee"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+      "sha": "0257960a61f4e3d2a56032a0b68e1b1cfa971b1a"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+      "sha": "4875c707b5045a8337de8f86ef0913e42372a897"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+      "sha": "92b550e01d605e5d9b5dbf2bed7b3d125a287a20"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+      "sha": "5097cd22bae15d79ca73644442ec56b70102d705"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+      "sha": "adef2e4b896d7e41fec3ab865000fe1ea069e35f"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+      "sha": "2fa69dbbbd51784334ae75f2968048c0d2475cfa"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+      "sha": "6c1176bb85cc76ae031964de4456bc407fc3106d"
+    },
+    {
+      "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+      "sha": "508fddb85e8da8a3b704512935702299970ee388"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://academic.oup.com/qje/article/141/4/2675/8761769",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 7,
+          "label": "Vivalt等，QJE 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.1062",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 30,
+          "label": "预印本"
+        }
+      ]
+    },
+    {
+      "url": "https://biblioguias.cepal.org/cepal-75-en/decade-50",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 23,
+          "label": "联合国拉美经委会中心—外围思想史"
+        }
+      ]
+    },
+    {
+      "url": "https://blogs.worldbank.org/en/developmenttalk/rebuttal-elephant-graph-discussion-or-elephants-are-tough-animals",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 35,
+          "label": "Lakner与Milanovic 2016-10-04回应"
+        }
+      ]
+    },
+    {
+      "url": "https://bmjopen.bmj.com/content/16/10/e123343",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 30,
+          "label": "2026年BMJ Open范围综述"
+        }
+      ]
+    },
+    {
+      "url": "https://cesruc.ruc.edu.cn/info/1004/1251.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 7,
+          "label": "翟东升《关键在波动而非压力——从拿破仑大陆封锁体系的失败看经济战规律》"
+        }
+      ]
+    },
+    {
+      "url": "https://cesruc.ruc.edu.cn/info/1004/1258.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 6,
+          "label": "《欧盟产业发展停滞的结构主义政治经济学分析》"
+        }
+      ]
+    },
+    {
+      "url": "https://cesruc.ruc.edu.cn/info/1004/1411.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 7,
+          "label": "翟东升《不应以好坏论平民主义浪潮》"
+        }
+      ]
+    },
+    {
+      "url": "https://cesruc.ruc.edu.cn/info/1020/1038.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 42,
+          "label": "中国人民大学作者主页",
+          "catalog_id": "T03"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 27,
+          "label": "作者主页"
+        }
+      ]
+    },
+    {
+      "url": "https://cnki.istiz.org.cn/kcms/detail/detailall.aspx?dbcode=CJFD&dbname=CJFD2024&filename=xdgg202404001",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 13,
+          "label": "美国国债的嚣张特权与新时代的中国选择"
+        }
+      ]
+    },
+    {
+      "url": "https://data.bis.org/topics/DER/tables-and-dashboards",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 11,
+          "label": "D11.3"
+        }
+      ]
+    },
+    {
+      "url": "https://data.bis.org/topics/GLI",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 26,
+          "label": "BIS全球流动性指标"
+        }
+      ]
+    },
+    {
+      "url": "https://data.bis.org/topics/IDS",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 13,
+          "label": "BIS IDS"
+        }
+      ]
+    },
+    {
+      "url": "https://data.bis.org/topics/LBS",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 12,
+          "label": "BIS LBS"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 34,
+          "label": "BIS LBS"
+        }
+      ]
+    },
+    {
+      "url": "https://data.bis.org/topics/LBS/tables-and-dashboards",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 12,
+          "label": "A1/A6表"
+        }
+      ]
+    },
+    {
+      "url": "https://data.imf.org/en/Datasets/COFER/Frequently-Asked-Questions",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 7,
+          "label": "FAQ"
+        }
+      ]
+    },
+    {
+      "url": "https://data.imf.org/en/datasets/IMF.STA%3ACOFER",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 7,
+          "label": "IMF COFER"
+        }
+      ]
+    },
+    {
+      "url": "https://data.imf.org/en/news/imf%20data%20brief%20march%2027",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 19,
+          "label": "2026-03-27发布的2025Q4快照"
+        }
+      ]
+    },
+    {
+      "url": "https://data.wto.org/dataset/dideliveredservices",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 22,
+          "label": "数据门户"
+        }
+      ]
+    },
+    {
+      "url": "https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-187-revealing-generational-economy-essential-system-risk",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 25,
+          "label": "UN DESA政策简报187"
+        }
+      ]
+    },
+    {
+      "url": "https://detail.youzan.com/show/goods?alias=1yhjw9b71rrq4bg&from_source=gbox_seo",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 9,
+          "label": "出版社目录及样章"
+        }
+      ]
+    },
+    {
+      "url": "https://dhc.ink/archives/hu-yi-hu-dui-hua-di-dong-sheng-dang-ni-quan-qiu-hua-cheng-wei-yi-chang-chao-guo-30-nian-de-chang-pao-wo-men-jiang-mian-lin-shi-me",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 7,
+          "label": "第三方访谈转写"
+        }
+      ]
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/180011533276650040/pdf/129184-JRN-WBER-30-2-PUBLIC-Global-Income-Distribution.pdf",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 30,
+          "label": "世界银行公开原文"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.dcn.2026.101673",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 14,
+          "label": "Troller-Renfree等，DCN 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.euroecorev.2016.04.002",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 19,
+          "label": "Carvalho等，2016"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.euroecorev.2020.103535",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 16,
+          "label": "Bielecki等，EER 2020"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jedc.2021.104209",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 17,
+          "label": "Papetti，JEDC 2021"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jhe.2026.102144",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 16,
+          "label": "Lin、Zhang、Zhao，Journal of Housing Economics 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jinteco.2022.103604",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 8,
+          "label": "2022前版"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S1537592714001595",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 38,
+          "label": "Gilens与Page，2014"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1017/S1740022806000076",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 16,
+          "label": "正式出版2006"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1086/666526",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 30,
+          "label": "DOI"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 16,
+          "label": "2012独立研究"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1086/685953",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 17,
+          "label": "正式出版2016"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/epolic/eiae042",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 16,
+          "label": "Acemoglu，Economic Policy 2025"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/oep/gpm028",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 17,
+          "label": "O'Rourke, 2007, Oxford Economic Papers"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/qje/qjaa004",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 15,
+          "label": "Autor等，QJE 2020"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/qje/qjaa006",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 15,
+          "label": "Hendren & Sprung-Keyser，QJE 2020"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/qje/qjaa036",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 33,
+          "label": "Gopinath & Stein 2021"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/qje/qjae044",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 14,
+          "label": "Brynjolfsson、Li、Raymond，QJE 2025"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/WBER/LHV039",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 30,
+          "label": "DOI"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1093/wbro/lkx002",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 9,
+          "label": "Banerjee等，WBRO 2017"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1111/j.1468-0297.2006.01045.x",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 13,
+          "label": "Mehlum, Moene & Torvik, Economic Journal 2006"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1136/bmjgh-2022-010968",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 28,
+          "label": "Pinna Pintor等，BMJ Global Health 2023"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1137/070710111",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 30,
+          "label": "Clauset、Shalizi、Newman (2009), SIAM Review"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1146/annurev-economics-081623-020909",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 18,
+          "label": "Felbermayr等, Annual Review of Economics, 2025"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1177/2053168015608896",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 38,
+          "label": "Bashir，2015"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/aer.109.4.1197",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 31,
+          "label": "Blanchard, Public Debt and Low Interest Rates, AER 2019"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/aer.20170011",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 44,
+          "label": "Autor等，AER 2020"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/app.2.1.86",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 14,
+          "label": "Akee et al., AEJ Applied Economics 2010"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/jep.33.2.3",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 21,
+          "label": "Acemoglu与Restrepo 2019"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/mac.20170114",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 14,
+          "label": "Aksoy等，AEJ Macro 2019"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/mac.20170367",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 15,
+          "label": "Eggertsson等，AEJ Macro 2019"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1257/pol.20190299",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 10,
+          "label": "Jones & Marinescu，AEJ Economic Policy 2022"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1787/662d712c-en",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 35,
+          "label": "OECD长期利率"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.3982/ECTA17945",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 15,
+          "label": "Egger et al., Econometrica 2022"
+        }
+      ]
+    },
+    {
+      "url": "https://doi.org/10.5089/9798400266966.002.A001",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 15,
+          "label": "IMF Selected Issues 2024，住房章节"
+        }
+      ]
+    },
+    {
+      "url": "https://dspace.mit.edu/entities/publication/0fcf7575-a092-4728-a0c5-077beda38427",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 16,
+          "label": "MIT接受稿摘要"
+        }
+      ]
+    },
+    {
+      "url": "https://files.gao.gov/reports/GAO-27-108795/index.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 32,
+          "label": "GAO 2026财年联邦债务审计"
+        }
+      ]
+    },
+    {
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2020-05-06/doc-iircuyvi1490633.shtml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 27,
+          "label": "2020年人民币资本输出论述"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 6,
+          "label": "正和岛访谈，新浪转载"
+        }
+      ]
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/csj/2026-06-09/doc-iniavmyp4978959.shtml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 51,
+          "label": "2026-06-09 对话翟东升：站在世界经济秩序新十字路口",
+          "catalog_id": "T12"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 12,
+          "label": "6月9日公开访谈"
+        }
+      ]
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/A445RC1A027NBEA",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 26,
+          "label": "国内企业利润A445RC1A027NBEA"
+        }
+      ]
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/A587RC1A027NBEA",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 26,
+          "label": "FRED金融利润A587RC1A027NBEA"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fweiger/AI_book/commit/a6a5f59767a09f684b1a5b275aa6cd53474dd704",
+      "kind": "internal_navigation",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 3,
+          "label": "a6a5f59"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fweiger/AI_book/issues/80",
+      "kind": "internal_navigation",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 2,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 2,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 2,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 3,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 3,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 3,
+          "label": "#80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 3,
+          "label": "Issue #80"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 3,
+          "label": "Issue #80"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fweiger/AI_book/issues/83",
+      "kind": "internal_navigation",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 30,
+          "label": "逆全球化独立研究 #83"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 2,
+          "label": "#83"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 3,
+          "label": "#83"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 13,
+          "label": "独立研究 #83"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fweiger/AI_book/pull/81",
+      "kind": "internal_navigation",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 2,
+          "label": "研究草稿 #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 2,
+          "label": "PR #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 2,
+          "label": "PR #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 30,
+          "label": "综合研究草稿 #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 3,
+          "label": "#81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 3,
+          "label": "#81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 3,
+          "label": "研究草稿 #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 13,
+          "label": "原稿 #81"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 15,
+          "label": "原稿 #81"
+        }
+      ]
+    },
+    {
+      "url": "https://globalsanctionsdatabase.com/publications/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 34,
+          "label": "Global Sanctions Data Base 官方版本史"
+        }
+      ]
+    },
+    {
+      "url": "https://hdr.undp.org/about/human-development",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 27,
+          "label": "UNDP人类发展框架"
+        }
+      ]
+    },
+    {
+      "url": "https://home.treasury.gov/data/treasury-international-capital-tic-system-home-page/help-files/estimating-holdings-of-treasury-securities",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 14,
+          "label": "持有估计说明"
+        }
+      ]
+    },
+    {
+      "url": "https://home.treasury.gov/data/treasury-international-capital-tic-system-home-page/tic-forms-instructions/securities-b-portfolio-holdings-of-us-and-foreign-securities",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 14,
+          "label": "美国财政部TIC"
+        }
+      ]
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/debt-limit",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 32,
+          "label": "美国财政部债务上限说明"
+        }
+      ]
+    },
+    {
+      "url": "https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 37,
+          "label": "美国财政部CFIUS说明"
+        }
+      ]
+    },
+    {
+      "url": "https://hss.cuhk.edu.cn/event/658",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 11,
+          "label": "全球货币体系的结构与变革——美元霸权与人民币国际化"
+        }
+      ]
+    },
+    {
+      "url": "https://jxyyj.ruc.edu.cn/CN/volumn/volumn_1900.shtml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 37,
+          "label": "原刊目录及摘要"
+        }
+      ]
+    },
+    {
+      "url": "https://k.sina.com.cn/article_6192937794_17120bb4202001yc7g.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 32,
+          "label": "新浪转载"
+        }
+      ]
+    },
+    {
+      "url": "https://lda.gov/filings/public/filing/search/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 38,
+          "label": "LD-1/LD-2检索"
+        }
+      ]
+    },
+    {
+      "url": "https://lda.gov/system/public/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 38,
+          "label": "国会LDA公开查询"
+        }
+      ]
+    },
+    {
+      "url": "https://lib.zust.edu.cn/info/1039/2019.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 29,
+          "label": "馆藏/书目"
+        }
+      ]
+    },
+    {
+      "url": "https://libm.nwupl.edu.cn/bookInfo_01h0186212.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 7,
+          "label": "馆藏"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 10,
+          "label": "货币、权力与人"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 7,
+          "label": "馆藏"
+        }
+      ]
+    },
+    {
+      "url": "https://live.worldbank.org/en/experts/b/branko-milanovic",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 36,
+          "label": "世界银行官方人物介绍"
+        }
+      ]
+    },
+    {
+      "url": "https://m.jiemian.com/article/8467810.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 7,
+          "label": "2022年《未来起点收入》授权转载移动页"
+        }
+      ]
+    },
+    {
+      "url": "https://m.szhgh.com/Article/opinion/xuezhe/2023-07-19/331132.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 49,
+          "label": "2023-07-19 合并文字稿",
+          "catalog_id": "T10"
+        }
+      ]
+    },
+    {
+      "url": "https://m.szhgh.com/Article/opinion/xuezhe/2026-01-30/397857.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 32,
+          "label": "2026年重刊"
+        }
+      ]
+    },
+    {
+      "url": "https://m.thepaper.cn/baijiahao_13033638",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 12,
+          "label": "我想谈谈人民币国际化的前景，以及怎么用人民币投资"
+        }
+      ]
+    },
+    {
+      "url": "https://news.ruc.edu.cn/1957257812171272194.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 10,
+          "label": "三位作者署名文章《大争之世中国如何把握主动》"
+        }
+      ]
+    },
+    {
+      "url": "https://news.ruc.edu.cn/687462339499462.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 43,
+          "label": "国际货币体系变革的可能方案",
+          "catalog_id": "T04"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 27,
+          "label": "2023年国际货币改革文章"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 9,
+          "label": "翟东升、梁坤：国际货币体系变革的可能方案"
+        }
+      ]
+    },
+    {
+      "url": "https://ntaccounts.org/web/nta/show/Interactive%20Data%20Explorer",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 34,
+          "label": "数据浏览"
+        }
+      ]
+    },
+    {
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/14/fact-sheet-memorandum-understanding-reached-israel/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 35,
+          "label": "白宫官方备忘录说明"
+        }
+      ]
+    },
+    {
+      "url": "https://opac.sicau.edu.cn/opac/book/da914504d29ae77205290557e93ddd6d",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 7,
+          "label": "书目介绍"
+        }
+      ]
+    },
+    {
+      "url": "https://population.un.org/dataportal/data/indicators/47/locations/900/start/2020/end/2024/metadata?df=2240d516-1eef-447d-930a-57668e7fcb45",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 33,
+          "label": "指标47元数据"
+        }
+      ]
+    },
+    {
+      "url": "https://population.un.org/wpp",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 33,
+          "label": "UN WPP 2024"
+        }
+      ]
+    },
+    {
+      "url": "https://publikationen.bundesbank.de/publikationen-en/research/research-brief/2026-84-trade-sanctions-950826",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 19,
+          "label": "Kwon等，德国央行研究简报，2026-07-29"
+        }
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39154171/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 29,
+          "label": "2024年BMC Public Health系统叙述综述"
+        }
+      ]
+    },
+    {
+      "url": "https://sis.ruc.edu.cn/ch/syzyzy/syzygzplzw/d2e6e33244834fd8a50738f57147b951.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 9,
+          "label": "十年回望，我们见证一个颠倒了的世界"
+        }
+      ]
+    },
+    {
+      "url": "https://space.nankai.edu.cn/mspace/searchDetailLocal/m488ca3462b32fd0ffdcabcd7dd4b31e2",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 9,
+          "label": "南开馆藏"
+        }
+      ]
+    },
+    {
+      "url": "https://stacks.cdc.gov/view/cdc/122047",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 47,
+          "label": "CDC 2021年生育最终统计"
+        }
+      ]
+    },
+    {
+      "url": "https://valtioneuvosto.fi/en/-/1271139/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 11,
+          "label": "芬兰政府最终报告，2020"
+        }
+      ]
+    },
+    {
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.103.6.2121",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 21,
+          "label": "Autor、Dorn、Hanson 2013"
+        }
+      ]
+    },
+    {
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20140529",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 12,
+          "label": "Aizer等，AER 2016"
+        }
+      ]
+    },
+    {
+      "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/carry-trades-and-volatility-risk",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 30,
+          "label": "法国央行，2026-02-11"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bea.gov/data/industries/gross-output-by-industry",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 19,
+          "label": "行业总产出定义"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bea.gov/itable/gdp-by-industry",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 19,
+          "label": "BEA行业GDP表"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bea.gov/news/2022/us-international-investment-position-fourth-quarter-and-year-2021",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 8,
+          "label": "2022-03-29国际投资头寸发布稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bea.gov/news/2022/us-international-transactions-fourth-quarter-and-year-2021",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 8,
+          "label": "BEA 2022-03-24国际收支发布稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/cheese/play/ep18266",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 17,
+          "label": "人民币汇率与人民币国际化",
+          "catalog_id": "V06"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11YydBVE4h/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 26,
+          "label": "2025柏林全球对话",
+          "catalog_id": "V08"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV14voNYCEx3/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 30,
+          "label": "全球货币体系的逻辑与汇率风险管理",
+          "catalog_id": "V12"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV179bszsEy2/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 25,
+          "label": "大众日报专访：中美博弈前瞻",
+          "catalog_id": "V07"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1944y1E7wB/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 33,
+          "label": "时代经济合集（7期）",
+          "catalog_id": "V15"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Em6aYaEKH/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 27,
+          "label": "图解美国政治经济：1–6讲合集",
+          "catalog_id": "V09"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 16,
+          "label": "V09六讲合集"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1FRiYBHEUL/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 32,
+          "label": "翟东升公开课与访谈合集（23期）",
+          "catalog_id": "V14"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1hu411q7vP/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 16,
+          "label": "以“未来起点收入”实现中国特色的共同富裕",
+          "catalog_id": "V05"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1j44y1H7Qk/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 29,
+          "label": "人民体系（上下集，题名标注PPT）",
+          "catalog_id": "V11"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1K4MsznENA/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 34,
+          "label": "美国如何影响中国和全球的财富分配（上下）",
+          "catalog_id": "V16"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1nT4y1q7WQ/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 12,
+          "label": "图解美国政治经济：第一讲",
+          "catalog_id": "V01"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 9,
+          "label": "BV1nT4y1q7WQ"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Ru411B7fK/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 15,
+          "label": "讲解“未来起点收入”的政策构想（合集）",
+          "catalog_id": "V04"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1sDAje9EWt/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 28,
+          "label": "另一转载",
+          "catalog_id": "V10"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tkVpzFEm3/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 31,
+          "label": "翟东升综合合集（33期）",
+          "catalog_id": "V13"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1US4y1T7DS/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 28,
+          "label": "中美关系、人民体系与未来起点收入",
+          "catalog_id": "V10"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 7,
+          "label": "人民体系专题演讲"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1uU4y127zj/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 13,
+          "label": "图解美国政治经济：第二讲",
+          "catalog_id": "V02"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 10,
+          "label": "BV1uU4y127zj"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wA4y1Z7ze/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 14,
+          "label": "图解美国政治经济：第六讲",
+          "catalog_id": "V03"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 14,
+          "label": "BV1wA4y1Z7ze"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/aer-2025/financial-conditions-changing-global-financial-system",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 28,
+          "label": "BIS 2025年度经济报告第二章"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/bulletin-124-monetary-policy-transmission-exchange-rates-role-currency-carry-trades",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 29,
+          "label": "BIS Bulletin 124，2026-05-06"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/bulletin-90-market-turbulence-and-carry-trade-unwind-august-2024",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 27,
+          "label": "BIS Bulletin 90，2024-08-27"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/qr-202312/global-liquidity-new-phase",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 26,
+          "label": "2023年方法回顾"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/triennial-central-bank-survey-foreign-exchange-and-over-the-counter-otc-derivatives-markets-2025",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 11,
+          "label": "BIS三年调查"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bis.org/publications/working-paper-328-federal-reserve-bank-england-and-rise-dollar-international-currency-1914-39",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 28,
+          "label": "BIS WP328 2010"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bls.gov/opub/btn/volume-9/forty-years-of-falling-manufacturing-employment.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 36,
+          "label": "BLS 2020年历史回顾"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 8,
+          "label": "BLS 2020年研究，表1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.boj.or.jp/en/research/wps_rev/lab/lab24e01.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 18,
+          "label": "日本央行研究综述，2024"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cbo.gov/publication/57539/html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 6,
+          "label": "CBO 2021财年预算回顾"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cbo.gov/publication/58268",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 23,
+          "label": "CBO FY2021预算图"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cbo.gov/publication/58781",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 26,
+          "label": "CBO 2019家庭收入分配报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cdc.gov/nchs/pressroom/releases/20221222.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 31,
+          "label": "2022-12最终报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db427.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 31,
+          "label": "CDC 2021-12最终报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1144.pdf",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 45,
+          "label": "美国人口普查局P25-1144"
+        }
+      ]
+    },
+    {
+      "url": "https://www.census.gov/data/tables/2023/demo/popproj/2023-summary-tables.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 46,
+          "label": "2023年人口预测系列"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cips.com.cn/kjjqgs/2025-12/01/article_2025120110410822232.shtml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 15,
+          "label": "CIPS官方转载报道"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 30,
+          "label": "CMS NHEA"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cms.gov/newsroom/press-releases/national-health-spending-2020-increases-due-impact-covid-19-pandemic",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 29,
+          "label": "CMS 2021-12-15发布的2020全国医疗支出"
+        }
+      ]
+    },
+    {
+      "url": "https://www.commonwealthfund.org/publications/issue-briefs/2020/jan/us-health-care-global-perspective-2019",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 32,
+          "label": "Commonwealth Fund 2020年跨国比较"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dedao.cn/ebook/detail?id=pAVMknaY9VDA6M7OjdpEvLnKm85rPw98DK3ZxykgeQJaRb4oBqNzGlX12boL1Nl9",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 7,
+          "label": "目录"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 6,
+          "label": "正版电子书目录"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 5,
+          "label": "《货币、权力与人》目录"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 7,
+          "label": "正版目录"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/other-publications/ire/article/html/ecb.ireart202306_02~8c333b3f27.el.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 28,
+          "label": "ECB 2023历史回顾"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/other-publications/ire/html/ecb.ire202606.cs.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 15,
+          "label": "2026报告图1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260602~f941e87516.en.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 25,
+          "label": "ECB 2026报告新闻稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=85&t=1",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 42,
+          "label": "EIA人均能源统计说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/abstract/book/9781451972511/ch001.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 10,
+          "label": "凯恩斯清算联盟方案1942/1943原文"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781557751973/ch004.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 19,
+          "label": "1992年研究第四章"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781557751973/ch005.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 16,
+          "label": "IMF 1992年研究第五章表16"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9798400276132/ch001.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 10,
+          "label": "IMF历史研究"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/view/journals/001/1994/041/article-A001-en.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 16,
+          "label": "IMF 1994年研究表2"
+        }
+      ]
+    },
+    {
+      "url": "https://www.elibrary.imf.org/view/journals/001/2026/193/article-A001-en.xml",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 18,
+          "label": "IMF WP 2026/193"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fec.gov/data/browse-data/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 39,
+          "label": "美国FEC竞选财务数据"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/who-can-and-cant-contribute/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 36,
+          "label": "FEC候选人资金来源规则"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fec.gov/help-candidates-and-committees/taking-receipts-pac/contributions-to-super-pacs-and-hybrid-pacs/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 36,
+          "label": "Super PAC规则"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fec.gov/updates/contribution-limits-2021-2022/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 36,
+          "label": "FEC 2021–2022限额"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fec.gov/updates/statistical-summary-24-month-campaign-activity-2019-2020-election-cycle/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 35,
+          "label": "FEC 2019–2020完整两年周期统计"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-accessible-20250718.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 25,
+          "label": "美联储2025研究及数据"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 14,
+          "label": "可访问数据和说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/faqs/how-does-the-federal-reserve-buying-and-selling-of-securities-relate-to-the-borrowing-decisions-of-the-federal-government.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 22,
+          "label": "美联储官方FAQ"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/2022-02-mpr-part2.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 38,
+          "label": "美联储2022年2月货币政策报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/May-2022-Federal-Reserve-Balance-Sheet-Developments.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 38,
+          "label": "2022年5月资产负债表报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 24,
+          "label": "Federal Reserve History"
+        }
+      ]
+    },
+    {
+      "url": "https://www.globalsanctionsdatabase.com/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 34,
+          "label": "官方使用条款"
+        }
+      ]
+    },
+    {
+      "url": "https://www.globalsanctionsdatabase.com/data/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 34,
+          "label": "数据说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/aggregate-demand-treasury-debt",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 30,
+          "label": "Krishnamurthy & Vissing-Jorgensen, The Aggregate Demand for Treasury Debt, JPE 2012"
+        }
+      ]
+    },
+    {
+      "url": "https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2022.01397",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 30,
+          "label": "CMS研究团队2021年NHE报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 41,
+          "label": "IEA Solar PV Global Supply Chains"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imf.org/en/Publications/FM/Issues/2023/04/03/fiscal-monitor-april-2023",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 16,
+          "label": "IMF Fiscal Monitor 2023-04"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imf.org/en/publications/wp/issues/2025/09/12/patterns-of-invoicing-currency-in-global-trade-in-a-fragmenting-world-economy-570297",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 8,
+          "label": "IMF 2025工作论文"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imi.ruc.edu.cn/docs/2020-12/cd65a38734bd49f58647365f2ece08af.pdf",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 21,
+          "label": "IMI《人民币国际化报告2018》发布稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imi.ruc.edu.cn/docs/2025-10/e0ed43fc6d3b4eac9c091a5f4e323ce8.pdf",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 22,
+          "label": "2025课题成果发布稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imi.ruc.edu.cn/IMIsd/fd78ef7737b64fd0ab851877e7472d4e.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 22,
+          "label": "IMI 2024年研究发布页面"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imi.ruc.edu.cn/mjsd/252b0f1fcdbc4b7cb20e4243783870d4.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 8,
+          "label": "从全球债务特权看世界经济的明天"
+        }
+      ]
+    },
+    {
+      "url": "https://www.imi.ruc.edu.cn/zjgzs/tyh/IMIsdtyh/42d68012febc436895f57779e0f8fbb3.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/09-currency-index-and-power-law.md",
+          "line": 13,
+          "label": "涂永红编制方法说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.isheji.com/detail_131",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 20,
+          "label": "2022-08-09《佩洛西之行，暴露美国6大内幕》转载页面"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 3,
+          "label": "2022-08-09删节讲稿"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 6,
+          "label": "2022年8月删节讲稿"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 6,
+          "label": "2022年8月删节讲稿"
+        }
+      ]
+    },
+    {
+      "url": "https://www.jiemian.com/article/8467810.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 50,
+          "label": "未来起点收入——共同富裕时代的新型再分配方案初探",
+          "catalog_id": "T11"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 5,
+          "label": "未来起点收入——共同富裕时代的新型再分配方案初探"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 7,
+          "label": "2022年团队论文"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 2,
+          "label": "《文化纵横》2022年10月刊授权转载"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/04-original-policy-parameters.md",
+          "line": 32,
+          "label": "界面新闻授权转载"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 8,
+          "label": "未来起点收入团队论文"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 31,
+          "label": "授权转载"
+        }
+      ]
+    },
+    {
+      "url": "https://www.megbook.com.tw/mall/detail.jsp?proID=3659057",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 30,
+          "label": "目录与节选"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064a.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 16,
+          "label": "日本财务省1999年报告第一部分"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 20,
+          "label": "日本财务省1999年报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/e1b064c1.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 21,
+          "label": "官方历史年表"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mof.go.jp/english/about_mof/councils/study_yen/if025c.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 24,
+          "label": "2000年研究报告附件2"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nai.edu.cn/lib/info/1042/9991.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 33,
+          "label": "馆藏"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w11344",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 16,
+          "label": "O'Rourke, 2005, NBER 11344"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w11563",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 33,
+          "label": "Gourinchas & Rey"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w12881",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 30,
+          "label": "2007工作论文"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w14154",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 28,
+          "label": "Eichengreen & Flandreau 2008/2009"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w18097",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 28,
+          "label": "Chitu、Eichengreen、Mehl 2012"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w21112",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 17,
+          "label": "Fang等，NBER WP21112，2015"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w24062",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 12,
+          "label": "Bell et al., QJE 2019"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w25621",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 31,
+          "label": "NBER公开摘要"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w3210",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 21,
+          "label": "Romer, Endogenous Technological Change, 1989/1990"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w32719",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 7,
+          "label": "NBER 32719"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w32784",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 8,
+          "label": "Bartik等，NBER 32784"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w33777",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 17,
+          "label": "Humlum、Vestergaard，NBER 33777，2026-03修订"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nber.org/papers/w33844",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/03-cash-transfer-counterevidence.md",
+          "line": 13,
+          "label": "Noble等，NBER 33844，2025"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 37,
+          "label": "纽约联储ACM"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newyorkfed.org/research/policy/rstar",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 36,
+          "label": "纽约联储LW/HLW数据及代码"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ntaccounts.org/web/nta/show/Indicators",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 34,
+          "label": "NTA指标"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ntaccounts.org/web/nta/show/Methodology/2.%20Economic%20Lifecycle",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/10-demographic-spring-autumn-rates.md",
+          "line": 25,
+          "label": "National Transfer Accounts经济生命周期方法"
+        }
+      ]
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-markets_d531d73f-en/full-report.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 18,
+          "label": "OECD Artificial Intelligence markets 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pbc.gov.cn/huobizhengceersi/214481/3871621/5885243/2025103108544623039.pdf",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 10,
+          "label": "人民银行2025人民币国际化报告"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/politics/2017/10/05/1-partisan-divides-over-political-values-widen/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 43,
+          "label": "Pew，2017-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pewresearch.org/short-reads/2022/04/20/how-the-american-middle-class-has-changed-in-the-past-five-decades/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 42,
+          "label": "Pew，2022-04-20"
+        }
+      ]
+    },
+    {
+      "url": "https://www.piie.com/publications/working-papers/2019/public-debt-and-low-interest-rates",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 31,
+          "label": "PIIE说明与复现材料入口"
+        }
+      ]
+    },
+    {
+      "url": "https://www.resolutionfoundation.org/publications/examining-an-elephant-globalisation-and-the-lower-middle-class-of-the-rich-world/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/18-us-global-income-and-dollar-system.md",
+          "line": 35,
+          "label": "Corlett，Resolution Foundation，2016-09-13"
+        }
+      ]
+    },
+    {
+      "url": "https://www.rieti.go.jp/jp/publications/summary/16010010.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/07-currency-internationalization-history.md",
+          "line": 25,
+          "label": "RIETI 2016年研究"
+        }
+      ]
+    },
+    {
+      "url": "https://www.safe.gov.cn/",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 34,
+          "label": "外汇局"
+        }
+      ]
+    },
+    {
+      "url": "https://www.senate.gov/legislative/Lobbying/Lobby_Disclosure_Act/6_Disclosure.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/15-us-political-economy-course.md",
+          "line": 39,
+          "label": "参议院《游说披露法》公开和执行条款"
+        }
+      ]
+    },
+    {
+      "url": "https://www.senate.gov/legislative/Public_Disclosure/FAQs.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/16-us-budget-health-lobbying.md",
+          "line": 38,
+          "label": "参议院说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sgas.ruc.edu.cn/xwgg/yjyxw/46cf2b9ee9a144d1bf9b03ab0159fc36.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 9,
+          "label": "人大机构新书介绍"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sgas.ruc.edu.cn/xwgg/yjyxw/60118bf6b4c94462ac727a2d49eda456.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 8,
+          "label": "2026年《欧洲经济十问》人大采访"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sgas.ruc.edu.cn/xwgg/yjyxw/f1a3ff59a5894391b7b0db77951c08b4.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 33,
+          "label": "机构节选"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sina.cn/news/detail/5364427579725101.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 7,
+          "label": "新浪新闻2026-11-12《一虎谈》官方账号摘要"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/298744632_674079",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 7,
+          "label": "人大IMI转载"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/529722258_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 41,
+          "label": "给年轻人发钱，能缩小中国的贫富差距吗？",
+          "catalog_id": "T02"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 6,
+          "label": "给年轻人发钱，能缩小中国的贫富差距吗？"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/670268680_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/02-preface-and-independent-evidence.md",
+          "line": 5,
+          "label": "作者署名重发《货币、权力与人》自序"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702366887_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 40,
+          "label": "未来起点收入——以共同富裕之策走出经济困局（一）",
+          "catalog_id": "T01"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702367474_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 44,
+          "label": "未来起点收入文字稿（二）",
+          "catalog_id": "T05"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702368410_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 45,
+          "label": "未来起点收入文字稿（三）",
+          "catalog_id": "T06"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702369005_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 46,
+          "label": "未来起点收入文字稿（四）",
+          "catalog_id": "T07"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702370356_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 47,
+          "label": "未来起点收入文字稿（六）",
+          "catalog_id": "T08"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/702371512_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 48,
+          "label": "未来起点收入文字稿（九）",
+          "catalog_id": "T09"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/745651065_121287478",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/12-economic-shocks-and-institutions.md",
+          "line": 7,
+          "label": "作者署名重发第一部分"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sohu.com/a/774896042_121118978",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 13,
+          "label": "公开转载"
+        }
+      ]
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962319.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/11-demography-housing-and-fx.md",
+          "line": 22,
+          "label": "国家统计局70城2025年12月价格分类表"
+        }
+      ]
+    },
+    {
+      "url": "https://www.swift.com/swift_resource/252383",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/08-currency-power-data-dictionary.md",
+          "line": 9,
+          "label": "SWIFT RMB Tracker 2025-02"
+        }
+      ]
+    },
+    {
+      "url": "https://www.test.census.gov/newsroom/press-releases/2023/population-projections.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/17-us-industry-finance-energy-demography.md",
+          "line": 46,
+          "label": "官方发布说明"
+        }
+      ]
+    },
+    {
+      "url": "https://www.worldbank.org/en/publication/the-changing-wealth-of-nations",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/01-minben-principles.md",
+          "line": 22,
+          "label": "世界银行 Changing Wealth of Nations 2024"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wto.org/english/res_e/publications_e/digital_trade_2023_e.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 21,
+          "label": "IMF/OECD/UNCTAD/WTO 2023数字贸易统计手册"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wto.org/english/res_e/statis_e/gstdh_digital_services_e.htm",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/13-digital-industry-ai-distribution.md",
+          "line": 22,
+          "label": "WTO数字交付服务贸易数据"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=h0KQElaoLJA",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 28,
+          "label": "YouTube第三部分",
+          "catalog_id": "V10"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=I6a4KJ8oZng",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 28,
+          "label": "第二部分的YouTube版本",
+          "catalog_id": "V10"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/05-income-rmb-monetary-system.md",
+          "line": 7,
+          "label": "第二部分"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xEMdklEOnLE",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 15,
+          "label": "YouTube 同源",
+          "catalog_id": "V04"
+        }
+      ]
+    },
+    {
+      "url": "https://www.yuntaigo.com/book.action?recordid=a21sbnpoaGM5Nzg3NTIwMzQ0MDI5",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng/06-sovereign-debt-and-currency-power.md",
+          "line": 10,
+          "label": "公开目录"
+        },
+        {
+          "path": "catalog/zhai-dongsheng/14-research-coverage-map.md",
+          "line": 28,
+          "label": "公开目录"
+        }
+      ]
+    },
+    {
+      "url": "https://www.zhulang.org.cn/zldtDetail/3275.html",
+      "kind": "external_source_or_resource",
+      "references": [
+        {
+          "path": "catalog/zhai-dongsheng-lectures.md",
+          "line": 52,
+          "label": "2021-12-25 宏观经济形势与经营（投资）分析论坛大纲",
+          "catalog_id": "T13"
+        }
+      ]
+    }
+  ]
+}

@@ -23,3 +23,5 @@
 - [2026-12-07：美国政治经济课程第五、六节核查](2026-12-07-us-industry-finance-energy-demography.md)
 
 - [2026-12-07：美国政治经济课程第一、二节及六节覆盖收敛](2026-12-07-us-global-income-and-dollar-system.md)
+
+- [2026-12-07：原始作品版本归并及资料缺口审计](2026-12-07-source-works-and-gaps.md)
