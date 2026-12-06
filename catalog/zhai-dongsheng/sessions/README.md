@@ -3,3 +3,5 @@
 按日期及问题归档来源、证据级别、判断演变与未解问题。历史笔记见[专题入口](../../zhai-dongsheng-lectures.md)，[变更日志](../CHANGELOG.md)。不复制任务管理状态。
 
 - [2026-12-07：货币国际化历史及指标口径](2026-12-07-currency-history-and-metrics.md)
+
+- [2026-12-07：国际货币指数与幂律定义](2026-12-07-currency-index-and-power-law.md)
