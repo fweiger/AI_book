@@ -20,3 +20,5 @@
 - 2026-12-07：新增[11人口队列、住房与汇率](11-demography-housing-and-fx.md)，核对访谈范围、住房总量与结构竞争机制、套息损益及头寸测量限制；证据为机构报告、期刊摘要/部分正文、官方访谈摘要及未校勘转写，未运行实证。[会话记录](sessions/2026-12-07-demography-housing-and-fx.md)。
 
 - 2026-12-07：新增[12经济冲击与制度权力](12-economic-shocks-and-institutions.md)，核对2019论文公开正文和2025合著目录样章，补充独立历史福利研究、长期贸易影响及健康福利综述；原著模型与因果验证待核，未运行实证。[会话记录](sessions/2026-12-07-economic-shocks-and-institutions.md)。
+
+- 2026-12-07：新增[13可贸易性、数字经济与AI产业分配](13-digital-industry-ai-distribution.md)，补作者2018检索正文、2022分配理念、2026访谈及独立生产率、劳动份额和市场结构研究；区分数字贸易和标准增加值口径。原著及图表待核，未运行实证。[会话记录](sessions/2026-12-07-digital-industry-ai-distribution.md)。
