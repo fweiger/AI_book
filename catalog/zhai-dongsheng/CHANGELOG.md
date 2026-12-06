@@ -34,3 +34,5 @@
 - 2026-12-07：新增[18美元体系、全球资源动员与收入分配](18-us-global-income-and-dollar-system.md)，核对课程第一、二节的BEA历史版本、大象曲线原图、作者回应与独立反证；完成六节删节讲稿第一轮主题证据覆盖，不等于视频逐讲精读。[会话记录](sessions/2026-12-07-us-global-income-and-dollar-system.md)。
 
 - 2026-12-07：新增[19原始作品与资料缺口总表](19-source-works-and-gaps.md)及[机器可读来源登记](source-url-registry.json)，基于18份已合并笔记和29个目录条目审计233个不同URL，区分同源版本、合集与独立作品；未重新访问全部外部来源，不作实证。[会话记录](sessions/2026-12-07-source-works-and-gaps.md)。
+
+- 2026-12-07：复核三项原始资料缺口，在[19总表](19-source-works-and-gaps.md)及[04政策参数](04-original-policy-parameters.md)补充纸本馆藏、合规传递渠道和原刊112–123页的书目证据；未获得目标原著/表2/缺失讲次，不再重复检索。原登记表保持固定基线。[会话记录](sessions/2026-12-07-primary-source-access.md)。
