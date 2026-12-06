@@ -53,6 +53,8 @@
 
 ## 四、按问题组织阅读
 
+《图解美国政治经济》补缺：已定位[2022年8月删节讲稿转载](https://www.isheji.com/detail_131)，六节主题及来源边界见[15课程笔记](zhai-dongsheng/15-us-political-economy-course.md)。文字稿与六讲视频尚未逐讲对齐。
+
 优先使用[九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md)定位作者原始作品、现有研究笔记、竞争性证据和未解问题。
 
 | 主题 | 先读/看 | 需要区分的研究问题 |
@@ -94,6 +96,7 @@
 | [12 经济战、经济冲击与制度权力](zhai-dongsheng/12-economic-shocks-and-institutions.md) | 2019论文与2025合著、历史福利证据、制度适应、长期贸易影响及社会福利 |
 | [13 可贸易性、数字经济与AI产业分配](zhai-dongsheng/13-digital-industry-ai-distribution.md) | 作者产业结构理论、独立AI生产率与工资证据、数字贸易及增加值口径 |
 | [14 原始文献与九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md) | 原Q-ID导航、13份笔记审计、证据等级和资料缺口 |
+| [15 《图解美国政治经济》课程与文字稿](zhai-dongsheng/15-us-political-economy-course.md) | 六节删节文字来源、机构讲次、独立政治学研究及统计纠偏 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
