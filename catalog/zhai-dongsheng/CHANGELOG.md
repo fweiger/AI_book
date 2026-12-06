@@ -12,3 +12,5 @@
 | 2026-12-07 | 07货币历史比较、08数据指标字典 | 历史统计表、官方元数据、报告关键页、摘要；未复算 | [#89](https://github.com/fweiger/AI_book/pull/89)，[研究会话](sessions/2026-12-07-currency-history-and-metrics.md) |
 
 本轮记录随#89提交；正式入库状态以PR实际合并记录为准。
+
+- 2026-12-07：新增[09国际货币指数与幂律](09-currency-index-and-power-law.md)，核对IMI/Fed/ECB定义、发现历史发布版本不一致、区分名次模型与尾部分布检验；证据为官方说明、发布表格/检索文本及独立方法论文；原著全文仍缺，未拟合。[会话记录](sessions/2026-12-07-currency-index-and-power-law.md)。
