@@ -17,3 +17,5 @@
 - [2026-12-07：原九项Q-ID与十三份笔记覆盖审计](2026-12-07-research-coverage-map.md)
 
 - [2026-12-07：《图解美国政治经济》课程补缺](2026-12-07-us-political-economy-course.md)
+
+- [2026-12-07：美国财政、医疗及政治资金资料核验](2026-12-07-us-budget-health-lobbying.md)
