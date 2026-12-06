@@ -97,6 +97,7 @@
 | [13 可贸易性、数字经济与AI产业分配](zhai-dongsheng/13-digital-industry-ai-distribution.md) | 作者产业结构理论、独立AI生产率与工资证据、数字贸易及增加值口径 |
 | [14 原始文献与九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md) | 原Q-ID导航、13份笔记审计、证据等级和资料缺口 |
 | [15 《图解美国政治经济》课程与文字稿](zhai-dongsheng/15-us-political-economy-course.md) | 六节删节文字来源、机构讲次、独立政治学研究及统计纠偏 |
+| [16 美国财政、医疗与利益集团](zhai-dongsheng/16-us-budget-health-lobbying.md) | 课程第三、四节的历史预算、医疗、税负与政治资金核验 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
