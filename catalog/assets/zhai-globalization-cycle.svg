@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">翟东升的全球化历史周期框架</title><desc id="desc">按用户提供的示意图重绘。1914—1945为31年，2008—2026为18年，未来虚线仅为待检验情景，纵轴无实际数据。</desc>
+<rect width="1200" height="850" rx="18" fill="#f8f8f8" stroke="#d8d8d8"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#171717">
+<text x="25" y="48" font-size="28" font-weight="700">翟东升的全球化历史周期框架</text>
+<g stroke="#e0e0e0" stroke-dasharray="10 14" stroke-width="3"><path d="M60 220H1140 M60 340H1140 M60 460H1140 M60 580H1140"/></g>
+<g fill="#439784" opacity=".10"><path d="M68 518Q170 454 290 285L290 590H68Z"/><path d="M477 562Q700 444 858 190V590H477Z"/></g>
+<g stroke="#439784" stroke-width="9" fill="none"><path d="M68 518Q170 454 290 285"/><path d="M477 562Q700 444 858 190"/></g>
+<g stroke="#c57657" stroke-width="9" fill="none"><path d="M290 285L325 408 365 380 427 520 477 562"/><path d="M858 190L900 220 931 209 976 254"/><path d="M976 254L1130 355" stroke-dasharray="18 12"/></g>
+<g font-size="31" font-weight="600" text-anchor="middle"><text x="157" y="321" fill="#439784">英国主导</text><text x="665" y="313" fill="#439784">美国主导</text><text x="393" y="218" fill="#c57657">逆全球化</text><text x="393" y="255" fill="#c57657">31年</text><text x="1040" y="126" fill="#c57657">新一轮</text><text x="1040" y="163" fill="#c57657">逆全球化</text></g>
+<path d="M60 590H1140" stroke="#aaa" stroke-width="3"/>
+<g stroke="#999" stroke-width="3"><path d="M68 590v18 M290 590v18 M477 590v18 M858 590v18 M976 590v18"/></g>
+<g text-anchor="middle" font-size="32"><text x="68" y="650">1870</text><text x="290" y="650">1914</text><text x="477" y="650">1945</text><text x="858" y="650">2008</text><text x="976" y="650">2026</text></g>
+<text x="600" y="702" fill="#666" text-anchor="middle" font-size="24">历史阶段示意图，非实际贸易数据；未来虚线仅为假说</text>
+<text x="25" y="753" fill="#666" font-size="23">上一轮逆全球化</text><text x="25" y="798" fill="#c57657" font-size="36" font-weight="bold">31年</text><text x="205" y="798" font-size="22">1914—1945</text>
+<text x="610" y="753" fill="#666" font-size="23">本轮已历经（按2008起算）</text><text x="610" y="798" font-size="36" font-weight="bold">18年</text><text x="790" y="798" font-size="22">2008—2026</text>
+<text x="25" y="833" fill="#777" font-size="15">据2026-12-06用户提供的访谈框架截图重绘；横轴阶段示意，纵轴无实测刻度。</text></g></svg>
