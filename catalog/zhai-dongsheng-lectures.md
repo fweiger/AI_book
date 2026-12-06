@@ -100,6 +100,7 @@
 | [16 美国财政、医疗与利益集团](zhai-dongsheng/16-us-budget-health-lobbying.md) | 课程第三、四节的历史预算、医疗、税负与政治资金核验 |
 | [17 美国制造业、金融化、能源与人口](zhai-dongsheng/17-us-industry-finance-energy-demography.md) | 课程第五、六节就业、利润、央行资产、能源与人口预测原始来源核查 |
 | [18 美元体系、全球资源动员与收入分配](zhai-dongsheng/18-us-global-income-and-dollar-system.md) | 课程第一、二节国际收支、大象曲线原图及收入分配与政治分歧证据 |
+| [19 原始作品、版本与资料缺口总表](zhai-dongsheng/19-source-works-and-gaps.md) | 作品与转载归并、18份笔记来源审计、原始材料缺口及[机器可读登记表](zhai-dongsheng/source-url-registry.json) |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
@@ -117,6 +118,8 @@
 - T11明确引用表2，但界面新闻及已查转载未取得可辨识的表2，具体金额和年度成本保持未知，见[04政策参数](zhai-dongsheng/04-original-policy-parameters.md)。
 
 ## 七、资料维护
+
+优先按[作品版本及资料缺口总表](zhai-dongsheng/19-source-works-and-gaps.md)维护，保留同源引用及可核查版本；没有新的合法原始来源时不重复检索。
 
 - 用平台视频ID去除同一视频的重复链接；跨平台镜像、同一演讲的不同剪辑需按日期、场合、题目、时长及内容核实后合并。
 - 补充第三至第五讲的机构直发入口、合法PPT入口及文字稿第五、七、八篇独立页面；避免用剪辑标题代替作者原话。
