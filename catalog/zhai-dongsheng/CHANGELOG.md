@@ -24,3 +24,5 @@
 - 2026-12-07：新增[13可贸易性、数字经济与AI产业分配](13-digital-industry-ai-distribution.md)，补作者2018检索正文、2022分配理念、2026访谈及独立生产率、劳动份额和市场结构研究；区分数字贸易和标准增加值口径。原著及图表待核，未运行实证。[会话记录](sessions/2026-12-07-digital-industry-ai-distribution.md)。
 
 - 2026-12-07：新增[14原始文献与九项研究问题覆盖地图](14-research-coverage-map.md)，回读13份笔记并按原Q-ID建立导航，明确Q05/Q07对原稿的依赖及Q09课程缺口；本轮证据为仓库内容及既有来源记录，未开展实证。[会话记录](sessions/2026-12-07-research-coverage-map.md)。
+
+- 2026-12-07：新增[15《图解美国政治经济》课程与文字稿](15-us-political-economy-course.md)，核对三讲机构链接、六节删节讲稿，补2009作者论文、财政与就业数值纠偏及政治制度独立研究；原视频及图表未逐讲校勘，未运行实证。[会话记录](sessions/2026-12-07-us-political-economy-course.md)。

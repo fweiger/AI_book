@@ -15,3 +15,5 @@
 - [2026-12-07：数字经济、可贸易性与产业分配](2026-12-07-digital-industry-ai-distribution.md)
 
 - [2026-12-07：原九项Q-ID与十三份笔记覆盖审计](2026-12-07-research-coverage-map.md)
+
+- [2026-12-07：《图解美国政治经济》课程补缺](2026-12-07-us-political-economy-course.md)
