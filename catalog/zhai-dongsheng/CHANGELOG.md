@@ -18,3 +18,5 @@
 - 2026-12-07：新增[10人口春秋比与长期利率](10-demographic-spring-autumn-rates.md)，复核作者2020年定义，新增生命周期研究与NTA经济年龄结构方法，区分自然利率、长期收益率和期限溢价；证据为公开检索正文、论文摘要及机构数据说明；原著章节未得、实证未运行。[会话记录](sessions/2026-12-07-demographic-spring-autumn-rates.md)。
 
 - 2026-12-07：新增[11人口队列、住房与汇率](11-demography-housing-and-fx.md)，核对访谈范围、住房总量与结构竞争机制、套息损益及头寸测量限制；证据为机构报告、期刊摘要/部分正文、官方访谈摘要及未校勘转写，未运行实证。[会话记录](sessions/2026-12-07-demography-housing-and-fx.md)。
+
+- 2026-12-07：新增[12经济冲击与制度权力](12-economic-shocks-and-institutions.md)，核对2019论文公开正文和2025合著目录样章，补充独立历史福利研究、长期贸易影响及健康福利综述；原著模型与因果验证待核，未运行实证。[会话记录](sessions/2026-12-07-economic-shocks-and-institutions.md)。
