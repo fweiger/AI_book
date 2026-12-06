@@ -53,7 +53,7 @@
 
 ## 四、按问题组织阅读
 
-《图解美国政治经济》补缺：已定位[2022年8月删节讲稿转载](https://www.isheji.com/detail_131)，六节主题及来源边界见[15课程笔记](zhai-dongsheng/15-us-political-economy-course.md)。文字稿与六讲视频尚未逐讲对齐。
+《图解美国政治经济》补缺：已定位[2022年8月删节讲稿转载](https://www.isheji.com/detail_131)，六节主题及来源边界见[15课程笔记](zhai-dongsheng/15-us-political-economy-course.md)。文字稿与六讲视频尚未逐讲对齐。六节删节文字稿第一轮主题核查见[第一、二节](zhai-dongsheng/18-us-global-income-and-dollar-system.md)、[第三、四节](zhai-dongsheng/16-us-budget-health-lobbying.md)及[第五、六节](zhai-dongsheng/17-us-industry-finance-energy-demography.md)。
 
 优先使用[九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md)定位作者原始作品、现有研究笔记、竞争性证据和未解问题。
 
@@ -99,6 +99,7 @@
 | [15 《图解美国政治经济》课程与文字稿](zhai-dongsheng/15-us-political-economy-course.md) | 六节删节文字来源、机构讲次、独立政治学研究及统计纠偏 |
 | [16 美国财政、医疗与利益集团](zhai-dongsheng/16-us-budget-health-lobbying.md) | 课程第三、四节的历史预算、医疗、税负与政治资金核验 |
 | [17 美国制造业、金融化、能源与人口](zhai-dongsheng/17-us-industry-finance-energy-demography.md) | 课程第五、六节就业、利润、央行资产、能源与人口预测原始来源核查 |
+| [18 美元体系、全球资源动员与收入分配](zhai-dongsheng/18-us-global-income-and-dollar-system.md) | 课程第一、二节国际收支、大象曲线原图及收入分配与政治分歧证据 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
