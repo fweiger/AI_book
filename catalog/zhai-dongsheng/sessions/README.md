@@ -13,3 +13,5 @@
 - [2026-12-07：经济冲击、制度适应与历史证据](2026-12-07-economic-shocks-and-institutions.md)
 
 - [2026-12-07：数字经济、可贸易性与产业分配](2026-12-07-digital-industry-ai-distribution.md)
+
+- [2026-12-07：原九项Q-ID与十三份笔记覆盖审计](2026-12-07-research-coverage-map.md)
