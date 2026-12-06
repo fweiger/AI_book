@@ -90,6 +90,7 @@
 | [10 人口春秋比、资本供需与长期利率](zhai-dongsheng/10-demographic-spring-autumn-rates.md) | 作者年龄定义、生命周期竞争机制、NTA经济支持比与利率数据口径 |
 | [11 人口队列、住房需求与汇率](zhai-dongsheng/11-demography-housing-and-fx.md) | 城市改善住房、全国新增需求、利差套息及头寸估计的证据边界 |
 | [12 经济战、经济冲击与制度权力](zhai-dongsheng/12-economic-shocks-and-institutions.md) | 2019论文与2025合著、历史福利证据、制度适应、长期贸易影响及社会福利 |
+| [13 可贸易性、数字经济与AI产业分配](zhai-dongsheng/13-digital-industry-ai-distribution.md) | 作者产业结构理论、独立AI生产率与工资证据、数字贸易及增加值口径 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
