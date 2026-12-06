@@ -16,3 +16,5 @@
 - 2026-12-07：新增[09国际货币指数与幂律](09-currency-index-and-power-law.md)，核对IMI/Fed/ECB定义、发现历史发布版本不一致、区分名次模型与尾部分布检验；证据为官方说明、发布表格/检索文本及独立方法论文；原著全文仍缺，未拟合。[会话记录](sessions/2026-12-07-currency-index-and-power-law.md)。
 
 - 2026-12-07：新增[10人口春秋比与长期利率](10-demographic-spring-autumn-rates.md)，复核作者2020年定义，新增生命周期研究与NTA经济年龄结构方法，区分自然利率、长期收益率和期限溢价；证据为公开检索正文、论文摘要及机构数据说明；原著章节未得、实证未运行。[会话记录](sessions/2026-12-07-demographic-spring-autumn-rates.md)。
+
+- 2026-12-07：新增[11人口队列、住房与汇率](11-demography-housing-and-fx.md)，核对访谈范围、住房总量与结构竞争机制、套息损益及头寸测量限制；证据为机构报告、期刊摘要/部分正文、官方访谈摘要及未校勘转写，未运行实证。[会话记录](sessions/2026-12-07-demography-housing-and-fx.md)。

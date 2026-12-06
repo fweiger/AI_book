@@ -88,6 +88,7 @@
 | [08 国际货币权力指标与官方数据字典](zhai-dongsheng/08-currency-power-data-dictionary.md) | 十项指标定义、COFER修订、BIS/SWIFT统计范围及官方数据入口 |
 | [09 国际货币指数与幂律](zhai-dongsheng/09-currency-index-and-power-law.md) | IMI/Fed/ECB指标定义、历史版本差异、幂律统计识别边界 |
 | [10 人口春秋比、资本供需与长期利率](zhai-dongsheng/10-demographic-spring-autumn-rates.md) | 作者年龄定义、生命周期竞争机制、NTA经济支持比与利率数据口径 |
+| [11 人口队列、住房需求与汇率](zhai-dongsheng/11-demography-housing-and-fx.md) | 城市改善住房、全国新增需求、利差套息及头寸估计的证据边界 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
