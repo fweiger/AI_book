@@ -98,6 +98,7 @@
 | [14 原始文献与九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md) | 原Q-ID导航、13份笔记审计、证据等级和资料缺口 |
 | [15 《图解美国政治经济》课程与文字稿](zhai-dongsheng/15-us-political-economy-course.md) | 六节删节文字来源、机构讲次、独立政治学研究及统计纠偏 |
 | [16 美国财政、医疗与利益集团](zhai-dongsheng/16-us-budget-health-lobbying.md) | 课程第三、四节的历史预算、医疗、税负与政治资金核验 |
+| [17 美国制造业、金融化、能源与人口](zhai-dongsheng/17-us-industry-finance-energy-demography.md) | 课程第五、六节就业、利润、央行资产、能源与人口预测原始来源核查 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
