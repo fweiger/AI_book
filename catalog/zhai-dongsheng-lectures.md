@@ -82,8 +82,15 @@
 | [02 原著自序与独立学术证据](zhai-dongsheng/02-preface-and-independent-evidence.md) | 证伪方法、人才机会、资源制度及现金转移 |
 | [03 现金转移的竞争性证据](zhai-dongsheng/03-cash-transfer-counterevidence.md) | 10项文献入口、共享样本、劳动供给及债务约束 |
 | [04 未来起点收入原始政策参数](zhai-dongsheng/04-original-policy-parameters.md) | 年龄分组、融资、三种历史假想情景及待核成本表 |
+| [05 未来起点收入、人民币国际化与国际货币体系](zhai-dongsheng/05-income-rmb-monetary-system.md) | 2019–2023理论演进、两种货币输出渠道、凯恩斯清算联盟与商品篮子制度对照 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
+
+### 既有专题研究入口（不复制研究状态）
+
+- [综合研究 #80](https://github.com/fweiger/AI_book/issues/80) · [研究草稿 #81](https://github.com/fweiger/AI_book/pull/81)：人口、货币、全球化、产业网络与技术权力，草稿未正式合并。
+- [逆全球化研究 #83](https://github.com/fweiger/AI_book/issues/83)：两轮逆全球化及世界秩序重建比较，保留独立问题及证据记录。
+- 本目录统一收录本系列候选文献笔记，正式专题研究及验证状态仍以原 Issue / PR 为准。
 
 ## 七、资料维护
 
