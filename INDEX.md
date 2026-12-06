@@ -79,6 +79,8 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 ## 六、独立研究试点与 AI 博弈
 
+- [翟东升政治经济学：人口、货币、全球化与技术权力 #80](https://github.com/fweiger/AI_book/issues/80) · [研究草稿 PR #81](https://github.com/fweiger/AI_book/pull/81)：访谈观点、文献地图与候选验证模块；书籍及论文全文精读、实证尚未完成，暂不分配正式专题编号。
+
 - [清代历史事件：资料准入与双层时间线 #11](https://github.com/fweiger/AI_book/issues/11) · [Draft PR #12](https://github.com/fweiger/AI_book/pull/12)：原讨论获取受阻，不能冒称史料研究已完成。
 - [开平煤矿：从历史对话提炼方法、经验与框架 #13](https://github.com/fweiger/AI_book/issues/13) · [Draft PR #14](https://github.com/fweiger/AI_book/pull/14)：保留原始会话尚不可用的来源边界。
 - [五子棋实验总览（main）](topics/agent-games/gomoku/README.md) · [GAME-001 #24](https://github.com/fweiger/AI_book/issues/24) · [GAME-002 #25](https://github.com/fweiger/AI_book/issues/25) · [V2 规则](topics/agent-games/gomoku/V2-REQUIREMENTS.md)：属于多 Agent 博弈实验，不占知识专题编号。
