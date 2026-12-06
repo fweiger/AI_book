@@ -53,6 +53,8 @@
 
 ## 四、按问题组织阅读
 
+优先使用[九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md)定位作者原始作品、现有研究笔记、竞争性证据和未解问题。
+
 | 主题 | 先读/看 | 需要区分的研究问题 |
 | --- | --- | --- |
 | 美国政治经济与利益分配 | V01–V03、V09、V16 | 政治制度与利益集团的作用是待检验机制；分开政策、游说、制度约束和经济结果 |
@@ -91,6 +93,7 @@
 | [11 人口队列、住房需求与汇率](zhai-dongsheng/11-demography-housing-and-fx.md) | 城市改善住房、全国新增需求、利差套息及头寸估计的证据边界 |
 | [12 经济战、经济冲击与制度权力](zhai-dongsheng/12-economic-shocks-and-institutions.md) | 2019论文与2025合著、历史福利证据、制度适应、长期贸易影响及社会福利 |
 | [13 可贸易性、数字经济与AI产业分配](zhai-dongsheng/13-digital-industry-ai-distribution.md) | 作者产业结构理论、独立AI生产率与工资证据、数字贸易及增加值口径 |
+| [14 原始文献与九项研究问题覆盖地图](zhai-dongsheng/14-research-coverage-map.md) | 原Q-ID导航、13份笔记审计、证据等级和资料缺口 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
 
