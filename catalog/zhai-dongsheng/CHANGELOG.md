@@ -30,3 +30,5 @@
 - 2026-12-07：新增[16美国财政、医疗与利益集团](16-us-budget-health-lobbying.md)，核对课程第三、四节与CBO、CMS、CDC、FEC及LDA资料，区分预算收入与融资、全国医疗与联邦医保、竞选资金与游说；原始图表及游说排名底层资料仍待核，无实证。[会话记录](sessions/2026-12-07-us-budget-health-lobbying.md)。
 
 - 2026-12-07：新增[17美国制造业、金融化、能源与人口](17-us-industry-finance-energy-demography.md)，核对课程第五、六节的BLS就业、BEA利润、Fed资产、IEA光伏与人口普查局预测表；区分历史版本、描述统计及因果解释，原图仍待核。[会话记录](sessions/2026-12-07-us-industry-finance-energy-demography.md)。
+
+- 2026-12-07：新增[18美元体系、全球资源动员与收入分配](18-us-global-income-and-dollar-system.md)，核对课程第一、二节的BEA历史版本、大象曲线原图、作者回应与独立反证；完成六节删节讲稿第一轮主题证据覆盖，不等于视频逐讲精读。[会话记录](sessions/2026-12-07-us-global-income-and-dollar-system.md)。
