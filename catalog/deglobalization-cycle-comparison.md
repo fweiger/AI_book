@@ -1,6 +1,6 @@
 # 两轮逆全球化：冲击、结构出清速度与世界秩序重建
 
-研究入口：[子 Issue #83](https://github.com/fweiger/AI_book/issues/83)；父研究：[翟东升政治经济学 #80](https://github.com/fweiger/AI_book/issues/80)；交叉专题：[英国霸权衰落 #20](https://github.com/fweiger/AI_book/issues/20)。V0.6，2026-12-07。任务L；固定协议V1.2.9，新增国际货币多功能及网络互补比较。
+研究入口：[子 Issue #83](https://github.com/fweiger/AI_book/issues/83)；父研究：[翟东升政治经济学 #80](https://github.com/fweiger/AI_book/issues/80)；交叉专题：[英国霸权衰落 #20](https://github.com/fweiger/AI_book/issues/20)。V0.7，2026-12-07。任务L；固定协议V1.2.9，新增英美霸权转换核心要素与历史账本。
 
 ![翟东升的全球化历史周期框架](assets/zhai-globalization-cycle.svg)
 
@@ -341,3 +341,85 @@ D24 [Gopinath & Stein 2021](https://doi.org/10.1093/qje/qjaa036)以计价、银�
 本轮区分三类货币调整：储备组合多元化、支付/计价区域化、融资及交易媒介惯性。前两者发生变化，不必然意味着第三者退出。人民币市场扩张目前与美元交易网络高度相连，是新旧体系共存的一个可观察机制；并不证明将来一定依赖美元，或核威慑造成金融惯性。与1920年代英美货币职能非同步转换作概念对照，尚未取得历史交易与债权同口径底层面板。H4得到描述性补充，H1a/H3未获因果识别。
 
 下一步：不再无限扩展现代货币指标；回到两轮全球秩序核心比较，补齐1914–1958英国外部资产/美国债权国地位、国际债券币种、制度转换的历史原始资料，比较旧制度退出、金融权力转换、贸易经济恢复三只时钟；之后才讨论出清周期的历史证据强度。AC5仍PARTIAL；银行负债组成校验FAIL（限定隔离），贸易计价原始面板及独立债券/银行底层复算NOT_RUN；PR仍草稿，原PNG仍未复制。
+
+## 11. V0.7：英美霸权转换的核心要素与历史机制（2026-12-07）
+
+### 11.1 核心问题：实力如何转换成秩序
+
+用户明确要求从贸易总量转向霸权构成及关键要素转移。仍属#83原合同AC2/AC3/AC5，不另建任务，不改变验收标准。研究者将霸权区分为能力、提供治理功能的意愿及实际制度采用，而非GDP第一名。以下文献为公开摘要、出版页和部分正文阅读，不能宣称全部著作精读。
+
+| ID | 学术文献 | 机制及竞争性解释 |
+| --- | --- | --- |
+| D25 | Charles Kindleberger, 1973, [The World in Depression, 1929–1939](https://www.ucpress.edu/books/the-world-in-depression-1929-1939/paper)；[公共产品五项的学术综述](https://www.cambridge.org/core/elements/china-and-the-global-economic-order/FE61967972F25A4F79B0E537B1685930) | 开放市场、长期逆周期融资、危机流动性、汇率稳定、政策协调；英国能力衰退与美国承担责任的意愿之间存在间隔。该解释不是大萧条唯一成因 |
+| D26 | Stephen Krasner, 1976, [State Power and the Structure of International Trade](https://www.cambridge.org/core/journals/world-politics/article/abs/state-power-and-the-structure-of-international-trade/222E367C675FA60A270126989FD132BD) | 国家能力与贸易开放的关系；区分国家收入、权力、稳定和增长目标 |
+| D27 | Robert Gilpin, 1981, [War and Change in World Politics](https://www.cambridge.org/core/books/war-and-change-in-world-politics/3A41732AFF3F08687A9FEDA2AF1E6A5D) | 维持旧体系的成本、收益与相对实力失衡；霸权战争是条件性历史机制，不是必然结局 |
+| D28 | Susan Strange, 1987, [The Persistent Myth of Lost Hegemony](https://www.cambridge.org/core/journals/international-organization/article/abs/the-persistent-myth-of-lost-hegemony/F9259F30B5ED8702912D06C673E9AB73) | 安全、生产、金融、知识四种结构性权力相互依赖，反对仅用GDP/贸易份额度量 |
+| D29 | Arthur Stein, 1984, [The Hegemon's Dilemma](https://doi.org/10.1017/S0020818300026758) | 霸主需要伙伴和让步；历史开放秩序带有区域性与歧视性，挑战单一霸主充分条件 |
+| D30 | Robert Keohane, 1984, [After Hegemony](https://press.princeton.edu/books/paperback/9780691122489/after-hegemony) | 制度可以在霸主相对衰退后维持合作；不能把旧霸主衰落等同秩序瓦解 |
+| D31 | John Ruggie, 1982, [International Regimes, Transactions, and Change](https://www.cambridge.org/core/journals/international-organization/article/international-regimes-transactions-and-change-embedded-liberalism-in-the-postwar-economic-order/238A600FEFE7EDBC2DDAB30E6A28B4D9) | 战后嵌入式自由主义：国际开放与国内政策自主、社会目标的结合，不由物质权力单独决定 |
+| D32 | G. John Ikenberry, 1992, [A World Economy Restored](https://www.cambridge.org/core/journals/international-organization/article/abs/world-economy-restored-expert-consensus-and-the-angloamerican-postwar-settlement/37E294BEDA73497AA2EB87F1BD39BE32) | 英美战后经济谈判与专家共识将不同国家偏好转化成共同制度 |
+| D33 | Kori Schake, 2017, [Safe Passage: The Transition from British to American Hegemony](https://www.jstor.org/stable/j.ctv24w62xt) | 英美直接霸权竞争没有演化为两国间全面战争；政治相似性、战略选择和合作关系影响和平交接，不能机械外推 |
+| D34 | 2025, [If You Build It, They Will Come: Infrastructure, Hegemonic Transition, and Peaceful Change](https://academic.oup.com/isagsq/article/5/1/ksaf021/8052660) | 物质与制度基础设施将四种结构性权力联结为网络，存量、路径依赖与转换成本延缓新秩序；存在和平替代可能，与用户慢出清假说直接相关 |
+| D35 | James Boughton, 2001, [Northwest of Suez: The 1956 Crisis and the IMF](https://www.imf.org/external/pubs/ft/staffp/2001/03/boughton.htm) | 英镑流动性压力与IMF危机融资，金融约束影响政策自主性；不将复杂外交事件简化成单一原因 |
+
+### 11.2 六项候选核心要素与可计算指标
+
+优先研究排序是研究者的历史机制假说，不是文献共同确认的必要充分条件，不构造任意权重综合霸权指数。
+1. 生产与技术（能力基础）：世界实际GDP、制造业增加值、关键产业份额、劳动生产率、发明与技术扩散；区分规模与技术支配。
+2. 最终需求与市场开放（治理功能）：世界进口份额、危机中进口需求吸收能力、关税及市场准入、第三国贸易中心性；出口第一不等于提供开放市场。
+3. 金融与货币（核心转换机制候选）：海外资产/负债、流动外汇与黄金、跨境贷款、债券计价、贸易融资、危机资金提供、金融中心使用率；净债权国不是必要条件，必须分析长期资产、短期负债和官方流动性。
+4. 安全与联盟（能力与治理功能）：相对经济负担、历史安全承诺、联盟成员及稳定性、国际通道制度；不使用军事行动细节或将军费第一等同霸权。
+5. 知识、文化及合法性（支持机制）：科学技术领导、标准采纳、教育及传播网络、政治制度认同；文化影响与外交合作分别测量。历史可比数据尚未取得，不作量化排名。
+6. 制度制定和实际采用（结果指标）：国际组织出资/投票份额、条约签署与执行、国际公共产品覆盖范围、第三方选择使用何种体系；出资不等于投票权，加入不等于完全认同。区分能力、意愿、采用、结果；国家可能通过谈判或强制取得参与。
+
+用候选因果链：生产/需求/金融/安全/知识能力 → 国内政治意愿和联盟协调 → 供给公共产品/新基础设施 → 第三国实际使用 → 规则和治理中心转移 → 网络反馈。战争和危机可能加速断裂或阻碍供给，不能只验证单向机制。替代解释：制度自主延续、竞争性多中心供给、技术变迁、共同外部威胁、殖民体系解体。
+
+### 11.3 原始历史账本：债权与外部流动性
+
+A10 [美国Census《Historical Statistics of the United States, 1789–1945》(1949) chapter M, p242, M1–13](https://www2.census.gov/library/publications/1949/compendia/hist_stats_1789-1945/hist_stats_1789-1945-chM.pdf#page=6)，原表截图核对；下列选年为原表历史投资头寸，单位十亿美元（当期美元）。不是现代标准NIIP，估值方法与覆盖范围不完全同质，政府间债务/官方资产全口径尚需独立核实。
+
+| 年份 | 净头寸合计 | 长期净头寸 | 短期净头寸 | 对外投资总额 | 外国在美投资总额 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1914-06-30 | -3.7 | -3.2 | -0.5 | 3.5 | 7.2 |
+| 1919 | 3.7 | 4.0 | -0.3 | 7.0 | 3.3 |
+| 1924 | 7.0 | 7.1 | -0.1 | 10.9 | 3.9 |
+| 1927 | 7.2 | 8.8 | -1.6 | 13.8 | 6.6 |
+| 1930 | 8.8 | 9.5 | -0.7 | 17.2 | 8.4 |
+| 1931 | 12.1 | 12.3 | -0.2 | 15.9 | 3.8 |
+| 1935 | 7.1 | 7.5 | -0.4 | 13.5 | 6.4 |
+| 1940 | -1.3 | 3.1 | -4.4 | 12.3 | 13.6 |
+| 1945 | -0.9 | 6.3 | -7.2 | 16.8 | 17.7 |
+
+A11 Robert Lipsey, 1987, [NBER WP2240](https://www.nber.org/papers/w2240)，正文p10据Lewis(1938)表：1914私人净头寸−36.86亿美元，1919年+29.71亿美元（增加66.57亿），另有政府净债权95.91亿美元，含政府合计125.62亿美元。与A10同方向但口径和估计不同；不可混成单一序列。1914–1919私人资产35.14→69.56亿美元，外国持有美国证券54.40→16.23亿美元；战争融资和资产所有权转移是具体机制。截图请求失败，数据依据可检索正文表，待页面复核。两源历史估计共享部分来源，不视为完全独立验证。
+
+A12 [英格兰银行战时档案 Part II chapter IV](https://www.bankofengland.co.uk/-/media/boe/files/archive/ww/boe-1939-1945-partii-chapteriv.pdf#page=9)，1939–1945经常账户赤字47.44亿英镑；其中外部资产变现11.20亿（23.61%）、外部负债增加32.51亿（68.53%）、储备减少1.87亿（3.94%）、其他1.86亿（3.92%）。加总完全闭合。原表为收支融资流量，不是对外资产存量损失率；截图失败，依据可读表格文字，原页视觉验收PARTIAL。美国国务院[1947外交档案](https://history.state.gov/historicaldocuments/frus1947v03/d6)独立确认外国持有伦敦英镑余额由战前约5–10亿英镑至1946年底34.8亿，不能与BoE全部外部负债增量直接等同。英国的外部资产出售与新增负债、英镑对外兑付压力是旧秩序能力受损的证据，而非英国完全退出国际金融。
+
+A13 [IMF原始协定Schedule A](https://www.elibrary.imf.org/view/book/9781557752765/ch32.xml)：1944年谈定美国配额27.50亿美元、英国13.00亿，美国为英国2.115倍（配额不是投票份额）。[IMF配额史](https://www.elibrary.imf.org/view/journals/022/0007/003/article-A002-en.xml)指出公式与谈判目标相互作用，说明物质实力通过协商制度化，不是自动机械映射。
+
+[历史账本算术脚本](assets/deglobalization-historical-transition.py)在Ubuntu实跑通过：A10九个选年净资产及期限分项闭合，A11私人及政府分项闭合，A12融资闭合，A13比率及A02历史贸易重新计算。历史数据为人工录入公开表，未下载连续年度底层序列；不存在统计显著性或因果回归。
+
+关键反例：A10美国1940及1945总净头寸为负、长期为正、短期为负；这不是现代NIIP为负的直接证明，但否定“该历史口径的净头寸必须一直为正”这一强命题。重点应转向流动性提供能力、资产负债期限结构和国际金融使用，而不是净债权符号。A11未覆盖1945，不据此判断政府间全口径净头寸。
+
+### 11.4 关键历史事件与贸易量是否同步
+
+| 时点 | 权力与制度变化 | 证据 |
+| --- | --- | --- |
+| 1860–1870年代 | 美国经济规模超越（历史估计有差异） | A05/D21 |
+| 1895–1906 | 英美关系缓和与战略协调 | D33；[Great Rapprochement](https://academic.oup.com/yale-scholarship-online/book/38412/chapter-abstract/333444470) |
+| 1914–1919 | 美国私人投资净头寸转正，英方资产与借贷关系改变 | A10/A11 |
+| 1920年代 | 美元储备、贸易融资和债券职能部分超越 | D18–D20 |
+| 1929–1933 | 世界贸易再度深跌，国际稳定供给不足 | A02/D25，非唯一解释 |
+| 1939–1945 | 英国外部融资负担上升，美国经济和金融资源重要性上升 | A12 |
+| 1944–1947 | 44国参与布雷顿森林；IMF/IBRD成立，GATT达成；英美贷款与经常项目可兑换条件 | A13；[美国国务院历史](https://history.state.gov/milestones/1937-1945/bretton-woods) |
+| 1947 | 英镑7月15日尝试恢复可兑换，8月20日暂停 | [BoE档案](https://www.bankofengland.co.uk/CalmView/Record.aspx?id=OV44%2F1&src=calmview.catalog) |
+| 1948起 | 美国以马歇尔计划约130亿美元支持欧洲重建（并有战略目标） | [国务院历史](https://history.state.gov/departmenthistory/short-history/truman) |
+| 1956 | 英镑危机与IMF/美国融资；IMF提款5.61亿美元、备用安排7.39亿、美国进出口银行贷款5亿（安排与实际提款不混同） | D35；[IMF官方历史](https://www.elibrary.imf.org/display/book/9781451972511/ch015.xml) |
+| 1958 | 西欧主要货币恢复经常项目可兑换，制度进一步实际运行 | D06、BoE档案；非英镑所有功能终结 |
+
+重新读取A02缓存，固定1913实际商品贸易指数41.833237。1924为43.023746（+2.8458%）；1929为55.495390（+32.6586%）；1933为39.772890（较1929 −28.3312%）；1938为47.820866（较1913 +14.3131%）。1939–1949缺年；1950至1958（同WTO段）实际量+66.6667%。1913至1950跨来源接续只作粗略参照，不用于严谨阶段增长率。结论：贸易绝对量可以在原霸主衰退期增长或恢复，开放度与权力中心可以下降；不是1914–1945全段连续增长。1944制度达成与1958可兑换差14年，1956仍有英镑危机；31年仅是宏观分期而非权力一次出清终点。
+
+### 11.5 研究优先级与下一步
+
+本轮历史过程追踪支持一个更具体的候选核心：金融资产负债及危机流动性、开放需求/生产能力、安全与合作网络、制度实际采纳共同转换。最值得优先检验的中介是危机时谁提供信用和市场，谁能将该能力变成多边规则，以及第三方是否转向新网络。不能由一个历史案例证明这些是普适必要充分条件；英美直接和平交接与世界大战同时发生，区别于英美直接战争假说。H1a/H3未完成因果识别；H4获得多维历史证据。
+
+下一步：从“候选六要素”回到可观测转折，获取1870–1958英美制造业/贸易全球份额、英国海外资产和世界金融中心长期序列，结合安全承诺、知识网络和制度采纳的可核验事件，形成同一时间轴的领先/滞后表；保留缺失而非任意打分。对后续现代对照沿原合同验证相同定义，不将中美必然替代作为先验。AC5 PARTIAL；历史选年账本算术PASS，原始连续面板及文化/知识/安全量化NOT_RUN，两份PDF页面截图未取得，原PNG未复制，PR未合并。
