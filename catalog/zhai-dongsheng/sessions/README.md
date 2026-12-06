@@ -7,3 +7,5 @@
 - [2026-12-07：国际货币指数与幂律定义](2026-12-07-currency-index-and-power-law.md)
 
 - [2026-12-07：人口春秋比、生命周期与长期利率](2026-12-07-demographic-spring-autumn-rates.md)
+
+- [2026-12-07：人口队列、住房与汇率](2026-12-07-demography-housing-and-fx.md)
