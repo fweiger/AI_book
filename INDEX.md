@@ -85,6 +85,8 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 ## 七、资料与协作入口
 
+- [翟东升政治经济学：演讲、公开课及文字稿资源索引](catalog/zhai-dongsheng-lectures.md) — 对应 [研究 #80](https://github.com/fweiger/AI_book/issues/80)，公开资源目录，非已验证论点。
+
 - [候选书目与待恢复资料](catalog/recovered-books-2026-10-29.md) · [AI 共读工作法](WORKFLOW.md) · [外部 AI 参与指南](CONTRIBUTING.md)
 - [仓库研究约定](AGENTS.md) · [版本管理](VERSIONING.md) · [所有 Issues](https://github.com/fweiger/AI_book/issues) · [所有 PR](https://github.com/fweiger/AI_book/pulls)
 - [AI_tasks 任务领取与跟踪入口](https://github.com/fweiger/AI_tasks/blob/main/task-center/v1/ENTRY.md)：仅在需要任务登记或续接时使用，已存在规范 Issue 则复用。
