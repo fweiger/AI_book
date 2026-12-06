@@ -85,8 +85,11 @@
 | [05 未来起点收入、人民币国际化与国际货币体系](zhai-dongsheng/05-income-rmb-monetary-system.md) | 2019–2023理论演进、两种货币输出渠道、凯恩斯清算联盟与商品篮子制度对照 |
 | [06 主权国债、安全资产与货币权力](zhai-dongsheng/06-sovereign-debt-and-currency-power.md) | 2016–2024作者文献、2024美债论文部分正文、便利收益及财政约束的独立证据 |
 | [07 美元、德国马克与日元国际化历史比较](zhai-dongsheng/07-currency-internationalization-history.md) | IMF历史计价统计、日元资本输出与币种、马克区域网络及美元历史转换 |
+| [08 国际货币权力指标与官方数据字典](zhai-dongsheng/08-currency-power-data-dictionary.md) | 十项指标定义、COFER修订、BIS/SWIFT统计范围及官方数据入口 |
 
 本节为公开文献笔记，不等于通过实证验证。原著整章、个别论文与原文表2仍需补核；实证 NOT_RUN。
+
+研究留痕：[变更日志](zhai-dongsheng/CHANGELOG.md) · [会话记录](zhai-dongsheng/sessions/README.md)。
 
 ### 既有专题研究入口（不复制研究状态）
 
