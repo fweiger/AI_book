@@ -22,3 +22,5 @@
 - 2026-12-07：新增[12经济冲击与制度权力](12-economic-shocks-and-institutions.md)，核对2019论文公开正文和2025合著目录样章，补充独立历史福利研究、长期贸易影响及健康福利综述；原著模型与因果验证待核，未运行实证。[会话记录](sessions/2026-12-07-economic-shocks-and-institutions.md)。
 
 - 2026-12-07：新增[13可贸易性、数字经济与AI产业分配](13-digital-industry-ai-distribution.md)，补作者2018检索正文、2022分配理念、2026访谈及独立生产率、劳动份额和市场结构研究；区分数字贸易和标准增加值口径。原著及图表待核，未运行实证。[会话记录](sessions/2026-12-07-digital-industry-ai-distribution.md)。
+
+- 2026-12-07：新增[14原始文献与九项研究问题覆盖地图](14-research-coverage-map.md)，回读13份笔记并按原Q-ID建立导航，明确Q05/Q07对原稿的依赖及Q09课程缺口；本轮证据为仓库内容及既有来源记录，未开展实证。[会话记录](sessions/2026-12-07-research-coverage-map.md)。
