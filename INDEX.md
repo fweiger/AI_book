@@ -21,6 +21,8 @@
 | TOPIC-002 | [市场微观结构与订单流](topics/market-microstructure-orderflow/README.md) | 交易规则、订单流与流动性怎样共同形成价格 | `MAIN · CATALOG_SEEDED` |
 | TOPIC-003 | [交易心理、风险与执行](topics/trading-psychology-execution/README.md) | 行为偏差、亏损决策与纪律如何被识别和检验 | `MAIN · CATALOG_SEEDED` |
 
+| TOPIC-005 | [英国霸权衰落](topics/uk-us-public-debt-history/README.md) | 战争债务、英镑危机与战略收缩 | `MAIN · R4_REVIEWED / R5_DRAFT` |
+
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
 ## 二、持续研究：已有 Issue / PR，尚未入 main
@@ -120,3 +122,9 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 - [开平煤矿对话提炼入口](docs/intake/kaiping-coal-mine.md) — 已知研究主题，原会话正文尚未取得；不得伪造问题链。
 
 以上属于 AI_book 的问题驱动研究的**成果层**，不是另一个替代性的项目中心。
+
+## TOPIC-005 研究终审与可复用方法（2026-11-07，候选）
+
+- [独立中立裁判 F-R4](https://github.com/fweiger/AI_book/issues/20#issuecomment-6691211843)：六环因果与22项红队质询裁判。
+- [R5候选结论](topics/uk-us-public-debt-history/R5_REVIEW_20261107.md) · [未决证据清单](topics/uk-us-public-debt-history/OPEN_GAPS.md) · [多Agent历史因果审查方法](topics/uk-us-public-debt-history/METHODS_LEARNED_R5.md)。
+- **注意**：R5候选已入库，不代表所有因果效应已识别。
