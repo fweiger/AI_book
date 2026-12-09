@@ -20,36 +20,29 @@
 | TOPIC-001 | [现实、观察与意识：玻姆—彭罗斯](topics/reality-observation-consciousness/README.md) | 测量、分离、意识、计算与理解的边界 | `MAIN · FRAMEWORK_READY` |
 | TOPIC-002 | [市场微观结构与订单流](topics/market-microstructure-orderflow/README.md) | 交易规则、订单流与流动性怎样共同形成价格 | `MAIN · CATALOG_SEEDED` |
 | TOPIC-003 | [交易心理、风险与执行](topics/trading-psychology-execution/README.md) | 行为偏差、亏损决策与纪律如何被识别和检验 | `MAIN · CATALOG_SEEDED` |
-
 | TOPIC-005 | [英国霸权衰落](topics/uk-us-public-debt-history/README.md) | 战争债务、英镑危机与战略收缩 | `MAIN · R4_REVIEWED / R5_DRAFT` |
-
 | TOPIC-006 | [金融 AI](topics/financial-ai-data-to-decision/README.md) | 可信数据、专业建模、持续 Agent 与预测 | `MAIN · NEEDS_EVIDENCE` |
-
 | TOPIC-012 | [太空算力](topics/orbital-computing-economics/README.md) | 发射、轨道光伏、散热与系统经济性 | `MAIN · BASELINE_READY / NEEDS_EVIDENCE` |
-
 | TOPIC-018 | [Lean 形式化证明](topics/lean-formal-verification/README.md) | 跨学科可验证系统 | `MAIN · RESEARCH_DRAFT` |
-
 | TOPIC-004 | [珍珠港战略决策与历史反事实](topics/pearl-harbor-1941/README.md) | 原始史料、竞争性解释与证据审核 | `MAIN · SOURCE_AUDIT_IN_PROGRESS` |
 
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
-## 二、持续研究：已有 Issue / PR，尚未入 main
+## 二、持续研究：Issue / PR 与入库状态
 
 | ID | 核心研究问题及权威入口 | 研究文件 / 审核入口 | 索引状态 |
 | --- | --- | --- | --- |
-| TOPIC-005 | [英国如何失去世界霸权？战争债务、英镑、美元流动性与战略收缩 #20](https://github.com/fweiger/AI_book/issues/20) | [研究草稿 PR #21](https://github.com/fweiger/AI_book/pull/21) | `ISSUE + DRAFT PR` |
-| TOPIC-006 | [金融 AI 的真实能力边界：可信数据、建模、Agent 与可验证预测 #22](https://github.com/fweiger/AI_book/issues/22) | [研究草稿 PR #23](https://github.com/fweiger/AI_book/pull/23) | `ISSUE + DRAFT PR` |
+| TOPIC-005 | [英国如何失去世界霸权？战争债务、英镑、美元流动性与战略收缩 #20](https://github.com/fweiger/AI_book/issues/20) | [研究草稿 PR #21](https://github.com/fweiger/AI_book/pull/21) · [入库文档](topics/uk-us-public-debt-history/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-006 | [金融 AI 的真实能力边界：可信数据、建模、Agent 与可验证预测 #22](https://github.com/fweiger/AI_book/issues/22) | [研究草稿 PR #23](https://github.com/fweiger/AI_book/pull/23) · [入库文档](topics/financial-ai-data-to-decision/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-007 | [GitHub × Claude Code / Codex：真实开源项目与可复制工程实践 #26](https://github.com/fweiger/AI_book/issues/26) | Issue 内持续整理 | `ISSUE` |
 | TOPIC-008 | [NVIDIA / Megaspeed：出口管制、消息来源与事实独立性审计 #27](https://github.com/fweiger/AI_book/issues/27) | Issue 内持续核查 | `ISSUE` |
-| TOPIC-010 | [为何工业革命首先发生在英国？1450—1850 五国比较 #30](https://github.com/fweiger/AI_book/issues/30) | [跨国基线草稿 PR #31](https://github.com/fweiger/AI_book/pull/31) | `ISSUE + DRAFT PR` |
+| TOPIC-010 | [为何工业革命首先发生在英国？1450—1850 五国比较 #30](https://github.com/fweiger/AI_book/issues/30) | [跨国基线草稿 PR #31](https://github.com/fweiger/AI_book/pull/31) · [入库文档](topics/uk-industrial-revolution-origins/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-011 | [2026 中期选举至 2029：美国政策—财政—AI 投资—市场竞争性假说 #41](https://github.com/fweiger/AI_book/issues/41) | [研究框架 PR #51](https://github.com/fweiger/AI_book/pull/51) | `ISSUE + OPEN PR` |
-| TOPIC-012 | [太空算力：轨道光伏、发射、散热与全生命周期经济性 #60](https://github.com/fweiger/AI_book/issues/60) | [M0 研究总纲草稿 PR #61](https://github.com/fweiger/AI_book/pull/61) | `ISSUE + DRAFT PR` |
-| TOPIC-013 | [长平之战：坑杀40万与古代参战数字史料审计 #64](https://github.com/fweiger/AI_book/issues/64) | [首轮研究 Draft PR #65](https://github.com/fweiger/AI_book/pull/65) | `ISSUE + DRAFT PR` |
-
-| TOPIC-014 | [四论与哲学思想体系：本体论、认识论、价值论、方法论的关系及哲学史比较 #66](https://github.com/fweiger/AI_book/issues/66) | [V1.2 草稿 PR #67](https://github.com/fweiger/AI_book/pull/67)：朱熹31B短评已在《晦菴集》卷48获原著回证，局部赞同不证明全论转向；27候选主张、31节点/130关系，署期及独立学术复核未完成 | `ISSUE + DRAFT PR · NOT_IN_MAIN` |
-| TOPIC-017 | [个人全基因组 WGS：开源工具、基因组研究、古 DNA 与医学证据 #72](https://github.com/fweiger/AI_book/issues/72) | [研究目录（Draft）](topics/wgs-open-genomics/README.md) · [32 开源项目](topics/wgs-open-genomics/open-source-projects.md) · [论文与权威来源](topics/wgs-open-genomics/sources.md) | `ISSUE + DRAFT PR · NOT_IN_MAIN` |
-
-| TOPIC-019 | [前沿AI为什么需要降速？递归自我改进、可控性与竞争治理 #78](https://github.com/fweiger/AI_book/issues/78) | [M0 原始资料与研究草稿](https://github.com/fweiger/AI_book/tree/topic/TOPIC-019/frontier-ai-pacing-20261202/topics/frontier-ai-pacing) | `ISSUE + DRAFT BRANCH · NOT_IN_MAIN` |
+| TOPIC-012 | [太空算力：轨道光伏、发射、散热与全生命周期经济性 #60](https://github.com/fweiger/AI_book/issues/60) | [M0 研究总纲草稿 PR #61](https://github.com/fweiger/AI_book/pull/61) · [入库文档](topics/orbital-computing-economics/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-013 | [长平之战：坑杀40万与古代参战数字史料审计 #64](https://github.com/fweiger/AI_book/issues/64) | [首轮研究 Draft PR #65](https://github.com/fweiger/AI_book/pull/65) · [入库文档](topics/changping-war-numbers/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-014 | [四论与哲学思想体系：本体论、认识论、价值论、方法论的关系及哲学史比较 #66](https://github.com/fweiger/AI_book/issues/66) | [V1.2 草稿 PR #67](https://github.com/fweiger/AI_book/pull/67)：朱熹31B短评已在《晦菴集》卷48获原著回证，局部赞同不证明全论转向；27候选主张、31节点/130关系，署期及独立学术复核未完成 · [入库文档](topics/philosophical-system-four-domains/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-017 | [个人全基因组 WGS：开源工具、基因组研究、古 DNA 与医学证据 #72](https://github.com/fweiger/AI_book/issues/72) | [研究目录（Draft）](topics/wgs-open-genomics/README.md) · [32 开源项目](topics/wgs-open-genomics/open-source-projects.md) · [论文与权威来源](topics/wgs-open-genomics/sources.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-019 | [前沿AI为什么需要降速？递归自我改进、可控性与竞争治理 #78](https://github.com/fweiger/AI_book/issues/78) | [M0 原始资料与研究草稿](topics/frontier-ai-pacing/README.md) | `MAIN · RESEARCH_DRAFT` |
 
 **TOPIC-009 编号保留，不列为在库研究。** 睡眠科学专题曾经合并至公开仓库，但已通过 [2026-11-14 迁出提交 37f5189](https://github.com/fweiger/AI_book/commit/37f518998fb3a86ed6a3a2ef9dda56e054bfb3f0) 从公开 `main` 删除；不要从历史 PR 复制内容来恢复，也不要重复使用该编号。
 
@@ -59,13 +52,13 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 | 独立案例 | 规范研究 Issue | 当前研究 PR |
 | --- | --- | --- |
-| 西班牙（CASE-ESP-001） | [#32](https://github.com/fweiger/AI_book/issues/32) | [Draft #36](https://github.com/fweiger/AI_book/pull/36) |
-| 荷兰（CASE-NLD-001） | [#33](https://github.com/fweiger/AI_book/issues/33) | [Draft #37](https://github.com/fweiger/AI_book/pull/37) |
-| 葡萄牙（CASE-PRT-001） | [#34](https://github.com/fweiger/AI_book/issues/34) | [Draft #38](https://github.com/fweiger/AI_book/pull/38) |
-| 法国（CASE-FRA-001） | [#35](https://github.com/fweiger/AI_book/issues/35) | [Draft #39](https://github.com/fweiger/AI_book/pull/39) |
-| 英国（共同对照国） | [总课题 #30](https://github.com/fweiger/AI_book/issues/30) | [五国基线 Draft #31](https://github.com/fweiger/AI_book/pull/31) |
+| 西班牙（CASE-ESP-001） | [#32](https://github.com/fweiger/AI_book/issues/32) | [Merged #36](https://github.com/fweiger/AI_book/pull/36) |
+| 荷兰（CASE-NLD-001） | [#33](https://github.com/fweiger/AI_book/issues/33) | [Merged #37](https://github.com/fweiger/AI_book/pull/37) |
+| 葡萄牙（CASE-PRT-001） | [#34](https://github.com/fweiger/AI_book/issues/34) | [Merged #38](https://github.com/fweiger/AI_book/pull/38) |
+| 法国（CASE-FRA-001） | [#35](https://github.com/fweiger/AI_book/issues/35) | [Merged #39](https://github.com/fweiger/AI_book/pull/39) |
+| 英国（共同对照国） | [总课题 #30](https://github.com/fweiger/AI_book/issues/30) | [五国基线 Merged #31](https://github.com/fweiger/AI_book/pull/31) |
 
-**研究边界**：TOPIC-010 研究英国工业化与霸权形成，TOPIC-005 研究 1880—1976 年英国霸权相对衰落；两者可互相参考，但不是同一研究任务。各案例的 Draft 状态也不等于数据已独立复核或最终因果结论已形成。
+**研究边界**：TOPIC-010 研究英国工业化与霸权形成，TOPIC-005 研究 1880—1976 年英国霸权相对衰落；两者可互相参考，但不是同一研究任务。各案例已入库，但不等于数据已独立复核或最终因果结论已形成。
 
 ## 四、TOPIC-011｜独立假说、来源与数据分支
 
@@ -89,22 +82,22 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 | --- | --- | --- |
 | 量化 AI 研究递归自我改进 | [Draft PR #2](https://github.com/fweiger/AI_book/pull/2) · [T01 #3](https://github.com/fweiger/AI_book/issues/3) · [T02 #4](https://github.com/fweiger/AI_book/issues/4) | `DRAFT PR` |
 | 唐胥铁路与开平煤矿的历史政治经济 | [研究 PR #15](https://github.com/fweiger/AI_book/pull/15) · [相关研究 #13](https://github.com/fweiger/AI_book/issues/13) | `OPEN PR` |
-| 1941 珍珠港及日本南进战略选择 | [核心研究 #16](https://github.com/fweiger/AI_book/issues/16) · [辩论 #18](https://github.com/fweiger/AI_book/issues/18) · [Draft PR #17](https://github.com/fweiger/AI_book/pull/17) · [R6 Draft PR #19](https://github.com/fweiger/AI_book/pull/19) | `MAIN · RESEARCH_DRAFT` |
+| 1941 珍珠港及日本南进战略选择 | [核心研究 #16](https://github.com/fweiger/AI_book/issues/16) · [辩论 #18](https://github.com/fweiger/AI_book/issues/18) · [Merged PR #17](https://github.com/fweiger/AI_book/pull/17) · [R6 Merged PR #19](https://github.com/fweiger/AI_book/pull/19) | `MAIN · RESEARCH_DRAFT` |
 
 ## 六、独立研究试点与 AI 博弈
 
-- [两轮逆全球化：冲击、结构出清与秩序重建 #83](https://github.com/fweiger/AI_book/issues/83)：#80 原生业务子研究，历史比较与竞争性假说；见同一[研究草稿 PR #81](https://github.com/fweiger/AI_book/pull/81)，未合并。
+- [两轮逆全球化：冲击、结构出清与秩序重建 #83](https://github.com/fweiger/AI_book/issues/83)：#80 原生业务子研究，历史比较与竞争性假说；见同一[研究草稿 PR #81](https://github.com/fweiger/AI_book/pull/81)，已合并。
 
 
 - [翟东升政治经济学：人口、货币、全球化与技术权力 #80](https://github.com/fweiger/AI_book/issues/80) · [研究草稿 PR #81](https://github.com/fweiger/AI_book/pull/81)：访谈观点、文献地图与候选验证模块；书籍及论文全文精读、实证尚未完成，暂不分配正式专题编号。
 
-- [清代历史事件：资料准入与双层时间线 #11](https://github.com/fweiger/AI_book/issues/11) · [Draft PR #12](https://github.com/fweiger/AI_book/pull/12)：原讨论获取受阻，不能冒称史料研究已完成。
-- [开平煤矿：从历史对话提炼方法、经验与框架 #13](https://github.com/fweiger/AI_book/issues/13) · [Draft PR #14](https://github.com/fweiger/AI_book/pull/14)：保留原始会话尚不可用的来源边界。
+- [清代历史事件：资料准入与双层时间线 #11](https://github.com/fweiger/AI_book/issues/11) · [Merged PR #12](https://github.com/fweiger/AI_book/pull/12)：原讨论获取受阻，不能冒称史料研究已完成。
+- [开平煤矿：从历史对话提炼方法、经验与框架 #13](https://github.com/fweiger/AI_book/issues/13) · [Merged PR #14](https://github.com/fweiger/AI_book/pull/14)：保留原始会话尚不可用的来源边界。
 - [五子棋实验总览（main）](topics/agent-games/gomoku/README.md) · [GAME-001 #24](https://github.com/fweiger/AI_book/issues/24) · [GAME-002 #25](https://github.com/fweiger/AI_book/issues/25) · [V2 规则](topics/agent-games/gomoku/V2-REQUIREMENTS.md)：属于多 Agent 博弈实验，不占知识专题编号。
 
 ### 英国离岸均势战略（独立研究导航）
 
-- [权威研究 #76](https://github.com/fweiger/AI_book/issues/76) · [研究草稿 PR #77](https://github.com/fweiger/AI_book/pull/77)：1500—1956年岛国地理、工业革命、两次世界大战与战略自主性；`ISSUE + DRAFT PR`，未合并，独立审查待做。关联 #20、#30，不替代两题。正式专题编号待审核。
+- [权威研究 #76](https://github.com/fweiger/AI_book/issues/76) · [研究草稿 PR #77](https://github.com/fweiger/AI_book/pull/77)：1500—1956年岛国地理、工业革命、两次世界大战与战略自主性；`MAIN · RESEARCH_DRAFT`，已合并，独立审查待做。关联 #20、#30，不替代两题。正式专题编号待审核。
 
 ## 七、资料与协作入口
 
@@ -143,9 +136,9 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 | ID | 规范研究入口 | 草稿 / 研究分支 | 当前索引状态 |
 | --- | --- | --- | --- |
-| TOPIC-015 | [哲学是什么？——本质、活动、气质、边界及多路径解释 #68](https://github.com/fweiger/AI_book/issues/68) | [Draft PR #69](https://github.com/fweiger/AI_book/pull/69) · `topic/TOPIC-015/what-is-philosophy-20261121` | `MAIN · RESEARCH_DRAFT` |
-| TOPIC-016 | [AI 与社会意识转型：生产力、旧权威、媒介与人的主体性 #70](https://github.com/fweiger/AI_book/issues/70) | [Draft PR #71](https://github.com/fweiger/AI_book/pull/71) · `topic/TOPIC-016/ai-social-consciousness-20261121` | `MAIN · RESEARCH_DRAFT` |
-| TOPIC-017 | [个人 WGS：数据质量 × 权威论文 × 跨领域研究深度 × GitHub 复现 #72](https://github.com/fweiger/AI_book/issues/72) | [Draft PR #73](https://github.com/fweiger/AI_book/pull/73) · `topic/TOPIC-017/2026-11-21-wgs-landscape` | `MAIN · RESEARCH_DRAFT` |
-| TOPIC-018 | [Lean 形式化证明与跨学科可验证系统 #74](https://github.com/fweiger/AI_book/issues/74) | [Draft PR #75](https://github.com/fweiger/AI_book/pull/75) · [专题分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-018/lean-formal-verification-20261122) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-015 | [哲学是什么？——本质、活动、气质、边界及多路径解释 #68](https://github.com/fweiger/AI_book/issues/68) | [Merged PR #69](https://github.com/fweiger/AI_book/pull/69) · `topic/TOPIC-015/what-is-philosophy-20261121` · [入库文档](topics/what-is-philosophy/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-016 | [AI 与社会意识转型：生产力、旧权威、媒介与人的主体性 #70](https://github.com/fweiger/AI_book/issues/70) | [Merged PR #71](https://github.com/fweiger/AI_book/pull/71) · `topic/TOPIC-016/ai-social-consciousness-20261121` · [入库文档](topics/ai-social-consciousness-transition/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-017 | [个人 WGS：数据质量 × 权威论文 × 跨领域研究深度 × GitHub 复现 #72](https://github.com/fweiger/AI_book/issues/72) | [Merged PR #73](https://github.com/fweiger/AI_book/pull/73) · `topic/TOPIC-017/2026-11-21-wgs-landscape` · [入库文档](topics/wgs-open-genomics/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-018 | [Lean 形式化证明与跨学科可验证系统 #74](https://github.com/fweiger/AI_book/issues/74) | [Merged PR #75](https://github.com/fweiger/AI_book/pull/75) · [专题分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-018/lean-formal-verification-20261122) · [入库文档](topics/lean-formal-verification/README.md) | `MAIN · RESEARCH_DRAFT` |
 
 **编号说明**：本轮已核对 TOPIC-015、016、017 分别由 #68、#70、#72 使用；新专题使用 TOPIC-018。TOPIC-004 冲突和 TOPIC-009 迁出规则保持不变。

@@ -52,11 +52,11 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 - [只有聊天能力的 AI：生成投稿包](templates/external-ai-proposal.md)
 - **重要**：讨论不会自动写进正式知识库，只有经过审查和 PR 合并才更新正式版本。
 
-## 全仓研究导航（更新于 2026-11-14）
+## 全仓研究导航（更新于 2026-12-09）
 
 - **[完整专题与项目索引](INDEX.md)**：覆盖 `main` 已入库专题、研究 Issue、Draft/Open PR、殖民帝国四国分支、政治经济假说，以及编号冲突。
 - **已入 main**：[TOPIC-001 现实与意识](topics/reality-observation-consciousness/README.md) · [TOPIC-002 订单流](topics/market-microstructure-orderflow/README.md) · [TOPIC-003 交易心理](topics/trading-psychology-execution/README.md)。
-- **正在研究/未合并**：[TOPIC-005 英国霸权衰落](https://github.com/fweiger/AI_book/issues/20) · [TOPIC-010 工业革命与五国比较](https://github.com/fweiger/AI_book/issues/30) · [TOPIC-011 2026—2029 美国政策与经济](https://github.com/fweiger/AI_book/issues/41) · [TOPIC-012 太空算力](https://github.com/fweiger/AI_book/issues/60)。其他专题与分支见 [INDEX.md](INDEX.md)。
+- **持续研究入口（入库状态见 INDEX）**：[TOPIC-005 英国霸权衰落](https://github.com/fweiger/AI_book/issues/20) · [TOPIC-010 工业革命与五国比较](https://github.com/fweiger/AI_book/issues/30) · [TOPIC-011 2026—2029 美国政策与经济](https://github.com/fweiger/AI_book/issues/41) · [TOPIC-012 太空算力](https://github.com/fweiger/AI_book/issues/60)。其他专题与分支见 [INDEX.md](INDEX.md)。
 - **多 AI 博弈**：[五子棋实验](topics/agent-games/gomoku/README.md)。
 - [其他候选书籍与后续主题](catalog/recovered-books-2026-10-29.md) · [版本及自动验证规则](VERSIONING.md)。
 
