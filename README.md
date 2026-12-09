@@ -80,3 +80,5 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 - `WORKFLOW.md` — 从提问到跨书综合的迭代规则
 
 > 初始结构建立于 2026-10-29；TOPIC-001 已有图谱与章节索引，但相关原著逐章精读尚未完成。其他专题的最新状态请查看 [INDEX.md](INDEX.md)。
+
+- **[TOPIC-012｜太空算力、轨道发射成本与系统经济性](topics/orbital-computing-economics/README.md)**：历史散热/废热模型复原、发射质量和报价分层、太空光伏及地面对照 TCO；[长期开放 Issue #60](https://github.com/fweiger/AI_book/issues/60)（审查中）。

@@ -25,6 +25,8 @@
 
 | TOPIC-006 | [金融 AI](topics/financial-ai-data-to-decision/README.md) | 可信数据、专业建模、持续 Agent 与预测 | `MAIN · NEEDS_EVIDENCE` |
 
+| TOPIC-012 | [太空算力](topics/orbital-computing-economics/README.md) | 发射、轨道光伏、散热与系统经济性 | `MAIN · BASELINE_READY / NEEDS_EVIDENCE` |
+
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
 ## 二、持续研究：已有 Issue / PR，尚未入 main
