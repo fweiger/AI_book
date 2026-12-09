@@ -23,6 +23,8 @@
 
 | TOPIC-005 | [英国霸权衰落](topics/uk-us-public-debt-history/README.md) | 战争债务、英镑危机与战略收缩 | `MAIN · R4_REVIEWED / R5_DRAFT` |
 
+| TOPIC-006 | [金融 AI](topics/financial-ai-data-to-decision/README.md) | 可信数据、专业建模、持续 Agent 与预测 | `MAIN · NEEDS_EVIDENCE` |
+
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
 ## 二、持续研究：已有 Issue / PR，尚未入 main
