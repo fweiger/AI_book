@@ -88,6 +88,10 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 - [开平煤矿：从历史对话提炼方法、经验与框架 #13](https://github.com/fweiger/AI_book/issues/13) · [Draft PR #14](https://github.com/fweiger/AI_book/pull/14)：保留原始会话尚不可用的来源边界。
 - [五子棋实验总览（main）](topics/agent-games/gomoku/README.md) · [GAME-001 #24](https://github.com/fweiger/AI_book/issues/24) · [GAME-002 #25](https://github.com/fweiger/AI_book/issues/25) · [V2 规则](topics/agent-games/gomoku/V2-REQUIREMENTS.md)：属于多 Agent 博弈实验，不占知识专题编号。
 
+### 英国离岸均势战略（独立研究导航）
+
+- [权威研究 #76](https://github.com/fweiger/AI_book/issues/76) · [研究草稿 PR #77](https://github.com/fweiger/AI_book/pull/77)：1500—1956年岛国地理、工业革命、两次世界大战与战略自主性；`ISSUE + DRAFT PR`，未合并，独立审查待做。关联 #20、#30，不替代两题。正式专题编号待审核。
+
 ## 七、资料与协作入口
 
 - [翟东升政治经济学：演讲、公开课及文字稿资源索引](catalog/zhai-dongsheng-lectures.md) — 对应 [研究 #80](https://github.com/fweiger/AI_book/issues/80)，公开资源目录，非已验证论点。
