@@ -29,6 +29,8 @@
 
 | TOPIC-018 | [Lean 形式化证明](topics/lean-formal-verification/README.md) | 跨学科可验证系统 | `MAIN · RESEARCH_DRAFT` |
 
+| TOPIC-004 | [珍珠港战略决策与历史反事实](topics/pearl-harbor-1941/README.md) | 原始史料、竞争性解释与证据审核 | `MAIN · SOURCE_AUDIT_IN_PROGRESS` |
+
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
 ## 二、持续研究：已有 Issue / PR，尚未入 main
@@ -79,15 +81,15 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 横向来源与资料：[证据账本 / PIT 协议 DATA-00 #50](https://github.com/fweiger/AI_book/issues/50) · [Dominion 大型负荷资料 #52](https://github.com/fweiger/AI_book/issues/52) · [PJM 负荷注册资料 #53](https://github.com/fweiger/AI_book/issues/53) · [专家/UP主观点池 VIEW-00 #54](https://github.com/fweiger/AI_book/issues/54)。观点来源不自动提升证据等级。
 
-## 五、编号冲突：TOPIC-004 暂不指定唯一正式主题
+## 五、编号冲突：TOPIC-004 与待入库候选专题
 
-**发现三个不同候选项目重复使用 `TOPIC-004`**。它们都未作为该编号的专题并入当前 `main`，应由后续专门的编号治理处理；本轮仅保留真实入口，**不擅自重编号或合并研究**。
+**发现三个不同候选项目重复使用 `TOPIC-004`**。珍珠港专题 PR #17 现已保留其原始 TOPIC-004 编号进入 main。量化 AI PR #2 和唐胥铁路 PR #15 仍存在编号冲突，后续需分配独立编号；本轮不擅自重编号。
 
 | 候选研究 | 入口 | 状态 |
 | --- | --- | --- |
 | 量化 AI 研究递归自我改进 | [Draft PR #2](https://github.com/fweiger/AI_book/pull/2) · [T01 #3](https://github.com/fweiger/AI_book/issues/3) · [T02 #4](https://github.com/fweiger/AI_book/issues/4) | `DRAFT PR` |
 | 唐胥铁路与开平煤矿的历史政治经济 | [研究 PR #15](https://github.com/fweiger/AI_book/pull/15) · [相关研究 #13](https://github.com/fweiger/AI_book/issues/13) | `OPEN PR` |
-| 1941 珍珠港及日本南进战略选择 | [核心研究 #16](https://github.com/fweiger/AI_book/issues/16) · [辩论 #18](https://github.com/fweiger/AI_book/issues/18) · [Draft PR #17](https://github.com/fweiger/AI_book/pull/17) · [R6 Draft PR #19](https://github.com/fweiger/AI_book/pull/19) | `ISSUE + DRAFT PR` |
+| 1941 珍珠港及日本南进战略选择 | [核心研究 #16](https://github.com/fweiger/AI_book/issues/16) · [辩论 #18](https://github.com/fweiger/AI_book/issues/18) · [Draft PR #17](https://github.com/fweiger/AI_book/pull/17) · [R6 Draft PR #19](https://github.com/fweiger/AI_book/pull/19) | `MAIN · RESEARCH_DRAFT` |
 
 ## 六、独立研究试点与 AI 博弈
 

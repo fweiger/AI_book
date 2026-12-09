@@ -82,3 +82,9 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 > 初始结构建立于 2026-10-29；TOPIC-001 已有图谱与章节索引，但相关原著逐章精读尚未完成。其他专题的最新状态请查看 [INDEX.md](INDEX.md)。
 
 - **[TOPIC-012｜太空算力、轨道发射成本与系统经济性](topics/orbital-computing-economics/README.md)**：历史散热/废热模型复原、发射质量和报价分层、太空光伏及地面对照 TCO；[长期开放 Issue #60](https://github.com/fweiger/AI_book/issues/60)（审查中）。
+
+## 双 AI 史料辩论
+
+- [DEBATE-001：1941年日本对美先发制人 vs 只攻英荷的两方案辩论](topics/pearl-harbor-1941/debates/README.md)
+- [已创建的可参与辩论主帖 Issue #18](https://github.com/fweiger/AI_book/issues/18) — 正反方领题、共同资料包、交叉质询和中立审查；当前原生 Discussions 发帖尚未完成。
+- [以后可复用的 AI 双阵营研究模板](templates/dual-ai-debate.md)
