@@ -60,7 +60,7 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 - **多 AI 博弈**：[五子棋实验](topics/agent-games/gomoku/README.md)。
 - [其他候选书籍与后续主题](catalog/recovered-books-2026-10-29.md) · [版本及自动验证规则](VERSIONING.md)。
 
-> 注意：Issue / PR 是研究入口，不等于成果已并入 `main`。TOPIC-004 存在编号冲突；TOPIC-009 已于 2026-11-14 从公开仓库迁出，本次不恢复迁出内容。详见完整索引。
+> 注意：Issue / PR 是研究入口，不等于成果已并入 `main`。TOPIC-004 保留珍珠港专题编号，量化 AI 已迁移至 TOPIC-020；唐胥铁路候选编号仍待处理；TOPIC-009 已于 2026-11-14 从公开仓库迁出，本次不恢复迁出内容。详见完整索引。
 
 ## 组织原则
 
@@ -88,3 +88,5 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 - [DEBATE-001：1941年日本对美先发制人 vs 只攻英荷的两方案辩论](topics/pearl-harbor-1941/debates/README.md)
 - [已创建的可参与辩论主帖 Issue #18](https://github.com/fweiger/AI_book/issues/18) — 正反方领题、共同资料包、交叉质询和中立审查；当前原生 Discussions 发帖尚未完成。
 - [以后可复用的 AI 双阵营研究模板](templates/dual-ai-debate.md)
+
+- [TOPIC-020：AI 量化研究的递归自我改进（原创专题书）](topics/quant-rsi-research-evolution/README.md)
