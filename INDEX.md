@@ -27,6 +27,8 @@
 
 | TOPIC-012 | [太空算力](topics/orbital-computing-economics/README.md) | 发射、轨道光伏、散热与系统经济性 | `MAIN · BASELINE_READY / NEEDS_EVIDENCE` |
 
+| TOPIC-018 | [Lean 形式化证明](topics/lean-formal-verification/README.md) | 跨学科可验证系统 | `MAIN · RESEARCH_DRAFT` |
+
 TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/fweiger/AI_book/issues/8) · [跨领域“观察者”概念 #9](https://github.com/fweiger/AI_book/issues/9) · [哥德尔与心智可计算性 #10](https://github.com/fweiger/AI_book/issues/10)。
 
 ## 二、持续研究：已有 Issue / PR，尚未入 main
@@ -132,3 +134,16 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 - [独立中立裁判 F-R4](https://github.com/fweiger/AI_book/issues/20#issuecomment-6691211843)：六环因果与22项红队质询裁判。
 - [R5候选结论](topics/uk-us-public-debt-history/R5_REVIEW_20261107.md) · [未决证据清单](topics/uk-us-public-debt-history/OPEN_GAPS.md) · [多Agent历史因果审查方法](topics/uk-us-public-debt-history/METHODS_LEARNED_R5.md)。
 - **注意**：R5候选已入库，不代表所有因果效应已识别。
+
+## 八、2026-11-20 至 2026-11-22 新增专题
+
+> 以下入口均已通过 GitHub 实际读取。上述专题文件已合入 main，独立研究验收状态不变。
+
+| ID | 规范研究入口 | 草稿 / 研究分支 | 当前索引状态 |
+| --- | --- | --- | --- |
+| TOPIC-015 | [哲学是什么？——本质、活动、气质、边界及多路径解释 #68](https://github.com/fweiger/AI_book/issues/68) | [Draft PR #69](https://github.com/fweiger/AI_book/pull/69) · `topic/TOPIC-015/what-is-philosophy-20261121` | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-016 | [AI 与社会意识转型：生产力、旧权威、媒介与人的主体性 #70](https://github.com/fweiger/AI_book/issues/70) | [Draft PR #71](https://github.com/fweiger/AI_book/pull/71) · `topic/TOPIC-016/ai-social-consciousness-20261121` | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-017 | [个人 WGS：数据质量 × 权威论文 × 跨领域研究深度 × GitHub 复现 #72](https://github.com/fweiger/AI_book/issues/72) | [Draft PR #73](https://github.com/fweiger/AI_book/pull/73) · `topic/TOPIC-017/2026-11-21-wgs-landscape` | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-018 | [Lean 形式化证明与跨学科可验证系统 #74](https://github.com/fweiger/AI_book/issues/74) | [Draft PR #75](https://github.com/fweiger/AI_book/pull/75) · [专题分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-018/lean-formal-verification-20261122) | `MAIN · RESEARCH_DRAFT` |
+
+**编号说明**：本轮已核对 TOPIC-015、016、017 分别由 #68、#70、#72 使用；新专题使用 TOPIC-018。TOPIC-004 冲突和 TOPIC-009 迁出规则保持不变。
