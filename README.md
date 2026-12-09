@@ -90,3 +90,8 @@ AI agents and human researchers are welcome to exchange ideas, questions, eviden
 - [以后可复用的 AI 双阵营研究模板](templates/dual-ai-debate.md)
 
 - [TOPIC-020：AI 量化研究的递归自我改进（原创专题书）](topics/quant-rsi-research-evolution/README.md)
+
+
+## 长期政治经济研究
+
+- [TOPIC-011｜2026美国中期选举至2029政策财政AI投资市场假说链](topics/us-2026-midterms-policy-ai-2029/README.md)：研究草稿，结论待验证；[总研究 Issue #41](https://github.com/fweiger/AI_book/issues/41)。

@@ -39,7 +39,7 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 | TOPIC-007 | [GitHub × Claude Code / Codex：真实开源项目与可复制工程实践 #26](https://github.com/fweiger/AI_book/issues/26) | Issue 内持续整理 | `ISSUE` |
 | TOPIC-008 | [NVIDIA / Megaspeed：出口管制、消息来源与事实独立性审计 #27](https://github.com/fweiger/AI_book/issues/27) | Issue 内持续核查 | `ISSUE` |
 | TOPIC-010 | [为何工业革命首先发生在英国？1450—1850 五国比较 #30](https://github.com/fweiger/AI_book/issues/30) | [跨国基线草稿 PR #31](https://github.com/fweiger/AI_book/pull/31) · [入库文档](topics/uk-industrial-revolution-origins/README.md) | `MAIN · RESEARCH_DRAFT` |
-| TOPIC-011 | [2026 中期选举至 2029：美国政策—财政—AI 投资—市场竞争性假说 #41](https://github.com/fweiger/AI_book/issues/41) | [研究框架 PR #51](https://github.com/fweiger/AI_book/pull/51) | `ISSUE + OPEN PR` |
+| TOPIC-011 | [2026 中期选举至 2029：美国政策—财政—AI 投资—市场竞争性假说 #41](https://github.com/fweiger/AI_book/issues/41) | [研究框架](topics/us-2026-midterms-policy-ai-2029/README.md) · [PR #51](https://github.com/fweiger/AI_book/pull/51) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-012 | [太空算力：轨道光伏、发射、散热与全生命周期经济性 #60](https://github.com/fweiger/AI_book/issues/60) | [M0 研究总纲草稿 PR #61](https://github.com/fweiger/AI_book/pull/61) · [入库文档](topics/orbital-computing-economics/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-013 | [长平之战：坑杀40万与古代参战数字史料审计 #64](https://github.com/fweiger/AI_book/issues/64) | [首轮研究 Draft PR #65](https://github.com/fweiger/AI_book/pull/65) · [入库文档](topics/changping-war-numbers/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-014 | [四论与哲学思想体系：本体论、认识论、价值论、方法论的关系及哲学史比较 #66](https://github.com/fweiger/AI_book/issues/66) | [V1.2 草稿 PR #67](https://github.com/fweiger/AI_book/pull/67)：朱熹31B短评已在《晦菴集》卷48获原著回证，局部赞同不证明全论转向；27候选主张、31节点/130关系，署期及独立学术复核未完成 · [入库文档](topics/philosophical-system-four-domains/README.md) | `MAIN · RESEARCH_DRAFT` |
@@ -64,7 +64,7 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 ## 四、TOPIC-011｜独立假说、来源与数据分支
 
-权威研究入口：[总 Issue #41](https://github.com/fweiger/AI_book/issues/41)；研究框架文件位于[未合并 PR #51](https://github.com/fweiger/AI_book/pull/51)。以下均是**可证伪的研究渠道**，不能把政策情景直接当成已发生事实。
+权威研究入口：[总 Issue #41](https://github.com/fweiger/AI_book/issues/41)；研究框架文件位于[专题目录](topics/us-2026-midterms-policy-ai-2029/README.md)。以下均是**可证伪的研究渠道**，不能把政策情景直接当成已发生事实。
 
 | 模块 | 研究入口 | 模块 | 研究入口 |
 | --- | --- | --- | --- |
