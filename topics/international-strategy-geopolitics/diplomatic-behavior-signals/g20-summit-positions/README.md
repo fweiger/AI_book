@@ -52,3 +52,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 
 ## 2026迈阿密专项研究
 - [视觉外交、TRIPP与政策议程的竞争解释](miami_2026_tripp_visual_diplomacy.md)：12月14日合影与15日六国协议的交叉验证；区分正式政策与待证排位动机。
+
+- [第二轮：TRIPP制度、履约阶段与欧亚经济网络竞争解释](miami_2026_tripp_network_round2.md)：补充美亚框架、DFC批准、项目筹备、中哈并行合作与网络权力文献；非完整站位验收。
