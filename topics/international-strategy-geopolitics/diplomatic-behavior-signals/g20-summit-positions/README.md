@@ -1,0 +1,40 @@
+# G20-001｜G20峰会外交站位研究（2017—2026）
+
+权威任务：[Issue #115](https://github.com/fweiger/AI_book/issues/115)。关联理论研究：[Issue #113](https://github.com/fweiger/AI_book/issues/113)。本文件为初始研究框架，非已验证结论。
+
+## 研究问题及八个模块
+
+| ID | 模块 | 交付 |
+|---|---|---|
+| G20-01 | 历史照片索引与结构化站位数据库 | 年度照片版本、文字证据、CSV及字典 |
+| G20-02 | 外交礼宾规则 | 当届官方规则、职务/资历/主办身份、例外 |
+| G20-03 | 数学分析方法 | 归一化排深、中心距离、东道主邻接 |
+| G20-04 | 国家关系变化 | 双边关系的独立公开证据与对照 |
+| G20-05 | 群体分布 | 按当年组织成员身份描述空间分布 |
+| G20-06 | 东道国安排 | 跨届设计差异与竞争解释 |
+| G20-07 | 异常事件 | 线上、取消、缺席、代表替代、补拍 |
+| G20-08 | 历史事件验证 | 会晤、声明等独立证据与反例 |
+
+## 数据与证据口径
+
+逐届收集正式领导人合影，不混入配偶或晚宴照片；替代合影独立版本。文字图注或明确公开文字站位说明为身份及位置依据，不依据面部辨认。记录 year, event_date, photo_id, photo_variant, row_front_to_back, position_from_viewer_left, row_size, total_rows, country_or_organization, leader, role, evidence_type, source_url, source_date, verification_status, note。主键为 photo_id + row + position；未知值保留 NA。出席名单不等于站位证据。
+
+历史候选资料入口（待逐页回读，尚非验收数据）：
+
+- 2017：[欧盟影像档案](https://audiovisual.ec.europa.eu/en/media/photo/P-034815)
+- 2018：[欧盟影像档案](https://audiovisual.ec.europa.eu/en/media/photo/P-038861)
+- 2019：[欧盟影像档案](https://audiovisual.ec.europa.eu/en/media/photo/P-040417)
+- 2020：[欧盟影像档案](https://audiovisual.ec.europa.eu/en/media/photo/P-047197)
+- 2021：[欧洲理事会峰会照片](https://www.consilium.europa.eu/en/media-galleries/international-summit/2021-10-31-30-g20/)
+- 2022—2023：待核实正式或替代场次及原始文字资料。
+- 2024：[欧洲理事会峰会照片](https://www.consilium.europa.eu/en/media-galleries/international-summit/2024-11-19-18-g20/)
+- 2025：[欧洲理事会峰会照片](https://www.consilium.europa.eu/en/media-galleries/international-summit/2025-11-22-23-g20/)
+- 2026：待重新核验原始照片、日期及文字说明，不直接引用未复核站位。
+
+## 数学分析与竞争解释
+
+排深 d=(r-1)/(R-1)，R>1；排内中心距离 c=abs(2*(p-1)/(n-1)-1)，n>1；单排/单人情况单独处理。跨排几何距离仅在有可靠坐标及同尺度校准时计算，不以排内位置假造真实距离。以官方礼宾规则建立可比较基线；观察残差不代表国家实力或外交评价。样本仅十届，避免伪重复、过度拟合及因果外推。若基准不可识别则仅做描述统计。
+
+## 证据状态与下一步
+
+PARTIAL / SOURCE_REVALIDATION_REQUIRED。此前会话生成过候选CSV，但本任务尚未逐条重新核验，不作为正式数据上传。下一步逐届回读原始文字图注，区分正式、替代、线上、取消及未知场次。待取得真实产物后新增数据和结果文件。验收标准以 #115 为准。
