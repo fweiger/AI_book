@@ -60,3 +60,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 - [第四轮：礼宾分层与前排九人证据审计](miami_2026_protocol_baseline_round4.md) · [35人来源候选](miami_2026_clarin_candidate_rows.csv)：历史111条职务分层，2026九/十人冲突、非盟轮值主席候选、资历对照；不视为官方坐标。
 
 - [第五轮：美国历次主办峰会对照及埃及、法国、非盟](us_host_comparison_2008_2009_2026.md)：2008/2009 IMF原始逐排文字及2026竞争解释。
+
+- [第六轮：由视觉外交反向论证美国的大国运作机制](miami_2026_us_statecraft_mechanisms_round6.md)：用户澄清研究重点，TRIPP与美阿科技合作的过程追踪及可证伪命题；不改变原AC。
