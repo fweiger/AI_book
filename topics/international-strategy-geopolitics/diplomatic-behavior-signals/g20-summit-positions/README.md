@@ -66,3 +66,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 - [第七轮：美国经济外交组织能力的跨案例比较](miami_2026_us_statecraft_cross_case_round7.md)：TRIPP、美阿科技、洛比托跨政府融资与TPP反例；纠正TRIPP签署日期，区分法律义务和实际履约。
 
 - [第八轮：多边共识与议题型合作网络](miami_2026_us_statecraft_multilevel_round8.md)：美国三届、伦敦与印度G20对照；15方产能声明与Doral差异，区分三层战略能力。
+
+- [第九轮：议题网络与合作—竞争并存](miami_2026_us_statecraft_networks_round9.md) · [52实体×8记录](miami_2026_network_membership_round9.csv) · [28组交叉计算](miami_2026_network_overlap_round9.csv)：Pax Silica、301调查及伙伴自主性；保留11月25日调查截面及12月11日墨西哥更新。
