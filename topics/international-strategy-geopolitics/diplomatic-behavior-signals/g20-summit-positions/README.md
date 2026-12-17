@@ -62,3 +62,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 - [第五轮：美国历次主办峰会对照及埃及、法国、非盟](us_host_comparison_2008_2009_2026.md)：2008/2009 IMF原始逐排文字及2026竞争解释。
 
 - [第六轮：由视觉外交反向论证美国的大国运作机制](miami_2026_us_statecraft_mechanisms_round6.md)：用户澄清研究重点，TRIPP与美阿科技合作的过程追踪及可证伪命题；不改变原AC。
+
+- [第七轮：美国经济外交组织能力的跨案例比较](miami_2026_us_statecraft_cross_case_round7.md)：TRIPP、美阿科技、洛比托跨政府融资与TPP反例；纠正TRIPP签署日期，区分法律义务和实际履约。
