@@ -64,3 +64,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 - [第六轮：由视觉外交反向论证美国的大国运作机制](miami_2026_us_statecraft_mechanisms_round6.md)：用户澄清研究重点，TRIPP与美阿科技合作的过程追踪及可证伪命题；不改变原AC。
 
 - [第七轮：美国经济外交组织能力的跨案例比较](miami_2026_us_statecraft_cross_case_round7.md)：TRIPP、美阿科技、洛比托跨政府融资与TPP反例；纠正TRIPP签署日期，区分法律义务和实际履约。
+
+- [第八轮：多边共识与议题型合作网络](miami_2026_us_statecraft_multilevel_round8.md)：美国三届、伦敦与印度G20对照；15方产能声明与Doral差异，区分三层战略能力。
