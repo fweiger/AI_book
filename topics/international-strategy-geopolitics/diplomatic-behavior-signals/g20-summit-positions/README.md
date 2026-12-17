@@ -58,3 +58,5 @@ PARTIAL / CAPTION_BASELINE_READY。第一轮已重新读取十年来源，完成
 - [第三轮：外交站位与政策议程对照](miami_2026_agenda_position_round3.md) · [38个国家/组织观察单位矩阵](miami_2026_agenda_position_matrix.csv)：区分宣言支持方、参会、具体站位及商业议程；第九名前排身份与完整礼宾规则仍待核。
 
 - [第四轮：礼宾分层与前排九人证据审计](miami_2026_protocol_baseline_round4.md) · [35人来源候选](miami_2026_clarin_candidate_rows.csv)：历史111条职务分层，2026九/十人冲突、非盟轮值主席候选、资历对照；不视为官方坐标。
+
+- [第五轮：美国历次主办峰会对照及埃及、法国、非盟](us_host_comparison_2008_2009_2026.md)：2008/2009 IMF原始逐排文字及2026竞争解释。
