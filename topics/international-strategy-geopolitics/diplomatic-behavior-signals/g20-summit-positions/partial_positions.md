@@ -35,8 +35,13 @@
 ## 2021
 [欧委会 P-052122](https://audiovisual.ec.europa.eu/en/media/photo/P-052122)：欧盟委员会主席 Ursula von der Leyen，第二排左二。
 
+2021全排37个二手候选位置见[CSV](positions_2021_2025_partial.csv)，不与官方位置重复计数。
+
 ## 2024-11-19
-[美方随团记录](https://www.presidency.ucsb.edu/documents/pool-reports-november-19-2024)：拜登与特鲁多相邻；未确定排号及方向，不编码为具体位置。
+[美方随团记录](https://www.presidency.ucsb.edu/documents/pool-reports-november-19-2024)：拜登在前排靠近中心，与特鲁多相邻；左右方向及具体槽位未知。
+
+## 2025-11-22
+Getty有序前排20人见[CSV](positions_2021_2025_partial.csv)，未确认总排长及后排，不算完整年度。
 
 ## 2026-12-14
 来源：[联合早报](https://www.zaobao.com.sg/en/news/world/g20-family-photo-holds-telling-clues-trump-branding-fills-summit-venues)；[路透](https://www.reutersconnect.com/item/g20-leaders-summit-in-florida/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlI3UEFYOTE5VQ)确认照片场次。以下为文字支持的相对位置，不做面部辨认。右侧编号从观众右边计数。
