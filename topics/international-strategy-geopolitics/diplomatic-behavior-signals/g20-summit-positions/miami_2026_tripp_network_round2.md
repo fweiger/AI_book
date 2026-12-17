@@ -8,7 +8,7 @@
 |---|---|---|
 | 2025-08-08 | [白宫和平峰会公告](https://www.whitehouse.gov/releases/2025/08/president-trump-brokers-another-historic-peace-deal/) | 亚阿联合声明及美国斡旋 |
 | 2026-01-14 | [亚美尼亚外交部实施框架](https://www.mfa.am/en/press-releases/2026/01/14/TRIPP/13721) | 双边制度设计 |
-| 2026-05-26 | [战略合作框架协议全文](https://www.mfa.am/en/press-releases/2026/05/26/TRIPP_Framework/13971) | 第1/3/4条：拟议由DFC全资美国实体持TDC 74%，亚方26%；初期49年，可双方同意再延50年，亚方拟增至49%。项目可涉及交通、能源、通信；重大事项共同同意、亚方主权保留。不是已取得全部沿线权益 |
+| 2026-05-26（公布；6月1日美方签署，6月4日亚方完成签署） | [战略合作框架协议全文](https://www.mfa.am/en/press-releases/2026/05/26/TRIPP_Framework/13971) | 第1/3/4条：拟议由DFC全资美国实体持TDC 74%，亚方26%；初期49年，可双方同意再延50年，亚方拟增至49%。项目可涉及交通、能源、通信；重大事项共同同意、亚方主权保留。不是已取得全部沿线权益 |
 | 2026-06-03 | [DFC董事会公告](https://www.dfc.gov/media/press-releases/dfc-board-approves-25-billion-new-strategic-investments-advancing) | 批准设立TDC；公告25亿美元是同批多项目总额，不是TRIPP专项拨款 |
 | 2026-11-23 | [亚美尼亚总理与美国总统讲话](https://www.primeminister.am/en/statements-and-messages/item/2026/11/23/Nikol-Pashinyan-Speech-TRIPP) | 宣布公司与实践阶段启动，筹备施工开始；非建成运营 |
 | 2026-12-08 | [亚方总理会议讲话](https://www.primeminister.am/en/press-release/item/2026/12/08/Nikol-Pashinyan-Conference/) | 亚方称铁路与公路设计已委托；尚缺竣工、运量与实际拨付账目 |
@@ -44,3 +44,5 @@
 公开证据支持美国以项目治理和贸易投资扩大区域参与；不能证明其目的为遏制中国、控制整个欧亚或削弱其他国家的某个确定程度。无完整礼宾名单、内部指令、统一实际货流数据；不作数值排名或因果估计。文献为摘要及相关公开段落核读，非全部精读。
 
 下一步：优先补齐2026年正式合影各排文字来源、同届受邀及主要签约项目对照、可到场的Troika礼宾基准，核实项目公司权利、实缴与施工信息。后续仅使用已公开发生事件，不虚报新建成运力。
+
+第七轮日期纠错来源：[亚美尼亚外交部6月4日签署公告](https://www.mfa.am/en/press-releases/2026/06/04/TRIPP_Framework/13981)。5月26日为全文发布日，不能当作双方签署或正式生效日。
