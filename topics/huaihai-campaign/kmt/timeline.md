@@ -1,4 +1,4 @@
-# 国民党研究线统一时间轴 v0.3
+# 国民党研究线统一时间轴 v0.3.1
 
 PARTIAL。整合既有仓库笔记，不新增外部核验。保留001–026稳定ID，新增027–037；004与全国战略重复记录不另计。E1部分日记转录、E2函电摘要、E3事后汇编、E4回忆转载、E5转引。UNKNOWN表示证据不足。此前审计状态见[source-audit.md](source-audit.md)，本轮不独立确认。按事件起始日期排序，区间不表示精确发生日。Information_Time含记录日期说明，非首次获知的证明。
 
@@ -14,7 +14,7 @@ PARTIAL。整合既有仓库笔记，不新增外部核验。保留001–026稳�
 | KMT-032 | 1948-10-15 | 记录日据笔记 | 蒋介石 | 考虑东北方针重定 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 正式批准及执行未知 | [全国战略笔记（405）](national-strategy.md) | E1；既有笔记，本轮未外核 |
 | KMT-033 | 1948-10-19 | 发报日据笔记；收阅未知 | 蒋介石 | 华中职务接任拟议 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 正式批准及执行未知 | [全国战略笔记（072）](national-strategy.md) | E2；既有笔记，本轮未外核 |
 | KMT-034 | 1948-10-22 | 汇编日期 | 顾祝同、蒋介石 | 拟撤第二绥靖区及将领教育 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 正式批准及执行未知 | [全国战略笔记（022）](national-strategy.md) | E3；既有笔记，本轮未外核 |
-| KMT-035 | 1948-10-24至30 | 书写日未知 | 蒋介石 | 东北失败严重评价 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 正式批准及执行未知 | [全国战略笔记（429）](national-strategy.md) | E1；既有笔记，本轮未外核 |
+| KMT-035 | 1948-10-24至30（反省覆盖区间） | 书写日及认知首次形成日未知；据既有审计续写至10月31日至11月6日工作课目页 | 蒋介石 | 东北失败严重评价 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 正式批准及执行未知 | [全国战略笔记（429）](national-strategy.md) | E1；既有笔记，本轮未外核 |
 | KMT-003 | 1948-10-25 | 报告日；收阅未知 | 李正先 | 徐州政治设施报告 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 政治价值权重未知 | [笔记](wartime-records-01.md) | E2；既有笔记，本轮未外核 |
 | KMT-004 | 1948-10-27 | 指示日据汇编 | 蒋介石 | 宋希濂人事指示 | UNKNOWN | UNKNOWN | 人事指示（据汇编） | UNKNOWN | 到任未知 | [笔记](wartime-records-01.md) | E3；既有笔记，本轮未外核 |
 | KMT-005 | 1948-10-29 | 当时信息集未知 | 南京会议参与者 | 徐蚌防御与淮河防御方案讨论 | UNKNOWN | 徐蚌防御；淮河防御 | UNKNOWN | UNKNOWN | 批准状态未知 | [笔记](decision-evidence-03.md) | E5；既有笔记，本轮未外核 |
@@ -41,6 +41,9 @@ PARTIAL。整合既有仓库笔记，不新增外部核验。保留001–026稳�
 | KMT-024 | 1949-01-15 | 日记记录日期或反省区间；首次获知未知 | 蒋介石 | 杜部各军重新组训及人事议程 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 执行未知 | [国史馆部分转录](https://tcmb.culture.tw/zh-tw/detail?id=002-150101-00039-022&indexCode=drnh) | E1；既有笔记，本轮未外核 |
 | KMT-026 | 1949-01-16至22 | 日记记录日期或反省区间；首次获知未知 | 蒋介石 | 反思建军制度不适应国情且未成熟 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | 总体失败归因，不专指徐蚌；书写日未知 | [国史馆部分转录](https://tcmb.culture.tw/zh-tw/detail?id=002-150101-00039-033&indexCode=drnh) | E1；既有笔记，本轮未外核 |
 | KMT-025 | 1949-01-21 | 日记记录日期或反省区间；首次获知未知 | 蒋介石 | 自述第三次下野 | UNKNOWN | UNKNOWN | 自述下野 | UNKNOWN | 政治因果待核 | [国史馆部分转录](https://tcmb.culture.tw/zh-tw/detail?id=002-150101-00039-030&indexCode=drnh) | E1；既有笔记，本轮未外核 |
+
+## 时间边界补充
+035的续写页说明来自既有审计，本轮未重新打开外部页面；不得回填10月29日会议信息集。
 
 ## 缺口
 10月29日裁决与11月5日议程范围存在转引差异；11月3日原函、12月1日检讨正文及全国收缩正式批准未取得。KMT-005–008部分核验。新增节点须独立外部复核；不将同作者日记视为独立来源。未读取另一研究线。
