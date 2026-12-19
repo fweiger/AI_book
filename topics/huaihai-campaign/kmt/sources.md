@@ -22,3 +22,9 @@
 
 ## 下一步
 优先取得S007及S009的1948-10-29至11-06正文，逐日核对会议、认知与命令。9月24日、10月10日、10月22日为前置检索节点。所有日期仅作检索窗口，具体决策待原文核实。S001全卷含战后文件，不统一视为战时记录。S004/S006是S001内部条目，不作为独立来源计数。
+
+## 刘峙同期日记获取路径（2026-12-19）
+- [秀威出版社](https://store.showwe.tw/books.aspx?b=122055)：《高級傳令兵：劉峙將軍徐蚌會戰戰時日記》，刘峙原著、刘涤宏编，2019年6月，ISBN 9789863266914，标价440新台币，页面优惠396。书名纠正此前识别错误。
+- [香港大学HyRead](https://hkuhk.ebook.hyread.com.tw/bookDetail.jsp?id=185965)、[华艺PDF版](https://www.airitibooks.com/Publication/Details?publicationID=P20220613077)：目录区分1948年5月至1949年1月日记与1966年回忆，未取得正文。
+- [中研院馆藏介绍](https://archives.sinica.edu.tw/collectionDetail/25/46)、[2025-07-01开放公告](https://archives.sinica.edu.tw/newsDetail/49/11)：刘峙文书130册，1929–1970；[导读](https://archives.sinica.edu.tw/experienceTalkDetail/-1/6)称36册日记。1949年日记档号053-01-01-013，1948年档号未核定。[馆藏规则](https://archivesonline.mh.sinica.edu.tw/mysite/about/2/)明确个人文书须到馆阅览；不等于可远程下载。
+- [金石堂所载苏圣雄推荐序](https://www.kingstone.com.tw/basic/2800000103360/)指出日记主要记行程，战略判断较少，反省录有研究价值。故不预设日记能回答全部决策问题。原稿与整理本同源，不计独立交叉验证。下一步优先合法取得整理本10–11月正文；未购买、未申请调阅、未新增历史节点。
