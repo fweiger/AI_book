@@ -15,3 +15,7 @@
 ## 2026-12-21 — 设定生命周期
 
 - [重复、反转与叙事增量](sessions/2026-12-21-premise-lifecycle.md)：三项文献核验、H12–H14及对照设计；NEEDS_EVIDENCE。
+
+## 2026-12-21 — 人物目标与认同
+
+- [人物目标、主动选择与观众认同](sessions/2026-12-21-character-goals.md)：四项来源核验、H15–H17及候选对照设计；NEEDS_EVIDENCE。
