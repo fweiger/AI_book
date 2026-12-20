@@ -17,6 +17,9 @@
 | ECON-SRC-010 | 1948-08-30 | FRUS 1948, Vol. VIII, Doc. 342, pp.396–399；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d342) | 金圆券改革政策判断、法币黑市汇率变化、财政收入占比及军费负担估计 | 美国国务院经济分析备忘录；保留估值属性，需和中国财政/央行底表对读 |
 | ECON-SRC-011 | 1948-09 | FRUS 1948, Vol. VIII, Doc. 352；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d352) | 财政部长对新币、政府支出、收入及赤字的预期陈述 | 会谈纪要中的预测/主张，不作实际决算数据 |
 
+| ECON-SRC-012 | 1948-12-06（布告规定12-01生效） | 《人民日报》同期布告转录；[文本](https://zh.wikisource.org/zh-hans/人民日报/1948/12/06) | 中国人民银行成立、三区统一货币的规定及旧币固定比价并行流通安排 | 同期报纸转录；应核纸本/影像，法定安排不等于实际收兑或市场接受 |
+| ECON-SRC-013 | 1948-10-26 | FRUS 1948, Vol. VII, Doc. 408；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v07/d408) | 天津领事转述粮食市场及共产党报价高于政府价格30%的报告 | 市场传闻/电报推测；没有成交量、基准价或付款证据，不能视作实际收购数据 |
+
 ## 待补的第一手资料
 
 1. 中央银行月度货币发行、物价和汇率统计底表；统一检查计价单位、基期、地区与修订。
