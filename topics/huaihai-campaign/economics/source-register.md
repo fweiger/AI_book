@@ -8,7 +8,7 @@
 | ECON-SRC-002 | 1948-12-31 | FRUS 1948, Vol. VIII, Doc. 382；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d382) | 司徒雷登同期报告长江下游黑市汇率、沪宁商品价格及金圆券贬值，并讨论财政支出与税收同时承压 | 官方外交文件文本可定位；汇率、价格和财政评价属于大使报告，需与中国官方统计/账目交叉核验 |
 | ECON-SRC-003 | 1948-12-28 | FRUS 1948, Vol. VIII, Doc. 381；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d381) | 政府停止黄金销售后的价格反应及沪宁一周价格变化 | 官方外交电报；价格为当时报告和商业圈归因，需核统计方法和来源 |
 | ECON-SRC-004 | 1948-11-12 | FRUS 1948, Vol. VIII, Doc. 370；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d370) | 区域间货币信心与价格变化差异、黑市汇价不确定性 | 官方外交电报；区域报价并非统一市场成交序列 |
-| ECON-SRC-005 | 1949-01-04（1月14日收到） | FRUS 1949, Vol. IX, Doc. 684；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1949v09/d684) | 司徒雷登回顾1948年法币贬值和8月19日金圆券改革，记录兑换规则及汇率背景 | 后出于战役关键期的回顾性外交报告；不能当作每一时点决策者均已知的信息 |
+| ECON-SRC-005 | 1949-01-04（1月14日收到） | FRUS 1949, Vol. IX, Doc. 684；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1949v09/d684) | 对1948年法币及金圆券改革作回顾 | 信息接收日为1949-01-14，晚于硬截止；仅可作为后出回顾线索，不纳入1949-01-10前的同期信息集与核心数据分析 |
 | ECON-SRC-006 | 1948-12-01起 | 新华资料《人民币》；[香港中联办资料页](https://www.locpg.gov.cn/zggq/2014-01/10/c_125984388.htm) | 中国人民银行成立及统一人民币开始发行的日期、背景 | 机构历史摘要；用于定日期，制度实施范围和兑换过程需查 contemporaneous 布告、银行档案 |
 | ECON-SRC-007 | 1948—1950 | 《陕西省志·金融志》相关章节；[地方志 PDF](https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923612034547624.pdf#page=148) | 解放区货币统一、地方货币并行及收兑过程的区域案例 | 后编地方志；可作检索线索，需追溯所引原始布告、银行记录和具体页码 |
 | ECON-SRC-008 | 1947-03 | FRUS 1947, Vol. VII, Doc. 892；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1947v07/d892) | 驻华使馆报告3月纸币发行约5.7万亿元、收入不完整且约为支出的四分之一、超过一半支出属直接军事支出 | 单月外交报告，收入明确为不完整数据；不可外推全年 |
