@@ -1,29 +1,50 @@
-# 美国视角原始档案与史料索引（Stage 1）
+# 美国视角原始档案与史料索引（Stage 2 更新）
 
-> 核验规则：严格区分**战时原始档案（一级）**、**官方事后汇编（如 1949 年《中美关系白皮书》）**与**学术研究（二级）**。未逐字精读全文者一律标注为 `已定位索引/摘要，待全文精读`，不声称已精读。
+> 核验规则：严格区分**战时原始档案（一级）**、**官方事后汇编（如 1949 年《中美关系白皮书》）**与**学术研究（二级）**。未逐字精读全文者一律标注精确核验状态，不声称已精读全文。
 
 ## 一、美国外交关系文件集（FRUS — 一级战时档案汇编）
 
-| 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（基于已核验官方条目/摘要） | 官方公开链接 | 核验状态 |
+### 1.1 徐州/淮海战局与前线评估（FRUS 1948, Vol. VII）
+
+| 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| US-SRC-012 | FRUS 1948, Vol. VII, Doc. 375 | 1948 年秋（战前） | 司徒雷登（巴大维与三军武官同意）→ 国务卿 | 评估中共可能绕过或进攻徐州，国民党缺乏机动兵力 | https://history.state.gov/historicaldocuments/frus1948v07/d375 | 已核验官方片段，待全文精读 |
+| US-SRC-013 | FRUS 1948, Vol. VII, Doc. 407 | 1948-10（待核精确日） | 驻华使馆 → 国务卿 | 指出巴大维履职障碍完全源于国民政府自身失败 | https://history.state.gov/historicaldocuments/frus1948v07/d407 | 已核验官方片段，待全文精读 |
+| US-SRC-014 | FRUS 1948, Vol. VII, Doc. 441 (`Tel. 2117`) | 1948-11-06 1 p.m.（华盛顿同日 7:43 a.m. 收） | 司徒雷登（会同 JUSMAG 高级军官与三军武官）→ 国务卿 | 战役爆发当日紧急评估：若徐州防线被突破，陈毅部可在极短时间内推进至南京附近长江沿线 | https://history.state.gov/historicaldocuments/frus1948v07/d441 | 已核验电报头与核心判断，待全文精读 |
+| US-SRC-015 | FRUS 1948, Vol. VII, Doc. 486 (`Tel. 2273`) | 1948-11-21 2 p.m.（华盛顿同日 9:28 a.m. 收） | 司徒雷登 → 国务卿 | 结合徐州战局进展，评估中共军事与政治立场变化 | https://history.state.gov/historicaldocuments/frus1948v07/d486 | 已核验电报头与主题，待全文精读 |
+| US-SRC-002 | FRUS 1948, Vol. VII, Doc. 504 (`Tel. 2358`, `893.00/11-2948`) | 1948-11-29 5 p.m.（华盛顿同日 7:02 a.m. 收） | 驻华大使司徒雷登 → 国务卿 | 警告若向宋美龄承诺增加并持续军援，将导致蒋介石继续低效掌权、延长战争并激起反美情绪；注脚确认巴大维为 JUSMAG 团长 | https://history.state.gov/historicaldocuments/frus1948v07/d504 | 已核验核心原文段落（高置信度） |
+| US-SRC-016 | FRUS 1948, Vol. VII, Doc. 571 (`Tel. 2623`) | 1948-12-27 | 司徒雷登 → 国务卿 | 转报徐蚌前线中共祝贺华东/中原野战军战果的电报动态 | https://history.state.gov/historicaldocuments/frus1948v07/d571 | 已核验电报头与主题，待全文精读 |
+| US-SRC-017 | FRUS 1948, Vol. VII, Doc. 591 | 1948-12-30（1949-01-11 收） | 驻华使馆 → 国务院 | 记录杜聿明指挥的国民党兵团已在徐州附近被中共军队合围 | https://history.state.gov/historicaldocuments/frus1948v07/d591 | 已核验官方文件头与注释 |
+
+### 1.2 华盛顿对华政策止损与宋美龄访美（FRUS 1948, Vol. VIII）
+
+| 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | US-SRC-001 | FRUS 1948, Vol. VIII, Doc. 128 (`Department of Defense Files`) | 1948-09-28 | 顾维钧转蒋介石 → 杜鲁门 | 蒋介石致杜鲁门私人信函，称近期军事失利部分源于装备与弹药短缺，紧急求援 | https://history.state.gov/historicaldocuments/frus1948v08/d128 | 已核验官方摘要，待全文精读 |
-| US-SRC-002 | FRUS 1948, Vol. VII, Doc. 504 | 1948-11/12（待核精确日） | 驻华大使司徒雷登 → 国务卿 | 警告若向宋美龄承诺增加并持续军援，将延长战争并引发反美情绪；提及美军顾问团团长巴大维（JUSMAG） | https://history.state.gov/historicaldocuments/frus1948v07/d504 | 已核验官方片段，待全文精读 |
-| US-SRC-003 | FRUS 1948, Vol. VIII, Doc. 167 (`PPS-45` / 附件含 11 月 10 日司徒雷登电报摘引与杜鲁门声明草案) | 1948-11-26 | 政策规划司长乔治·凯南 → 国务卿马歇尔（马歇尔注：11 月 26 日向内阁宣读） | 提出三项核心结论：国民政府按现状存续只是时间问题，美方现实可行手段均无法挽救；引述 11 月 10 日司徒雷登电报称多数民众与官员已预期中共早日胜利；提议向公众统一说明对华关系背景 | https://history.state.gov/historicaldocuments/frus1948v08/d167 | 已核验官方关键段落，待全文精读 |
-| US-SRC-004 | FRUS 1948, Vol. VIII, Doc. 168 (`893.00/11-2648`) | 1948-11-26 | 国务卿马歇尔 → 副国务卿洛维特 | 记录批准派海军专机接宋美龄一行赴美 | https://history.state.gov/historicaldocuments/frus1948v08/d168 | 已核验官方摘要，待全文精读 |
-| US-SRC-005 | FRUS 1948, Vol. VIII, Doc. 171 (`Executive Secretariat Files: NSC 34`) | 1948-11/12（待核精确日） | 乔治·凯南 → 国务卿 | 请求内阁同僚接受 `NSC 34` 及 11 月 26 日浓缩备忘录 `PPS-45` 所确立的对华政策框架 | https://history.state.gov/historicaldocuments/frus1948v08/d171 | 已核验官方摘要，待全文精读 |
-| US-SRC-006 | FRUS 1948, Vol. VIII, Ch. VII (Docs. 245–255, `893.00/12-2748` 等) | 1948-11-24 至 1948-12-27 | 马歇尔/洛维特/司徒雷登/宋美龄 | 宋美龄访美紧急求援完整往来档案；Doc. 255 记 12 月 27 日洛维特与宋美龄会谈，宋称已苦等近四周仍无决定，再次请求派遣高级军事顾问 | https://history.state.gov/historicaldocuments/frus1948v08/ch7 | 目录与 Doc. 255 已核验，余篇待精读 |
-| US-SRC-007 | FRUS 1949, Vol. VIII, Ch. I (Docs. 1–23, 80, 89 等) | 1949-01-01 至 1949-01-23 | 司徒雷登 / 国务院 | 国民党元旦文告评估（Doc. 2，司徒雷登判断蒋拟退守台湾）、国民党请求美苏英法四国调停及美国拒绝档案 | https://history.state.gov/historicaldocuments/frus1949v08/ch1 | 目录与 Doc. 2 已核验，Doc. 80/89 待精读 |
-| US-SRC-008 | FRUS 1949, Vol. IX, Doc. 501 (`NSC 34/1`) | 1949-01-11 | 国家安全委员会（NSC） | 《美国对华政策》（`NSC 34/1`），在淮海战役尾声正式修订对华政策文件 | https://history.state.gov/historicaldocuments/frus1949v09/d501 | 已定位官方页面，待全文精读 |
+| US-SRC-003 | FRUS 1948, Vol. VIII, Doc. 167 (`PPS-45`) | 1948-11-26 | 乔治·凯南 → 马歇尔（11 月 26 日向内阁宣读） | 定调“国民政府存续只是时间问题，美方现实可行手段均无法挽救”；引述 11 月 10 日司徒雷登电报称多数民众与官员已预期中共早日胜利 | https://history.state.gov/historicaldocuments/frus1948v08/d167 | 已核验官方关键段落（高置信度） |
+| US-SRC-004 | FRUS 1948, Vol. VIII, Doc. 168 (`893.00/11-2648`) | 1948-11-26 | 马歇尔 → 洛维特 | 批准派海军专机接宋美龄一行赴美 | https://history.state.gov/historicaldocuments/frus1948v08/d168 | 已核验官方摘要 |
+| US-SRC-005 | FRUS 1948, Vol. VIII, Doc. 171 (`NSC 34`) | 1948-11/12 | 乔治·凯南 → 国务卿 | 请求内阁同僚接受 `NSC 34` 及 `PPS-45` 所确立的对华政策框架 | https://history.state.gov/historicaldocuments/frus1948v08/d171 | 已核验官方摘要 |
+| US-SRC-006 | FRUS 1948, Vol. VIII, Ch. VII (Docs. 245–255, `893.00/12-2748`) | 1948-11-24 至 1948-12-27 | 马歇尔/洛维特/司徒雷登/宋美龄 | 宋美龄访美紧急求援档案；Doc. 255 记 12 月 27 日洛维特会谈，宋苦等近四周仍未获实质承诺 | https://history.state.gov/historicaldocuments/frus1948v08/ch7 | 目录与 Doc. 255 已核验 |
 
-## 二、CIA 解密情报评估与 NSC 核心文件（一级战时档案）
+### 1.3 拒绝四国调停与 NSC 34/1 定型（FRUS 1949, Vol. VIII & IX）
 
-| 编号 | 档号与标题 | 日期（公历） | 机构 | 核心内容 | 官方公开链接 | 核验状态 |
+| 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| US-SRC-009 | `ORE 45-48`: *The Current Situation in China* | 1948-07-22 | CIA | 淮海战役前夕美国中情局对中国局势的基线评估（对照战役爆发后的认知跃迁） | https://www.cia.gov/readingroom/docs/DOC_0001086057.pdf | 已定位 FOIA 全文 PDF，待精读 |
-| US-SRC-010 | `ORE 77-48`: *Chinese Communist Capabilities for Control of All China* | 1948-12-10 | CIA | 淮海战役决定性阶段 CIA 秘密评估报告，判断中共已掌握内战优势地位并具备控制全中国的能力 | https://www.cia.gov/readingroom/docs/DOC_0001086035.pdf | 已定位 FOIA 全文 PDF，待精读 |
-| US-SRC-011 | `NSC 34`: *United States Policy Toward China* | 1948-10-13 | NSC / PPS | 淮海战役发动前夕美国对华政策基线文件（见 FRUS 1948 Vol. VIII / Vol. I） | 待补精准 FRUS 直链 | 已核验日期与引用，待定位全文 |
+| US-SRC-007 | FRUS 1949, Vol. VIII, Doc. 2 (`893.00/1-349`) | 1949-01-03 | 司徒雷登 → 国务卿 | 评估蒋介石元旦文告，判断蒋正准备退守台湾 | https://history.state.gov/historicaldocuments/frus1949v08/ch1 | 已核验目录与摘要 |
+| US-SRC-018 | FRUS 1949, Vol. VIII, Doc. 19 (`Tel. 58`, `893.00/1-849`) | 1949-01-08 9 a.m. | 司徒雷登 → 国务卿 | 报告中共挟大胜之势对求和者态度强硬 | https://history.state.gov/historicaldocuments/frus1949v08/d19 | 已核验电报头与开篇原文 |
+| US-SRC-019 | FRUS 1949, Vol. VIII, Doc. 20 (`893.00/1-849`) | 1949-01-08 7 p.m. | 司徒雷登 → 国务卿 | 上报国民政府外交部（吴铁城）请求美苏英法四国调停的照会 | https://history.state.gov/historicaldocuments/frus1949v08/ch1 | 已核验官方目录与档号 |
+| US-SRC-020 | FRUS 1949, Vol. VIII, Doc. 41 | 1949-01-12 | 英国使馆 Graves → 美国国务院 | 递交英国政府拒绝国民党调停请求的复照副本 | https://history.state.gov/historicaldocuments/frus1949v08/d41 | 已核验官方摘要与核心事实 |
+| US-SRC-021 | FRUS 1949, Vol. VIII, Doc. 42 (`893.00/1-1249`) | 1949-01-12 | 中国事务司长 Sprouse 会见法国使馆 Daridan | 正式通知法方：美国基于以往经验（"in the light of our past experience"）拒绝国民党调停请求 | https://history.state.gov/historicaldocuments/frus1949v08/d42 | 已核验官方核心原文（高置信度） |
+| US-SRC-022 | FRUS 1949, Vol. VIII, Doc. 43 (`893.00/1-849`) | 1949-01-12 7 p.m. | 华盛顿 → 司徒雷登 | 下达美国正式拒绝四国调停请求的指示电文 | https://history.state.gov/historicaldocuments/frus1949v08/ch1?start=31 | 已核验官方目录与档号 |
+| US-SRC-023 | FRUS 1949, Vol. VIII, Doc. 47 (`Tel. 48`) | 1949-01-13 6 p.m. | 华盛顿 → 驻华使馆 | 记录顾维钧动态，确认四国未达成调停 | https://history.state.gov/historicaldocuments/frus1949v08/d47 | 已核验电报头与片段 |
+| US-SRC-024 | FRUS 1949, Vol. VIII, Doc. 67 (`Tel. 123`) | 1949-01-18 | 驻苏代办 Kohler → 国务卿 | 转报苏联外交部公报与塔斯社南京电，确认英美已拒绝调停 | https://history.state.gov/historicaldocuments/frus1949v08/d67 | 已核验核心原文段落（高置信度） |
+| US-SRC-008 | FRUS 1949, Vol. IX, Doc. 501 (`NSC 34/1`) | 1949-01-11 | 国家安全委员会（NSC） | 《美国对华政策》（`NSC 34/1`） | https://history.state.gov/historicaldocuments/frus1949v09/d501 | 已定位官方页面，待 Stage 3 精读 |
 
-## 三、待补齐的关键缺口（Stage 2 优先追踪）
-1. **巴大维（Maj. Gen. David G. Barr）1948-11-16 致美国陆军部报告**及 11–12 月关于徐州战局与国军指挥问题的逐日电报原文（见 1949 年《中美关系白皮书》附录与 FRUS 1948 Vol. VII）。
-2. **1948-11-02 美国总统大选**前后杜鲁门、杜威对华表态与国会援华法案执行记录（China Aid Act of 1948 剩余 1.25 亿美元军援拨付进度）。
-3. **1949-01 拒绝四国调停**的具体美方电报（FRUS 1949 Vol. VIII Doc. 80–89）及美军从青岛/上海撤侨部署电报。
+## 二、CIA 解密情报评估、NSC 文件与白皮书核心报告
+
+| 编号 | 档号与标题 | 日期（公历） | 机构 | 核心内容 | 官方公开链接 / 来源 | 核验状态 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| US-SRC-009 | `ORE 45-48`: *The Current Situation in China* | 1948-07-22 | CIA | 淮海战役前夕中情局对中国局势的基线评估 | https://www.cia.gov/readingroom/docs/DOC_0001086057.pdf | 已定位 FOIA PDF，待 Stage 3 精读 |
+| US-SRC-010 | `ORE 77-48`: *Chinese Communist Capabilities for Control of All China* | 1948-12-10 | CIA | 淮海战役决定性阶段秘密评估：认定中共已具备控制全中国的能力 | https://www.cia.gov/readingroom/docs/DOC_0001086035.pdf | 已定位 FOIA PDF，待 Stage 3 精读 |
+| US-SRC-011 | `NSC 34`: *United States Policy Toward China* | 1948-10-13 | NSC / PPS | 战前美国对华政策基线文件 | 见 FRUS 1948 Vol. VIII 交叉引用 | 已核验日期与引用，待 Stage 3 精读 |
+| US-SRC-025 | 巴大维致美国陆军部战局报告（1949 年《中美关系白皮书》引录） | 1948-11-16 | JUSMAG 团长巴大维 | 断定国军从未因缺乏弹药或装备输掉任何战役，惨败系“世界上最糟糕的领导层”所致 | *United States Relations with China* (1949) | 已多源交叉核验标准引文，待核白皮书原页码 |
