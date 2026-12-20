@@ -12,6 +12,11 @@
 | ECON-SRC-006 | 1948-12-01起 | 新华资料《人民币》；[香港中联办资料页](https://www.locpg.gov.cn/zggq/2014-01/10/c_125984388.htm) | 中国人民银行成立及统一人民币开始发行的日期、背景 | 机构历史摘要；用于定日期，制度实施范围和兑换过程需查 contemporaneous 布告、银行档案 |
 | ECON-SRC-007 | 1948—1950 | 《陕西省志·金融志》相关章节；[地方志 PDF](https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923612034547624.pdf#page=148) | 解放区货币统一、地方货币并行及收兑过程的区域案例 | 后编地方志；可作检索线索，需追溯所引原始布告、银行记录和具体页码 |
 
+| ECON-SRC-008 | 1947-03 | FRUS 1947, Vol. VII, Doc. 892；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1947v07/d892) | 驻华使馆报告3月纸币发行约5.7万亿元、收入不完整且约为支出的四分之一、超过一半支出属直接军事支出 | 单月外交报告，收入明确为不完整数据；不可外推全年 |
+| ECON-SRC-009 | 1947年（1948年备忘录回顾） | FRUS 1948, Vol. VIII, Doc. 403, p.480；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d403) | 1947年预算修订、军费占比、货币发行及上海米价的美方评估 | 官方政策备忘录援引统计及估算；预算/修订数不是决算，军费定义及价格原表需追查 |
+| ECON-SRC-010 | 1948-08-30 | FRUS 1948, Vol. VIII, Doc. 342, pp.396–399；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d342) | 金圆券改革政策判断、法币黑市汇率变化、财政收入占比及军费负担估计 | 美国国务院经济分析备忘录；保留估值属性，需和中国财政/央行底表对读 |
+| ECON-SRC-011 | 1948-09 | FRUS 1948, Vol. VIII, Doc. 352；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d352) | 财政部长对新币、政府支出、收入及赤字的预期陈述 | 会谈纪要中的预测/主张，不作实际决算数据 |
+
 ## 待补的第一手资料
 
 1. 中央银行月度货币发行、物价和汇率统计底表；统一检查计价单位、基期、地区与修订。
