@@ -4,7 +4,7 @@
 - Task ID：`AI-BOOK-HUAIHAI-ECON`
 - 管理进度：[#135 GOAL_TRACKER](https://github.com/fweiger/AI_book/issues/135)
 - 研究分支：`research/huaihai-economics-stage1`
-- 当前状态：Stage 3，1947—1948财政基线及货币统一/粮食市场史料初稿；尚未形成最终因果结论。
+- 当前状态：已纳入1948年12月15日前线粮食供应联署电报；正在验证名义动员量、加工量、运输量和实际到货量的差别。
 
 ## Goal 与范围
 
@@ -24,6 +24,7 @@
 - [时间轴](timeline.md)
 - [1947—1948财政与货币基线](01-fiscal-and-monetary-baseline-1947-48.md)
 - [货币统一与粮食动员](02-currency-unification-and-grain-mobilization.md)
+- [1948年12月15日前线粮食供应电报分析](13-frontline-grain-supply-dec15.md)
 
 ## 当前证据边界
 
