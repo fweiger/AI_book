@@ -11,14 +11,17 @@
 | ECON-SRC-005 | 1949-01-04（1月14日收到） | FRUS 1949, Vol. IX, Doc. 684；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1949v09/d684) | 司徒雷登回顾1948年法币贬值和8月19日金圆券改革，记录兑换规则及汇率背景 | 后出于战役关键期的回顾性外交报告；不能当作每一时点决策者均已知的信息 |
 | ECON-SRC-006 | 1948-12-01起 | 新华资料《人民币》；[香港中联办资料页](https://www.locpg.gov.cn/zggq/2014-01/10/c_125984388.htm) | 中国人民银行成立及统一人民币开始发行的日期、背景 | 机构历史摘要；用于定日期，制度实施范围和兑换过程需查 contemporaneous 布告、银行档案 |
 | ECON-SRC-007 | 1948—1950 | 《陕西省志·金融志》相关章节；[地方志 PDF](https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsz/szdylpdf/201404/P020240923612034547624.pdf#page=148) | 解放区货币统一、地方货币并行及收兑过程的区域案例 | 后编地方志；可作检索线索，需追溯所引原始布告、银行记录和具体页码 |
-
 | ECON-SRC-008 | 1947-03 | FRUS 1947, Vol. VII, Doc. 892；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1947v07/d892) | 驻华使馆报告3月纸币发行约5.7万亿元、收入不完整且约为支出的四分之一、超过一半支出属直接军事支出 | 单月外交报告，收入明确为不完整数据；不可外推全年 |
 | ECON-SRC-009 | 1947年（1948年备忘录回顾） | FRUS 1948, Vol. VIII, Doc. 403, p.480；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d403) | 1947年预算修订、军费占比、货币发行及上海米价的美方评估 | 官方政策备忘录援引统计及估算；预算/修订数不是决算，军费定义及价格原表需追查 |
 | ECON-SRC-010 | 1948-08-30 | FRUS 1948, Vol. VIII, Doc. 342, pp.396–399；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d342) | 金圆券改革政策判断、法币黑市汇率变化、财政收入占比及军费负担估计 | 美国国务院经济分析备忘录；保留估值属性，需和中国财政/央行底表对读 |
 | ECON-SRC-011 | 1948-09 | FRUS 1948, Vol. VIII, Doc. 352；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v08/d352) | 财政部长对新币、政府支出、收入及赤字的预期陈述 | 会谈纪要中的预测/主张，不作实际决算数据 |
-
 | ECON-SRC-012 | 1948-12-06（布告规定12-01生效） | 《人民日报》同期布告转录；[文本](https://zh.wikisource.org/zh-hans/人民日报/1948/12/06) | 中国人民银行成立、三区统一货币的规定及旧币固定比价并行流通安排 | 同期报纸转录；应核纸本/影像，法定安排不等于实际收兑或市场接受 |
 | ECON-SRC-013 | 1948-10-26 | FRUS 1948, Vol. VII, Doc. 408；[FRUS 原文](https://history.state.gov/historicaldocuments/frus1948v07/d408) | 天津领事转述粮食市场及共产党报价高于政府价格30%的报告 | 市场传闻/电报推测；没有成交量、基准价或付款证据，不能视作实际收购数据 |
+
+| ECON-SRC-014 | 1948-10-04 | [人民日报财政会议报道](https://rmrb.online/read-htm-tid-21453-page-e.html) | 华北财政集中与预算讨论 | 电子转录，纸本待核 |
+| ECON-SRC-015 | 1948-12-30 | [人民日报税务会议报道](https://zh.wikisource.org/zh-hans/人民日报/1948/12/30) | 农业税与工商业税目标 | 电子转录，非决算 |
+| ECON-SRC-016 | 1949-01-07 | [人民日报太岳公粮报道](https://zh.wikisource.org/zh-hans/人民日报/1949/01/07) | 地方公粮附加调整 | 电子转录，非实收 |
+| ECON-SRC-017 | 1947—1949 | [东北财政档案汇编候选PDF](https://www.marxists.org/chinese/pdf/history_of_international/china/0827083.pdf) | 1947财政工作报告等候选档案 | 本轮访问失败；页码与数值未核，不纳入统计 |
 
 ## 待补的第一手资料
 
