@@ -11,3 +11,7 @@
 ## 2026-12-21 — 创作者访谈证据
 
 - [黑枪创作过程与版本证据](sessions/2026-12-21-creator-interview.md)：四项公开来源、五阶段版本演化及 H07–H11 候选假设；NEEDS_EVIDENCE，原始素材和实证仍缺。
+
+## 2026-12-21 — 设定生命周期
+
+- [重复、反转与叙事增量](sessions/2026-12-21-premise-lifecycle.md)：三项文献核验、H12–H14及对照设计；NEEDS_EVIDENCE。
