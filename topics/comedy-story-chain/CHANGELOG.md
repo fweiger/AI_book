@@ -23,3 +23,7 @@
 ## 2026-12-21 — 人物认知模型
 
 - [人物认知模型与喜剧预期](sessions/2026-12-21-character-model.md)：两项论文、表2描述性复算、H18–H20及原创对照设计；NEEDS_EVIDENCE。
+
+## 2026-12-21 — 验证矩阵
+
+- [H01–H20 验证矩阵](sessions/2026-12-21-validation-matrix.md)：五个实验族覆盖20项假设，优先重复与反转；NEEDS_EVIDENCE。
