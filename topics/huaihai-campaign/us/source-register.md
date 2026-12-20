@@ -1,4 +1,4 @@
-# 美国视角原始档案与史料索引（Stage 2 更新）
+# 美国视角原始档案与史料索引（Stage 3 更新）
 
 > 核验规则：严格区分**战时原始档案（一级）**、**官方事后汇编（如 1949 年《中美关系白皮书》）**与**学术研究（二级）**。未逐字精读全文者一律标注精确核验状态，不声称已精读全文。
 
@@ -20,8 +20,9 @@
 
 | 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| US-SRC-011 | FRUS 1948, Vol. VIII, Doc. 122 (`PPS 39` → `NSC 34`) | 1948-09-07（10-13 作为 NSC 34 传阅） | 国务院政策规划司（PPS）→ NSC | 战前对华政策基线文件，指出克里姆林宫难以直接控制中国本部，启动对华利益重锚 | https://history.state.gov/historicaldocuments/frus1948v08/d122 | 已核验官方直链与核心背景，条款全文待补 |
 | US-SRC-001 | FRUS 1948, Vol. VIII, Doc. 128 (`Department of Defense Files`) | 1948-09-28 | 顾维钧转蒋介石 → 杜鲁门 | 蒋介石致杜鲁门私人信函，称近期军事失利部分源于装备与弹药短缺，紧急求援 | https://history.state.gov/historicaldocuments/frus1948v08/d128 | 已核验官方摘要，待全文精读 |
-| US-SRC-003 | FRUS 1948, Vol. VIII, Doc. 167 (`PPS-45`) | 1948-11-26 | 乔治·凯南 → 马歇尔（11 月 26 日向内阁宣读） | 定调“国民政府存续只是时间问题，美方现实可行手段均无法挽救”；引述 11 月 10 日司徒雷登电报称多数民众与官员已预期中共早日胜利 | https://history.state.gov/historicaldocuments/frus1948v08/d167 | 已核验官方关键段落（高置信度） |
+| US-SRC-003 | FRUS 1948, Vol. VIII, Doc. 167 (`PPS-45`, pp. 214–215) | 1948-11-26 | 乔治·凯南 → 马歇尔（11 月 26 日向内阁宣读） | 提出三项核心结论（国府消失只是时间问题、局势极度动荡、转向争取美国公众理解）与三项操作准则（保留最大行政弹性） | https://history.state.gov/historicaldocuments/frus1948v08/d167 | 已核验核心结论与操作指令原文（高置信度） |
 | US-SRC-004 | FRUS 1948, Vol. VIII, Doc. 168 (`893.00/11-2648`) | 1948-11-26 | 马歇尔 → 洛维特 | 批准派海军专机接宋美龄一行赴美 | https://history.state.gov/historicaldocuments/frus1948v08/d168 | 已核验官方摘要 |
 | US-SRC-005 | FRUS 1948, Vol. VIII, Doc. 171 (`NSC 34`) | 1948-11/12 | 乔治·凯南 → 国务卿 | 请求内阁同僚接受 `NSC 34` 及 `PPS-45` 所确立的对华政策框架 | https://history.state.gov/historicaldocuments/frus1948v08/d171 | 已核验官方摘要 |
 | US-SRC-006 | FRUS 1948, Vol. VIII, Ch. VII (Docs. 245–255, `893.00/12-2748`) | 1948-11-24 至 1948-12-27 | 马歇尔/洛维特/司徒雷登/宋美龄 | 宋美龄访美紧急求援档案；Doc. 255 记 12 月 27 日洛维特会谈，宋苦等近四周仍未获实质承诺 | https://history.state.gov/historicaldocuments/frus1948v08/ch7 | 目录与 Doc. 255 已核验 |
@@ -38,13 +39,12 @@
 | US-SRC-022 | FRUS 1949, Vol. VIII, Doc. 43 (`893.00/1-849`) | 1949-01-12 7 p.m. | 华盛顿 → 司徒雷登 | 下达美国正式拒绝四国调停请求的指示电文 | https://history.state.gov/historicaldocuments/frus1949v08/ch1?start=31 | 已核验官方目录与档号 |
 | US-SRC-023 | FRUS 1949, Vol. VIII, Doc. 47 (`Tel. 48`) | 1949-01-13 6 p.m. | 华盛顿 → 驻华使馆 | 记录顾维钧动态，确认四国未达成调停 | https://history.state.gov/historicaldocuments/frus1949v08/d47 | 已核验电报头与片段 |
 | US-SRC-024 | FRUS 1949, Vol. VIII, Doc. 67 (`Tel. 123`) | 1949-01-18 | 驻苏代办 Kohler → 国务卿 | 转报苏联外交部公报与塔斯社南京电，确认英美已拒绝调停 | https://history.state.gov/historicaldocuments/frus1949v08/d67 | 已核验核心原文段落（高置信度） |
-| US-SRC-008 | FRUS 1949, Vol. IX, Doc. 501 (`NSC 34/1`) | 1949-01-11 | 国家安全委员会（NSC） | 《美国对华政策》（`NSC 34/1`） | https://history.state.gov/historicaldocuments/frus1949v09/d501 | 已定位官方页面，待 Stage 3 精读 |
+| US-SRC-008 | FRUS 1949, Vol. IX, Doc. 501 (`NSC 34/1`) | 1949-01-11 | 国家安全委员会（NSC） | 《美国对华政策》（`NSC 34/1`）：第 3 条确立“防止中国成为苏联附庸”、3a 避免不可逆承诺、3b 明确对华投入低于其他高回报地区 | https://history.state.gov/historicaldocuments/frus1949v09/d501 | 已核验第 3 条核心原文（高置信度）；第 4 条以下待补 |
 
-## 二、CIA 解密情报评估、NSC 文件与白皮书核心报告
+## 二、CIA 解密情报评估与白皮书核心报告
 
-| 编号 | 档号与标题 | 日期（公历） | 机构 | 核心内容 | 官方公开链接 / 来源 | 核验状态 |
+| 编号 | 档号与标题 | 日期（公历） | 机构 | 核心内容（已核验） | 官方公开链接 / 来源 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| US-SRC-009 | `ORE 45-48`: *The Current Situation in China* | 1948-07-22 | CIA | 淮海战役前夕中情局对中国局势的基线评估 | https://www.cia.gov/readingroom/docs/DOC_0001086057.pdf | 已定位 FOIA PDF，待 Stage 3 精读 |
-| US-SRC-010 | `ORE 77-48`: *Chinese Communist Capabilities for Control of All China* | 1948-12-10 | CIA | 淮海战役决定性阶段秘密评估：认定中共已具备控制全中国的能力 | https://www.cia.gov/readingroom/docs/DOC_0001086035.pdf | 已定位 FOIA PDF，待 Stage 3 精读 |
-| US-SRC-011 | `NSC 34`: *United States Policy Toward China* | 1948-10-13 | NSC / PPS | 战前美国对华政策基线文件 | 见 FRUS 1948 Vol. VIII 交叉引用 | 已核验日期与引用，待 Stage 3 精读 |
+| US-SRC-009 | `ORE 45-48`: *The Current Situation in China*（信息截至 06-11） | 1948-07-22 | CIA（四部门联合同意） | 称国府危如累卵、预警单次重大战败可能引发全面绝望；量化法币通胀（120 万亿购买力缩水）；预期中共全国建政可能缓慢 | https://www.cia.gov/readingroom/docs/DOC_0001086057.pdf | 已核验摘要及经济/军事关键原文段落（高置信度） |
+| US-SRC-010 | `ORE 77-48`: *Chinese Communist Capabilities for Control of All China* | 1948-12-10 | CIA | 断定有组织军事抵抗将在数月内终结；评估中共 150 万兵力靠缴获已弹药自给、以粮食为围城武器、东北铁路赋予毁灭性机动力、情报优势明显 | https://www.cia.gov/readingroom/docs/DOC_0001086035.pdf | 已核验摘要及军事/后勤/工业关键原文段落（高置信度） |
 | US-SRC-025 | 巴大维致美国陆军部战局报告（1949 年《中美关系白皮书》引录） | 1948-11-16 | JUSMAG 团长巴大维 | 断定国军从未因缺乏弹药或装备输掉任何战役，惨败系“世界上最糟糕的领导层”所致 | *United States Relations with China* (1949) | 已多源交叉核验标准引文，待核白皮书原页码 |
