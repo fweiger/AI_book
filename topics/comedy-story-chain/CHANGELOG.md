@@ -27,3 +27,7 @@
 ## 2026-12-21 — 验证矩阵
 
 - [H01–H20 验证矩阵](sessions/2026-12-21-validation-matrix.md)：五个实验族覆盖20项假设，优先重复与反转；NEEDS_EVIDENCE。
+
+## 2026-12-21 — E01 原创刺激
+
+- [四组重复剂量文本](sessions/2026-12-21-e01-stimuli.md)：完整草案及字符检查；变量匹配与预试未完成，NEEDS_EVIDENCE。
