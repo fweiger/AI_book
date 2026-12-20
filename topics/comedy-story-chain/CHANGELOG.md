@@ -19,3 +19,7 @@
 ## 2026-12-21 — 人物目标与认同
 
 - [人物目标、主动选择与观众认同](sessions/2026-12-21-character-goals.md)：四项来源核验、H15–H17及候选对照设计；NEEDS_EVIDENCE。
+
+## 2026-12-21 — 人物认知模型
+
+- [人物认知模型与喜剧预期](sessions/2026-12-21-character-model.md)：两项论文、表2描述性复算、H18–H20及原创对照设计；NEEDS_EVIDENCE。
