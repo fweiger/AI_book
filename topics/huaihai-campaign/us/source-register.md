@@ -1,4 +1,4 @@
-# 美国视角原始档案与史料索引（Stage 3 更新）
+# 美国视角原始档案与史料索引（Stage 4 完整版｜31 条）
 
 > 核验规则：严格区分**战时原始档案（一级）**、**官方事后汇编（如 1949 年《中美关系白皮书》）**与**学术研究（二级）**。未逐字精读全文者一律标注精确核验状态，不声称已精读全文。
 
@@ -16,7 +16,7 @@
 | US-SRC-016 | FRUS 1948, Vol. VII, Doc. 571 (`Tel. 2623`) | 1948-12-27 | 司徒雷登 → 国务卿 | 转报徐蚌前线中共祝贺华东/中原野战军战果的电报动态 | https://history.state.gov/historicaldocuments/frus1948v07/d571 | 已核验电报头与主题，待全文精读 |
 | US-SRC-017 | FRUS 1948, Vol. VII, Doc. 591 | 1948-12-30（1949-01-11 收） | 驻华使馆 → 国务院 | 记录杜聿明指挥的国民党兵团已在徐州附近被中共军队合围 | https://history.state.gov/historicaldocuments/frus1948v07/d591 | 已核验官方文件头与注释 |
 
-### 1.2 华盛顿对华政策止损与宋美龄访美（FRUS 1948, Vol. VIII）
+### 1.2 华盛顿对华政策止损、宋美龄访美与撤侨/青岛驻军（FRUS 1948, Vol. VIII）
 
 | 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -25,7 +25,13 @@
 | US-SRC-003 | FRUS 1948, Vol. VIII, Doc. 167 (`PPS-45`, pp. 214–215) | 1948-11-26 | 乔治·凯南 → 马歇尔（11 月 26 日向内阁宣读） | 提出三项核心结论（国府消失只是时间问题、局势极度动荡、转向争取美国公众理解）与三项操作准则（保留最大行政弹性） | https://history.state.gov/historicaldocuments/frus1948v08/d167 | 已核验核心结论与操作指令原文（高置信度） |
 | US-SRC-004 | FRUS 1948, Vol. VIII, Doc. 168 (`893.00/11-2648`) | 1948-11-26 | 马歇尔 → 洛维特 | 批准派海军专机接宋美龄一行赴美 | https://history.state.gov/historicaldocuments/frus1948v08/d168 | 已核验官方摘要 |
 | US-SRC-005 | FRUS 1948, Vol. VIII, Doc. 171 (`NSC 34`) | 1948-11/12 | 乔治·凯南 → 国务卿 | 请求内阁同僚接受 `NSC 34` 及 `PPS-45` 所确立的对华政策框架 | https://history.state.gov/historicaldocuments/frus1948v08/d171 | 已核验官方摘要 |
-| US-SRC-006 | FRUS 1948, Vol. VIII, Ch. VII (Docs. 245–255, `893.00/12-2748`) | 1948-11-24 至 1948-12-27 | 马歇尔/洛维特/司徒雷登/宋美龄 | 宋美龄访美紧急求援档案；Doc. 255 记 12 月 27 日洛维特会谈，宋苦等近四周仍未获实质承诺 | https://history.state.gov/historicaldocuments/frus1948v08/ch7 | 目录与 Doc. 255 已核验 |
+| US-SRC-006 | FRUS 1948, Vol. VIII, Ch. VII (Docs. 245–255, `893.00/12-2748`) | 1948-11-24 至 1948-12-27 | 马歇尔/洛维特/司徒雷登/宋美龄 | 宋美龄访美紧急求援档案；Doc. 255 记 12 月 27 日洛维特会谈，宋苦等近四周仍未获实质承诺，洛维特仅作三项程序性答复 | https://history.state.gov/historicaldocuments/frus1948v08/d255 | Doc. 255 核心原文已核验（高置信度） |
+| US-SRC-026 | FRUS 1948, Vol. VIII, Doc. 788 (`Tel. 2140`, `393.0015/11-948`) | 1948-11-09 9 a.m. | 司徒雷登 → 北平总领馆（报国务院） | 会同白吉尔中将明确放弃派武装部队赴北平地区协助紧急撤侨的计划，避免武装摩擦 | https://history.state.gov/historicaldocuments/frus1948v08/d788 | 已核验完整核心原文（高置信度） |
+| US-SRC-027 | FRUS 1948, Vol. VIII, Doc. 280 (`Tel. 194`, `893.00/12-248`) | 1948-12-02 noon | 青岛领事 Strong → 国务卿 | 记录青岛美军驻军内部就撤离时机存在分歧（参谋长 Rees 等倾向尽可能留驻），正待最终决定 | https://history.state.gov/historicaldocuments/frus1948v08/d280 | 已核验核心原文段落（高置信度） |
+| US-SRC-028 | FRUS 1948, Vol. VIII, Doc. 838 (`Tel. 2435`) | 1948-12-06 6 p.m. | 司徒雷登 → 国务卿 | 报告随着美国官兵家属从南京撤离，涉上海撤运及剩余物资处置安排 | https://history.state.gov/historicaldocuments/frus1948v08/d838 | 已核验电报头与核心片段 |
+| US-SRC-029 | FRUS 1948, Vol. VIII, Doc. 855 (`Tel. 2161`) | 1948-12-11 3 p.m. | 华盛顿 → 上海/南京 | 评价上海 12 月 10 日提出的“上海和平移交方案（*peaceful turnover Shanghai*）”具有很大优势 | https://history.state.gov/historicaldocuments/frus1948v08/d855 | 已核验电报头与核心判断（高置信度） |
+| US-SRC-030 | FRUS 1948, Vol. VIII, Docs. 284–285 (`811.3393/12-2348`, `12-2748`) | 1948-12-23 至 12-27 | 青岛领事 Strong → 国务卿 | 追踪青岛美海军与海军陆战队状态及撤离问题 | https://history.state.gov/historicaldocuments/frus1948v08/comp2 | 已核验官方目录与档号 |
+| US-SRC-031 | FRUS 1948, Vol. VIII, Comp. 17 (`Docs. 206–231`, `Docs. 742–877`) | 1948-10-13 至 12-31 | 国务院 / 驻华使领馆 | 撤侨紧急预警与保护专章；以及美方对上海航空汽油库存落入中共手中及剩余物资撤运之关切 | https://history.state.gov/historicaldocuments/frus1948v08/comp17 | 已核验官方分卷目录 |
 
 ### 1.3 拒绝四国调停与 NSC 34/1 定型（FRUS 1949, Vol. VIII & IX）
 
