@@ -1,15 +1,29 @@
-# 美国视角原始档案与史料索引（Stage 4 完整版｜31 条）
+# 美国视角原始档案与史料索引（Stage 5 完整版｜40 条）
 
 > 核验规则：严格区分**战时原始档案（一级）**、**官方事后汇编（如 1949 年《中美关系白皮书》）**与**学术研究（二级）**。未逐字精读全文者一律标注精确核验状态，不声称已精读全文。
 
 ## 一、美国外交关系文件集（FRUS — 一级战时档案汇编）
 
+### 1.0 小淮海酝酿与发起前夜档案（1948-08 至 11-06，Stage 5 纠偏增补）
+
+| 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| US-SRC-032 | FRUS 1948, Vol. VIII, Doc. 102 & Doc. 342 | 1948-08-30（背景基线） | 国会 Bridges/Taber；国务院 Paul Nitze | 国会要求严查《1948 年援华法案》Section 404(b) 1.25 亿美元军援支出；Nitze 反对将其挪用于民用物资进口 | https://history.state.gov/historicaldocuments/frus1948v08/d342 | 已核验官方核心原文（高置信度） |
+| US-SRC-033 | FRUS 1948, Vol. VII, Doc. 380 (`Tel. 1822`) | 1948-10-02 10 a.m.（南京） | 司徒雷登 → 国务卿 | 引述中共 9-25 广播，指出攻克济南将彻底打通华东与华北两大解放区，并提及蒋介石对防守徐州的承诺 | https://history.state.gov/historicaldocuments/frus1948v07/d380 | 已核验官方核心原文（高置信度） |
+| US-SRC-034 | FRUS 1948, Vol. VIII, Doc. 159（交叉引述 10-16 杜鲁门复函） | 1948-10-16（复函日） | 杜鲁门 → 蒋介石（经洛维特/电报转达） | 杜鲁门就 9 月 28 日蒋介石紧急求援复函，维持既有援华政策框架 | https://history.state.gov/historicaldocuments/frus1948v08/d159 | 已核验官方交叉引述，原函页码待补 |
+| US-SRC-035 | FRUS 1948, Vol. VIII, Doc. 272 (`811.3393/10-1948`) | 1948-10-19 | 代理国务卿洛维特 → 参联会格鲁恩瑟 | 援引 10 月 15 日致福雷斯特尔信函，强调国务院高度关注加速对华北（傅作义）军援 | https://history.state.gov/historicaldocuments/frus1948v08/d272 | 已核验官方原文（高置信度） |
+| US-SRC-036 | FRUS 1948, Vol. VIII, Doc. 146 (`893.50 Recovery/11-348`) | 1948-11-03（附 8-30 何应钦备忘录） | 国防部长福雷斯特尔 → 洛维特 | 拖延 19 天回复 10-15 援傅作义来信；以“巴大维顾问授权受限”为由拒绝指示巴大维向蒋施压重配军援；附 2,720 万美元优先配发华北/山东协议 | https://history.state.gov/historicaldocuments/frus1948v08/d146 | 已核验完整核心原文（极高置信度） |
+| US-SRC-037 | FRUS 1948, Vol. VII, Doc. 410 | 1948-10-26 9 p.m.（南京） | 司徒雷登 → 国务卿 | 追踪山东、东北与华北大规模战事重燃及南京高层动向 | https://history.state.gov/historicaldocuments/frus1948v07/d410 | 已核验电报头与章节主题 |
+| US-SRC-038 | FRUS 1948, Vol. VII, Doc. 421 (`Tel. 450`) & Doc. 424 (`Tel. 456`) | 1948-10-30 至 10-31 | 沈阳总领事沃德 → 国务卿 | 报卫立煌 29 日离沈、民航停飞；急请使馆与美军顾问团劝阻中国空军勿报复性轰炸沈阳 | https://history.state.gov/historicaldocuments/frus1948v07/d424 | 已核验官方核心原文（高置信度） |
+| US-SRC-039 | FRUS 1948, Vol. VII, Doc. 776 (`Tel. 5746`) | 1948-11-05 5 p.m.（巴黎） | 驻法大使卡弗里 → 国务卿 | 开战前夜转报法国驻华大使判断：蒋介石很可能离开南京 | https://history.state.gov/historicaldocuments/frus1948v07/d776 | 已核验电报头与核心片段 |
+| US-SRC-040 | FRUS 1948, Vol. VIII, Doc. 147 (`Tel. 2116`, `893.00/11-648`) | 1948-11-06 1 p.m.（华盛顿同日 11 a.m. 收） | 司徒雷登 → 国务卿 | 开战当日转报南京外长紧急请求：(1) 批准军援并派高级军官视察；(2) 咨询是否就苏联违约诉诸联合国 | https://history.state.gov/historicaldocuments/frus1948v08/d147 | 已核验完整核心原文（极高置信度） |
+
 ### 1.1 徐州/淮海战局与前线评估（FRUS 1948, Vol. VII）
 
 | 编号 | 文献/档号 | 日期（公历） | 发文/受文主体 | 核心内容（已核验） | 官方公开链接 | 核验状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| US-SRC-012 | FRUS 1948, Vol. VII, Doc. 375 | 1948 年秋（战前） | 司徒雷登（巴大维与三军武官同意）→ 国务卿 | 评估中共可能绕过或进攻徐州，国民党缺乏机动兵力 | https://history.state.gov/historicaldocuments/frus1948v07/d375 | 已核验官方片段，待全文精读 |
-| US-SRC-013 | FRUS 1948, Vol. VII, Doc. 407 | 1948-10（待核精确日） | 驻华使馆 → 国务卿 | 指出巴大维履职障碍完全源于国民政府自身失败 | https://history.state.gov/historicaldocuments/frus1948v07/d407 | 已核验官方片段，待全文精读 |
+| US-SRC-012 | FRUS 1948, Vol. VII, Doc. 375 (`Tel. 1807`) | 1948-10-01 4:48 a.m.（华盛顿收） | 司徒雷登（巴大维与三军武官同意）→ 国务卿 | 战前最早徐州预警：中共可能绕过徐州，国军缺乏机动兵力，长江以北国军面临被歼灭危险 | https://history.state.gov/historicaldocuments/frus1948v07/d375 | 已核验时间戳与核心原文片段（高置信度） |
+| US-SRC-013 | FRUS 1948, Vol. VII, Doc. 407 (`Tel. 1490`) | 1948-10 中下旬 | 国务卿 → 驻华使馆 | 复电重申美国在远东的政治目标与政策判断 | https://history.state.gov/historicaldocuments/frus1948v07/d407 | 已核验官方片段，待全文精读 |
 | US-SRC-014 | FRUS 1948, Vol. VII, Doc. 441 (`Tel. 2117`) | 1948-11-06 1 p.m.（华盛顿同日 7:43 a.m. 收） | 司徒雷登（会同 JUSMAG 高级军官与三军武官）→ 国务卿 | 战役爆发当日紧急评估：若徐州防线被突破，陈毅部可在极短时间内推进至南京附近长江沿线 | https://history.state.gov/historicaldocuments/frus1948v07/d441 | 已核验电报头与核心判断，待全文精读 |
 | US-SRC-015 | FRUS 1948, Vol. VII, Doc. 486 (`Tel. 2273`) | 1948-11-21 2 p.m.（华盛顿同日 9:28 a.m. 收） | 司徒雷登 → 国务卿 | 结合徐州战局进展，评估中共军事与政治立场变化 | https://history.state.gov/historicaldocuments/frus1948v07/d486 | 已核验电报头与主题，待全文精读 |
 | US-SRC-002 | FRUS 1948, Vol. VII, Doc. 504 (`Tel. 2358`, `893.00/11-2948`) | 1948-11-29 5 p.m.（华盛顿同日 7:02 a.m. 收） | 驻华大使司徒雷登 → 国务卿 | 警告若向宋美龄承诺增加并持续军援，将导致蒋介石继续低效掌权、延长战争并激起反美情绪；注脚确认巴大维为 JUSMAG 团长 | https://history.state.gov/historicaldocuments/frus1948v07/d504 | 已核验核心原文段落（高置信度） |
