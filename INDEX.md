@@ -144,3 +144,9 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 | TOPIC-018 | [Lean 形式化证明与跨学科可验证系统 #74](https://github.com/fweiger/AI_book/issues/74) | [Merged PR #75](https://github.com/fweiger/AI_book/pull/75) · [专题分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-018/lean-formal-verification-20261122) · [入库文档](topics/lean-formal-verification/README.md) | `MAIN · RESEARCH_DRAFT` |
 
 **编号说明**：本轮已核对 TOPIC-015、016、017 分别由 #68、#70、#72 使用；新专题使用 TOPIC-018。TOPIC-004 冲突和 TOPIC-009 迁出规则保持不变。
+
+
+## 国际战略与地缘政治研究
+
+- [国际战略与地缘政治研究目录](topics/international-strategy-geopolitics/README.md) · [国际外交行为与信号研究](topics/international-strategy-geopolitics/diplomatic-behavior-signals/README.md) · [G20-001｜2017—2026 G20峰会外交站位](topics/international-strategy-geopolitics/diplomatic-behavior-signals/g20-summit-positions/README.md) · [权威研究 Issue #115](https://github.com/fweiger/AI_book/issues/115)：研究框架，站位数据待复核。
+- 关联 [战略互动、二阶反馈与总体战略 #113](https://github.com/fweiger/AI_book/issues/113)，保持其原任务独立。
