@@ -96,6 +96,27 @@
       "title": "昼夜节律触发因素与心肌易感底物同步/错位",
       "evidence_level": "NHLBI 专家研讨会综合机制",
       "source_status": "NHLBI Workshop Part 1/2；机制框架而非临床因果估计"
+    },
+    {
+      "id": "S08",
+      "type": "exposure",
+      "title": "行为时间改变与睡眠-觉醒时序突变",
+      "evidence_level": "人体受控实验与动物机制研究",
+      "source_status": "Hayter 2021；机制/转化证据，非 SCD 临床终点"
+    },
+    {
+      "id": "O04",
+      "type": "outcome",
+      "title": "SCA 事件的昼夜时间分布",
+      "evidence_level": "社区前瞻性病例发生时间研究",
+      "source_status": "Oregon SUDS 2019；病例事件时刻，不是睡眠暴露队列"
+    },
+    {
+      "id": "M04",
+      "type": "mechanism",
+      "title": "中枢自主神经与心肌局部时钟对传导系统的分区调控",
+      "evidence_level": "人体与小鼠机制研究",
+      "source_status": "Hayter 2021；窦房结/房室结及心室心律失常易感性"
     }
   ],
   "edges": [
@@ -158,6 +179,21 @@
       "source": "M03",
       "target": "O03",
       "relation": "昼夜节律机制框架；因果效应未确立"
+    },
+    {
+      "source": "S08",
+      "target": "M04",
+      "relation": "突然改变行为与睡眠-觉醒时序可导致节律输入解耦"
+    },
+    {
+      "source": "M04",
+      "target": "O03",
+      "relation": "心律失常易感性机制支持；临床 SCD 因果关系未验证"
+    },
+    {
+      "source": "O04",
+      "target": "S04",
+      "relation": "睡眠呼吸暂停病例亚组夜间低谷未出现；探索性病例时间分布，不是独立风险估计"
     }
   ],
   "reading_paths": [
@@ -212,6 +248,23 @@
         "S06",
         "M03",
         "O03"
+      ]
+    },
+    {
+      "id": "Q07",
+      "name": "行为时序改变如何影响中枢与心脏局部时钟的同步？",
+      "nodes": [
+        "S08",
+        "M04",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q08",
+      "name": "SCA 事件时间分布是否固定？睡眠呼吸障碍亚组有何不同？",
+      "nodes": [
+        "O04",
+        "S04"
       ]
     }
   ],
