@@ -166,6 +166,27 @@
       "title": "CVD 死亡/复合 MACE",
       "evidence_level": "一般心血管硬终点",
       "source_status": "包括多种疾病，除非单独报告 SCD 不可归为猝死"
+    },
+    {
+      "id": "S13",
+      "type": "exposure",
+      "title": "社会时差（工作日/周末睡眠中点差）",
+      "evidence_level": "UK Biobank 51,562 人客观加速度计前瞻性队列",
+      "source_status": "Kumar 2026；复合 CVD，不是 SCD"
+    },
+    {
+      "id": "S14",
+      "type": "exposure",
+      "title": "长期夜班工作年限",
+      "evidence_level": "23 项队列系统综述与剂量反应 Meta",
+      "source_status": "Xi 2025；CVD 事件/死亡，不是 SCD"
+    },
+    {
+      "id": "O07",
+      "type": "outcome",
+      "title": "SCA 发生时刻的昼夜分布",
+      "evidence_level": "中国社区 10,210 例事件时间研究",
+      "source_status": "Yao 2024，2026 勘误已登记；事件时间不是睡眠暴露"
     }
   ],
   "edges": [
@@ -283,6 +304,21 @@
       "source": "M05",
       "target": "O03",
       "relation": "QTVI 是已知 SCD 风险预测指标，但该睡眠研究未观察 SCD 事件，不能推断本研究的因果链"
+    },
+    {
+      "source": "S13",
+      "target": "O06",
+      "relation": "social jetlag 与复合 CVD 相关，HR 1.30（≥2h vs <1h）；不含 SCD 专项终点"
+    },
+    {
+      "source": "S14",
+      "target": "O06",
+      "relation": "夜班工作与 CVD 事件/死亡相关且有累积年限剂量反应；不含 SCD 专项合并效应"
+    },
+    {
+      "source": "O07",
+      "target": "O02",
+      "relation": "SCA 发生时间的昼夜分布观察，不提供睡眠暴露因果效应"
     }
   ],
   "reading_paths": [
@@ -381,6 +417,30 @@
         "M05",
         "O05",
         "O03"
+      ]
+    },
+    {
+      "id": "Q12",
+      "name": "社会时差与一般 CVD：是否独立于睡眠时长？",
+      "nodes": [
+        "S13",
+        "O06"
+      ]
+    },
+    {
+      "id": "Q13",
+      "name": "长期夜班累积暴露与一般 CVD 风险",
+      "nodes": [
+        "S14",
+        "O06"
+      ]
+    },
+    {
+      "id": "Q14",
+      "name": "中国社区 SCA 昼夜分布及勘误",
+      "nodes": [
+        "O07",
+        "O02"
       ]
     }
   ],
