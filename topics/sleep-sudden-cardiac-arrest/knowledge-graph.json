@@ -187,6 +187,27 @@
       "title": "SCA 发生时刻的昼夜分布",
       "evidence_level": "中国社区 10,210 例事件时间研究",
       "source_status": "Yao 2024，2026 勘误已登记；事件时间不是睡眠暴露"
+    },
+    {
+      "id": "E01",
+      "type": "evidence_synthesis",
+      "title": "Heilbrunn 2021 OSA 与 all-cause sudden death Meta",
+      "evidence_level": "22 项观察性研究；主要终点 all-cause sudden death",
+      "source_status": "RR 1.74；I²72%；Egger p<0.0001；trim-fill RR1.23"
+    },
+    {
+      "id": "E02",
+      "type": "evidence_synthesis",
+      "title": "Zou 2025 OSA 与严格 SCD Meta",
+      "evidence_level": "12 项主森林图研究；14 项 Table 1 记录",
+      "source_status": "OR1.41 不显著；I²79.34%；调整后仅3项且 I²95.95%"
+    },
+    {
+      "id": "E03",
+      "type": "methodological_issue",
+      "title": "OSA 两篇 Meta 的终点与研究集合差异",
+      "evidence_level": "全文与补充材料逐项对账",
+      "source_status": "至少6项可确认原始研究重叠；结局口径不同，非直接矛盾"
     }
   ],
   "edges": [
@@ -319,6 +340,21 @@
       "source": "O07",
       "target": "O02",
       "relation": "SCA 发生时间的昼夜分布观察，不提供睡眠暴露因果效应"
+    },
+    {
+      "source": "E01",
+      "target": "E03",
+      "relation": "主要终点为 all-cause sudden death，且另报 CVD mortality"
+    },
+    {
+      "source": "E02",
+      "target": "E03",
+      "relation": "以 SCD 为目标，全文排除部分未明确心源性归因研究"
+    },
+    {
+      "source": "E03",
+      "target": "O03",
+      "relation": "限制 OSA—SCD 证据合并解释；不支持直接因果结论"
     }
   ],
   "reading_paths": [
@@ -441,6 +477,17 @@
       "nodes": [
         "O07",
         "O02"
+      ]
+    },
+    {
+      "id": "Q15",
+      "name": "OSA 两篇 Meta 终点与原始研究交叉对账",
+      "nodes": [
+        "S04",
+        "E01",
+        "E02",
+        "E03",
+        "O03"
       ]
     }
   ],
