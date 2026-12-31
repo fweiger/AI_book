@@ -31,3 +31,11 @@
 - 新增 OSA sudden death 2021 Meta，与 2025 SCD 专项 Meta 建立终点口径差异台账。
 - 新增 claims C022–C025、knowledge graph 新节点、session 与 screening log 更新。
 - 研究来源登记扩展至 22 项；正式多数据库检索仍未完成，不以探索性检索替代。
+
+## 0.5.0 — 2026-12-31
+
+- 新增 OSA 两篇 Meta 逐篇对账文件，区分 all-cause sudden death 与严格 SCD。
+- 核对 Heilbrunn 2021 补充材料 22 项研究与 Zou 2025 Table 1/主森林图 14 vs 12 项数量差异。
+- 建立至少 6 项可确认重叠研究清单；记录 Gami 2013 对 2025 合并估计的影响。
+- 明确 CPAP 亚组只有 2 项研究且亚组差异检验不显著，不能推断治疗因果保护。
+- 新增 claims C026–C029，更新 paper-register 与 README 导航。
