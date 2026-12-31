@@ -88,3 +88,58 @@ MESA 研究用客观腕式活动记录测量规律性，发现高日间变异与
 来源：
 - Chiu YW et al. *Sleep Health*. 2023;9(5):726–732. PMID 37429813. DOI 10.1016/j.sleh.2023.05.009. https://pubmed.ncbi.nlm.nih.gov/37429813/
 - McEvoy RD et al. *N Engl J Med*. 2016;375:919–931. PMID 27571048. DOI 10.1056/NEJMoa1606599. https://pubmed.ncbi.nlm.nih.gov/27571048/
+
+## 第三轮补充：韩国 SCA 表型、睡眠规律性与夜间 SCD
+
+### P009｜韩国 CAPTURES 多中心病例对照（2026）
+
+本轮已阅读 *European Journal of Preventive Cardiology* 期刊全文。
+
+- 研究：Ahn GJ, Cha KC, Hwang SO. DOI 10.1093/eurjpc/zwag462；PMID 42696028。
+- 设计：2017–2023 年韩国多中心病例对照，1,466 例院外心脏骤停（presumed cardiac aetiology）和 2,619 名社区对照。
+- 方法：七项行为指标做潜在类别分析（LCA），包括吸烟、活动、睡眠时长和四类食物摄入频率；以 DAG 指导调整，缺失数据采用 20 组多重插补，并做分类不确定性和敏感性分析。
+- 睡眠定义：6–8 小时视为 adequate；少于 6 或超过 8 小时合并为 inadequate。
+- 结果：五类生活方式表型中 C4 OR 8.93（6.75–11.81），C5 OR 15.20（11.19–20.64），参照 C2。C4 同时具有当前吸烟、活动不足、不适宜睡眠时长和各食物组报告摄入频率较低；C5 是各食物组报告摄入频率普遍较高，尤其红肉和鱼。
+- 关键限制：该研究的 SCA 结局为 presumed cardiac aetiology 的院外心脏骤停，不等同于经完整死因判定的 SCD。OR 属于复合表型与病例状态的关联，不能归因于睡眠单项，也不是绝对风险。C5 的高 OR 不能被简化成“红肉或鱼导致猝死”；作者将其解释为高报告摄入频率的行为签名，强调残余混杂和回忆偏倚。
+
+### P010｜UK Biobank 睡眠规律性与 MACE（2025）
+
+本轮已阅读 JECH 期刊全文。
+
+- Chaput J-P, Biswas RK, Ahmadi M, et al. DOI 10.1136/jech-2024-222795；PMID 39603689。
+- 72,269 名 40–79 岁成人，腕式加速度计连续测量 7 天，平均随访 7.8 年。
+- SRI（Sleep Regularity Index）整合相邻日睡眠/觉醒状态一致性，能同时捕捉入睡/起床时间、睡眠时长及睡眠片段化；并非单纯“就寝时间标准差”。
+- 不规律组（SRI<71.6）相对规律组（SRI>87.3）的复合 MACE HR 1.26（1.16–1.37）；中度不规律组 HR 1.08（摘要报告 1.01–1.70，需核对最终排版表格）。MACE 包括致死性 CVD、非致死 MI、卒中及心衰，不是 SCD 专项终点。
+- 满足年龄对应睡眠时长建议并未消除高度不规律组的 MACE 关联（HR 1.19，1.06–1.35）。
+- 优势：客观设备测量、较大前瞻性队列、控制 shift work 等多项协变量、竞争风险处理和首年事件排除。
+- 局限：睡眠只测一周；UK Biobank 选择偏差；加速度计可能误分静息清醒与睡眠；SRI 不测午睡；结局是复合 MACE。此研究强化“规律性是独立研究维度”，但不能直接推出 SCD 风险。
+
+### P011｜夜间 SCD 病例特征（2021）
+
+- Ramireddy A, Chugh HS, Reinier K, et al. *Heart Rhythm*. DOI 10.1016/j.hrthm.2020.12.035；PMID 33482388。
+- Oregon SUDS 共 4,126 例 SCD，夜间定义 22:00–06:00，918 例（22.3%）发生于夜间。
+- 夜间病例相对日间病例：女性 OR 1.3（1.1–1.5）；与嗜睡/呼吸抑制相关药物 OR 1.2（1.1–1.4）；COPD/哮喘 OR 1.4（1.1–1.6）。
+- 研究比较的是已发生 SCD 病例中夜间与日间的差异，不是睡眠行为暴露队列；不能解释为晚睡导致 SCD。药物关联可能受适应证和基础疾病混杂。
+
+### G005/G006｜NHLBI 昼夜节律与 SCD 专家研讨会
+
+已登记 Part 1（基础/转化机制）与 Part 2（人群/临床考虑）：
+- 细胞自主生物钟存在于心脏等组织，调控代谢、炎症、β-肾上腺素能信号和电生理；
+- SCD 风险的昼夜变化可能来自致心律失常触发因素（trigger）与心肌易感底物（substrate）两者节律的共同作用；
+- 外部环境时间、行为睡眠/活动/进食时间与内源性生物钟必须区分。
+这些报告属于专家研讨会综合，不是固定入睡时点指南，也不直接提供“凌晨几点睡”的个体风险阈值。
+
+## 本轮结论修订
+
+1. 睡眠规律性已有较强前瞻性队列支持其与 MACE 相关，但目前登记的关键队列没有 SCD 专项终点。C010 保持 OPEN / INDIRECT_EVIDENCE。
+2. 韩国 CAPTURES 为多因素行为表型与 SCA 的直接研究，但睡眠是七项指标之一，不能从 LCA 类别 OR 拆解睡眠单项作用。C011 只标 PARTIAL_SUPPORT。
+3. 夜间 SCD 研究提供呼吸抑制/药物与夜间发生时段的线索，但不是睡眠时间或作息规律性的因果研究。C012 保持 PARTIAL_SUPPORT。
+4. NHLBI 报告支持心脏昼夜节律机制的研究价值，但机制合理性不等于已证明作息改变会增加 SCD。C013 标 MECHANISTIC_SUPPORT。
+
+## 来源
+
+- Ahn GJ et al. 2026. https://doi.org/10.1093/eurjpc/zwag462
+- Chaput J-P et al. 2025. https://doi.org/10.1136/jech-2024-222795
+- Ramireddy A et al. 2021. https://doi.org/10.1016/j.hrthm.2020.12.035
+- NHLBI Workshop Part 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC8815462/
+- NHLBI Workshop Part 2. https://doi.org/10.1161/CIRCEP.121.010190
