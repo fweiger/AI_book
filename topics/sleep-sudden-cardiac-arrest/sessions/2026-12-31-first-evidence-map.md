@@ -316,3 +316,54 @@ Yao PC et al. *Open Heart*. 2024;11:e002904. DOI 10.1136/openhrt-2024-002904；P
 - Yao PC et al. Correction 2026. https://doi.org/10.1136/openhrt-2024-002904corr1
 - OSA sudden death Meta 2021. https://pubmed.ncbi.nlm.nih.gov/34108135/
 - OSA SCD Meta 2025. https://pubmed.ncbi.nlm.nih.gov/41120867/
+
+## 第八轮：OSA 两篇 Meta 的全文与补充材料逐篇对账
+
+本轮直接核对了 Heilbrunn 2021 全文和补充材料，以及 Zou 2025 全文 PDF、Table 1、Table 2、主森林图与亚组森林图。
+
+### 一、不是简单的相互矛盾
+
+**Heilbrunn 2021**：
+- 主要终点写作 all-cause sudden death，次要终点为 cardiovascular mortality。
+- 纳入 22 项观察性研究、42,099 人。
+- sudden death RR 1.74（1.44–2.10），I²=72%；CVD mortality RR 1.94（1.39–2.70）。
+- Egger p<0.0001；trim-and-fill 后 sudden death RR 1.23（1.02–1.50）。
+- 作者承认把调整后和未调整 RR 合并，且存在残余混杂。
+- 其补充表纳入透析、移植、心衰、肾病等不同人群；部分研究的死亡结局只是“reported underlying cause of mortality”，不全是经统一判定的严格 SCD。
+
+**Zou 2025**：
+- 主要目标为 SCD，全文筛选时报告排除 13 篇 SCD 未清楚定义或未归因于心源性死亡的文章。
+- 主森林图 12 项研究，OR 1.41（0.91–2.16），p=0.12，I²=79.34%。
+- 调整后分析只有 3 项研究，aOR 0.90（0.17–1.98），I²=95.95%。
+- 2025 Table 1 列出 14 项研究，但主森林图只纳入 12 项；Noheria 2013 和 Sweed 2019 只出现在 Table 1。摘要称“12 studies”但总样本 527,069 与 Table 1 的 14 项总样本口径对应，记录为论文内部数量报告不一致。
+- 2025 Meta 的 12 项主森林图中 Gami 2013 的 OR 为 0.63（0.44–0.90），权重 12.91%；排除该研究后总体结果达到边缘显著（p=0.042）。该研究对总体估计有明显影响。
+- CPAP 亚组只有 2 项研究，OR 1.55（0.07–32.47）；治疗与未治疗亚组差异检验 p=0.90，不能称 CPAP 已证明降低 SCD。
+
+### 二、可确认的原始研究重叠
+
+通过两篇 Meta 的补充表和 Table 1 对照，可确认至少 6 项重叠：
+- Gami 2005
+- Gami 2013
+- Kerns 2018
+- Korostovtseva 2011
+- Wang 2007
+- Martínez-García 2012
+
+Heilbrunn 2021 另外 16 项未出现在 Zou 2025 的 14 项 Table 1 中；Zou 2025 新增研究包括 Jung 2023、Pandat 2020、Pham 2024、Sridharan 2022、Arora 2024、Mooe 2001，另有 Noheria 2013、Sweed 2019 仅列在 Table 1 而未进入主森林图。
+
+该交叉清单按作者/年份匹配，队列层面的完全独立性仍需逐篇核对，尤其大型行政数据库和社区队列可能存在同一来源人群重复报告。
+
+### 三、方法学结论
+
+1. Heilbrunn 2021 的 RR 1.74 不应表述成“OSA 使严格 SCD 风险增加 74%”；它的主终点是 all-cause sudden death，且有明显小研究/发表偏倚。
+2. Zou 2025 的 OR 1.41 不能作为 OSA 与 SCD 无关联的证明；置信区间宽、异质性高、调整后仅 3 项研究。
+3. 两篇 Meta 的差异主要可由结局定义、纳入标准和研究集合差异解释，现阶段不应称为直接矛盾。
+4. 未治疗 OSA 亚组显著、CPAP 亚组不显著，不等于治疗效应显著；正式的亚组差异检验 p=0.90。
+5. 需要回到原始研究核对事件数、OSA 诊断、SCD 事件判定、混杂控制和队列重叠，才可能做真正的同口径重分析。
+
+### 四、来源
+
+- Heilbrunn 2021 full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC8191609/
+- Heilbrunn 2021 supplement: https://bmjopenrespres.bmj.com/content/bmjresp/suppl/2021/06/09/8.1.e000656.DC1/bmjresp-2020-000656supp001_data_supplement.pdf
+- Zou 2025 full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12542175/
+- Zou 2025 PDF: https://bmccardiovascdisord.biomedcentral.com/counter/pdf/10.1186/s12872-025-05193-7
