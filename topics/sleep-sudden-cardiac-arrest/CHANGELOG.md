@@ -47,3 +47,12 @@
 - 补充两项研究的事件定义、样本、效应量及外推边界。
 - 扩展 OSA Meta 对账、claims 与知识图谱。
 - 研究来源登记扩展至 24 项。
+
+## 0.7.0 — 2026-12-31
+
+- 新增 Jung 2023 韩国 CAPTURES-II 睡眠呼吸暂停与 CAD 对 SCA 的交互研究。
+- 核对 Zou 2025 CPAP 亚组：发现正文与 Fig.4 的 CPAP/未治疗 pooled OR 数值不一致，登记为 REPORTING_DISCREPANCY。
+- 更正早期对 CPAP 亚组的简化转录，保留正文与图表两套值，禁止自行选择。
+- 进一步明确 14 项 PRISMA 纳入、Table 1 14 项与 Fig.2 12 行之间的未解释口径差异。
+- 更新 OSA Meta 对账、P025 文献登记、claims C032–C033、知识图谱和 session。
+- 当前研究来源登记扩展至 25 项。
