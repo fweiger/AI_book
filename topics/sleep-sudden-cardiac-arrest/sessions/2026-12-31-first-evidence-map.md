@@ -177,3 +177,20 @@ MESA 研究用客观腕式活动记录测量规律性，发现高日间变异与
 
 - Ni YM et al. 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6399053/
 - Hayter EA et al. 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8087694/
+
+## 第五轮补充：2026 AHA 时间点生物变量科学声明
+
+新增 G007：Pollock DM et al. *Arterioscler Thromb Vasc Biol*. 2026;46:e000198. DOI 10.1161/ATV.0000000000000198；PMID 42619612。
+
+本轮已读取 AHA 官方科学声明全文。其核心方法学信息：
+- 睡眠、光照、进食和活动时间均可能作为 zeitgeber 影响中央与外周时钟。
+- 昼夜节律紊乱与心代谢健康有关，但真实世界不同 zeitgeber 彼此交互，难以从单一行为时间推断内源性相位。
+- 目前没有标准化的 circadian disruption/desynchrony 定义，也没有能在人体中直接捕捉器官特异性 circadian time 的通用测量方法。
+- 研究需要控制或记录光照、进食、睡眠和活动时间，并透明报告测量时点；不同时点采样可能造成生理测量和实验结果不可比。
+- 该文件是心血管/肾脏研究方法学科学声明，不是 SCD 专项指南，也没有给出“几点睡可预防猝死”的阈值。
+
+这项声明改变了本专题的数据设计要求：今后不能只用自报入睡钟点替代昼夜节律相位；需要把 bedtime/wake time、chronotype、社会时差、轮班、光照/进食时点和可获得的客观节律指标分别登记。没有内源性相位测量时，必须明确标注“行为时间代理指标”，不得写成生物钟相位本身。
+
+来源：
+- Pollock DM et al. 2026 AHA Scientific Statement. https://doi.org/10.1161/ATV.0000000000000198
+- AHA official summary: https://professional.heart.org/en/science-news/time-of-day-as-a-biological-variable-in-cardiovascular-and-kidney-disease-research/top-things-to-know
