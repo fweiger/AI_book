@@ -53,6 +53,8 @@
 上述为首轮摘要级证据地图，全文方法学审查和证据等级仍待完成。
 
 ## 目录导航
+- [正式检索策略](search-strategy.md)
+- [检索与筛选日志](screening-log.md)
 
 - [研究问题](questions.md)
 - [论文与权威文件登记](paper-register.md)
