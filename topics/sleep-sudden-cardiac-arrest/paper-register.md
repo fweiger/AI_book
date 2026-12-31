@@ -25,7 +25,16 @@
 | P006 | Yin J, Jin X, Shan Z, et al. Relationship of Sleep Duration With All-Cause Mortality and Cardiovascular Events: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies. *J Am Heart Assoc*. 2017;6:e005947. DOI: 10.1161/JAHA.117.005947. PMID: 28889101. | 前瞻性队列系统综述与剂量—反应 Meta 分析；纳入截至 2016-12-01 的 PubMed/Embase 研究；37 项报告用于总 CVD 终点。 | 睡眠时长与总 CVD 呈 U 型关联，最低风险约 7 小时；每减少 1 小时（短睡眠区间）总 CVD RR 1.06（1.03–1.08）；每增加 1 小时（长睡眠区间）RR 1.12（1.08–1.16）。长睡眠分析异质性高（I²=75.3%）。 | ABSTRACT/全文摘要片段；结局为总 CVD、CHD、卒中和全因死亡，不是 SCD/SCA。可用于睡眠时长与广义 CVD 的背景证据，不能用来回答猝死特异性效应。作者列表需从 PubMed 原始记录补齐后再作最终引文。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/28889101/) · [AHA Journal](https://www.ahajournals.org/doi/10.1161/JAHA.117.005947) · [DOI](https://doi.org/10.1161/JAHA.117.005947) |
 
 
-## D. 权威指南 / 科学声明
+
+## D. 因果推断与干预研究（终点边界单独标注）
+
+| ID | 文献 | 设计 / 样本 | 终点与结果 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| P007 | Chiu YW, Su MH, Lin YF, et al. Causal influence of sleeping phenotypes on the risk of coronary artery disease and sudden cardiac arrest: A Mendelian randomization analysis. *Sleep Health*. 2023;9(5):726–732. DOI: 10.1016/j.sleh.2023.05.009. PMID: 37429813. | 双样本、多变量 Mendelian randomization；睡眠表型 GWAS 样本约 237,622–651,295；SCA GWAS 3,939 cases / 25,989 controls；调整 obesity。 | 遗传预测的较长睡眠时长与较低 SCA odds 相关（每增加 1 小时 OR 0.36，p=0.0006）；遗传预测的长睡眠 OR 0.06（p=0.02）。短睡眠/失眠与 CAD 相关。 | ABSTRACT_ONLY；属于因果推断设计，不等于随机干预。需核查工具变量强度、水平多效性、样本重叠、方向性、敏感性分析及极端效应量稳健性；SCA 结果不能被直接解释为“补觉能预防猝死”。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37429813/) · [DOI](https://doi.org/10.1016/j.sleh.2023.05.009) |
+| P008 | McEvoy RD, Antic NA, Heeley E, et al. CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea. *N Engl J Med*. 2016;375:919–931. DOI: 10.1056/NEJMoa1606599. PMID: 27571048. | SAVE 多中心随机试验；2,717 名中重度 OSA 且已有冠状动脉或脑血管病的成人；平均随访 3.7 年。 | CPAP 组平均使用 3.3 小时/晚；主要复合终点 HR 1.10（95% CI 0.91–1.32，p=0.34），未降低主要心血管事件；未见个体或其他复合 CV 终点显著差异。 | ABSTRACT/FULL TEXT SEARCH EXCERPTS；随机干预证据，但为既有 CVD 人群的二级预防，终点不是 SCD 专项；平均依从性有限，不能据此证明 CPAP 对所有 OSA 人群无效，也不能推断其对 SCD 的独立效应。 | [NEJM](https://www.nejm.org/doi/10.1056/NEJMoa1606599) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27571048/) · [DOI](https://doi.org/10.1056/NEJMoa1606599) |
+
+
+## E. 权威指南 / 科学声明
 
 | ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
 |---|---|---|---|---|---|
