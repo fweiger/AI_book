@@ -34,7 +34,17 @@
 | P008 | McEvoy RD, Antic NA, Heeley E, et al. CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea. *N Engl J Med*. 2016;375:919–931. DOI: 10.1056/NEJMoa1606599. PMID: 27571048. | SAVE 多中心随机试验；2,717 名中重度 OSA 且已有冠状动脉或脑血管病的成人；平均随访 3.7 年。 | CPAP 组平均使用 3.3 小时/晚；主要复合终点 HR 1.10（95% CI 0.91–1.32，p=0.34），未降低主要心血管事件；未见个体或其他复合 CV 终点显著差异。 | ABSTRACT/FULL TEXT SEARCH EXCERPTS；随机干预证据，但为既有 CVD 人群的二级预防，终点不是 SCD 专项；平均依从性有限，不能据此证明 CPAP 对所有 OSA 人群无效，也不能推断其对 SCD 的独立效应。 | [NEJM](https://www.nejm.org/doi/10.1056/NEJMoa1606599) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27571048/) · [DOI](https://doi.org/10.1056/NEJMoa1606599) |
 
 
-## E. 权威指南 / 科学声明
+
+## E. 新增直接 SCA/SCD 研究与睡眠规律性队列
+
+| ID | 文献 | 设计 / 样本 | 暴露、终点与结果 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| P009 | Ahn GJ, Cha KC, Hwang SO. Lifestyle phenotypes associated with sudden cardiac arrest in the community: a multicentre case-control study. *Eur J Prev Cardiol*. 2026;zwag462. DOI: 10.1093/eurjpc/zwag462. PMID: 42696028. | 韩国 CAPTURES 多中心病例对照研究（2017–2023）；1,466 例院外心脏骤停（ presumed cardiac aetiology）和 2,619 名社区对照；LCA 识别五类生活方式表型。 | 七项指标包括吸烟、身体活动、睡眠时长、红肉/鱼/水果/蔬菜摄入频率。睡眠“adequate”定义为 6–8 h，<6 或 >8 h 合并为 inadequate。相对 C2，C4 OR 8.93（6.75–11.81），表型包括当前吸烟、活动不足、睡眠时长不适宜及各食物组报告摄入频率较低；C5 OR 15.20（11.19–20.64），其食物组报告摄入频率普遍较高，尤其红肉和鱼。 | FULL_TEXT_READ（期刊全文）；直接 SCA 终点，但病例为院外心脏骤停 presumed cardiac aetiology，不等同于 cause-adjudicated SCD。复合表型 OR 不能归因于睡眠单项；病例对照不能推断绝对风险或因果。C5 不是简单的“健康/不健康饮食”类别，不应将其高 OR 归因于任何单一食物。 | [Oxford Academic full text](https://academic.oup.com/eurjpc/advance-article/doi/10.1093/eurjpc/zwag462/8785833) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42696028/) · [PDF](https://academic.oup.com/eurjpc/advance-article-pdf/doi/10.1093/eurjpc/zwag462/70963646/zwag462.pdf) |
+| P010 | Chaput J-P, Biswas RK, Ahmadi M, et al. Sleep regularity and major adverse cardiovascular events: a device-based prospective study in 72 269 UK adults. *J Epidemiol Community Health*. 2025;79(4):257–264. DOI: 10.1136/jech-2024-222795. PMID: 39603689. | UK Biobank 前瞻性队列；72,269 名 40–79 岁成人；腕式加速度计连续测量 7 天；平均随访 7.8 年。 | SRI <71.6 的不规律睡眠组对比 SRI >87.3 的规律组，MACE HR 1.26（1.16–1.37）；中度不规律组 HR 1.08（1.01–1.70，按摘要原文登记，需核对最终排版表格）。MACE 包含致死性 CVD、非致死 MI、卒中和心衰，非 SCD 专项。达到年龄对应睡眠时长建议并未抵消高度不规律组的 MACE 关联（HR 1.19，1.06–1.35）。 | FULL_TEXT_READ；客观设备测量与前瞻性设计是优势。仅一周睡眠测量、UK Biobank 选择性参与、SRI 不测午睡、加速度计睡眠/静息误分类等是局限。终点是复合 MACE，不可外推为 SCD 风险。 | [JECH full text](https://jech.bmj.com/content/79/4/257.long) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39603689/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12066246/) |
+| P011 | Ramireddy A, Chugh HS, Reinier K, et al. Sudden cardiac death during nighttime hours. *Heart Rhythm*. 2021;18(5):778–784. DOI: 10.1016/j.hrthm.2020.12.035. PMID: 33482388. | Oregon Sudden Unexpected Death Study 人群基础病例系列；4,126 例 SCD，夜间定义为 22:00–06:00；918 例（22.3%）发生于夜间。 | 女性比男性更常发生夜间 SCD（25.4% vs 20.6%）。多变量分析：女性 OR 1.3（1.1–1.5）；与嗜睡/呼吸抑制相关药物 OR 1.2（1.1–1.4）；COPD/哮喘 OR 1.4（1.1–1.6），均与夜间相对日间 SCD 相关。 | FULL_TEXT_READ（期刊全文/摘要与表格）；研究比较的是已发生 SCD 病例中的夜间与日间特征，不是夜班/晚睡人群与规律睡眠人群的发生率比较。不能据此推断“夜间睡觉本身导致猝死”。药物关联也可能受基础疾病和适应证混杂。 | [Heart Rhythm full text](https://www.heartrhythmjournal.com/article/S1547-5271(21)00036-9/fulltext) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33482388/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8096654/) |
+
+
+## F. 权威指南 / 科学声明
 
 | ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
 |---|---|---|---|---|---|
