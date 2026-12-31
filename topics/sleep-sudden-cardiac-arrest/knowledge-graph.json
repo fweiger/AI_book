@@ -1,0 +1,594 @@
+{
+  "schema_version": "1.0",
+  "topic_version": "0.1.0",
+  "topic_id": "TOPIC-022",
+  "title": "睡眠与心源性猝死：睡眠时长、昼夜节律与心血管事件",
+  "source_level": "首轮摘要级/权威声明级；原始论文全文审查未完成",
+  "books": [],
+  "nodes": [
+    {
+      "id": "S01",
+      "type": "exposure",
+      "title": "睡眠时长",
+      "evidence_level": "多队列关联；SCD 专项结果不一致",
+      "source_status": "已登记直接 SCD 研究；全文质量审查待完成"
+    },
+    {
+      "id": "S02",
+      "type": "exposure",
+      "title": "睡眠时相与昼夜节律错位",
+      "evidence_level": "广义 cardiometabolic/CVD 关联",
+      "source_status": "AHA 科学声明已登记；SCD 特异性证据待补"
+    },
+    {
+      "id": "S03",
+      "type": "exposure",
+      "title": "睡眠规律性与日间变异",
+      "evidence_level": "观察性复合 CVD 关联",
+      "source_status": "MESA 已登记；非 SCD 终点"
+    },
+    {
+      "id": "S04",
+      "type": "exposure",
+      "title": "阻塞性睡眠呼吸暂停与夜间低氧",
+      "evidence_level": "直接 SCD 观察性队列证据",
+      "source_status": "Gami 2013 已登记；转诊样本偏倚待审"
+    },
+    {
+      "id": "M01",
+      "type": "mechanism",
+      "title": "自主神经波动与交感激活",
+      "evidence_level": "生理机制支持；到 SCD 的因果链待审",
+      "source_status": "AHA OSA/昼夜节律声明"
+    },
+    {
+      "id": "M02",
+      "type": "mechanism",
+      "title": "间歇性低氧与电生理/心律失常负荷",
+      "evidence_level": "机制与临床观察证据",
+      "source_status": "OSA 声明及 SCD 队列；干预硬终点待验证"
+    },
+    {
+      "id": "O01",
+      "type": "outcome",
+      "title": "复合心血管事件 MACE/CVD（非 SCD 专项）",
+      "evidence_level": "观察性队列",
+      "source_status": "MESA 2020 与 UK Biobank SRI 2025；终点包括 MI/心衰/卒中等，非 SCD 专项"
+    },
+    {
+      "id": "O02",
+      "type": "outcome",
+      "title": "心脏骤停 SCA",
+      "evidence_level": "前瞻性队列直接终点",
+      "source_status": "UK Biobank 2025 复合睡眠评分研究"
+    },
+    {
+      "id": "O03",
+      "type": "outcome",
+      "title": "心源性猝死 SCD",
+      "evidence_level": "观察性队列直接终点",
+      "source_status": "OSA 队列及睡眠时长队列；结果需综合审查"
+    },
+    {
+      "id": "S05",
+      "type": "exposure",
+      "title": "多维生活方式表型（吸烟、活动、睡眠时长、饮食频率）",
+      "evidence_level": "韩国多中心病例对照；复合表型与 SCA 关联",
+      "source_status": "Ahn 2026；睡眠单项效应不可分解"
+    },
+    {
+      "id": "S06",
+      "type": "exposure",
+      "title": "夜间 SCD 相关呼吸/药物环境",
+      "evidence_level": "病例内部夜间与日间比较",
+      "source_status": "Ramireddy 2021；不是睡眠时点暴露队列"
+    },
+    {
+      "id": "S07",
+      "type": "exposure",
+      "title": "睡眠规律性（SRI）",
+      "evidence_level": "大型前瞻性队列与复合 MACE 关联",
+      "source_status": "Chaput 2025；非 SCD 专项终点"
+    },
+    {
+      "id": "M03",
+      "type": "mechanism",
+      "title": "昼夜节律触发因素与心肌易感底物同步/错位",
+      "evidence_level": "NHLBI 专家研讨会综合机制",
+      "source_status": "NHLBI Workshop Part 1/2；机制框架而非临床因果估计"
+    },
+    {
+      "id": "S08",
+      "type": "exposure",
+      "title": "行为时间改变与睡眠-觉醒时序突变",
+      "evidence_level": "人体受控实验与动物机制研究",
+      "source_status": "Hayter 2021；机制/转化证据，非 SCD 临床终点"
+    },
+    {
+      "id": "O04",
+      "type": "outcome",
+      "title": "SCA 事件的昼夜时间分布",
+      "evidence_level": "社区前瞻性病例发生时间研究",
+      "source_status": "Oregon SUDS 2019；病例事件时刻，不是睡眠暴露队列"
+    },
+    {
+      "id": "M04",
+      "type": "mechanism",
+      "title": "中枢自主神经与心肌局部时钟对传导系统的分区调控",
+      "evidence_level": "人体与小鼠机制研究",
+      "source_status": "Hayter 2021；窦房结/房室结及心室心律失常易感性"
+    },
+    {
+      "id": "S09",
+      "type": "exposure",
+      "title": "职业晚班/夜班与超长工作日",
+      "evidence_level": "韩国多中心病例对照直接 SCA 关联",
+      "source_status": "Ha 2024 CAPTURES；自报职业暴露，残余混杂"
+    },
+    {
+      "id": "S10",
+      "type": "exposure",
+      "title": "睡眠规律性系统综述中的多维规律性指标",
+      "evidence_level": "59 项原始研究的中等确定性一般 CVD 证据",
+      "source_status": "Kalkanis 2025；无 SCD 专项合并效应"
+    },
+    {
+      "id": "S11",
+      "type": "exposure",
+      "title": "Rest-activity rhythm（IS/IV/RA）",
+      "evidence_level": "7 项研究、109,365 人 CVD/死亡 Meta 分析",
+      "source_status": "Chang 2026；不是 SCD 专项 Meta 分析"
+    },
+    {
+      "id": "S12",
+      "type": "exposure",
+      "title": "睡眠时长 × 睡眠规律性组合",
+      "evidence_level": "韩国 9,641 人长期队列",
+      "source_status": "Park 2025；全因死亡相关，调整后 MACE 组合不显著"
+    },
+    {
+      "id": "M05",
+      "type": "mechanism",
+      "title": "QT variability index（QTVI）/心室复极不稳定性",
+      "evidence_level": "人体 PSG ECG 中间表型研究",
+      "source_status": "Herrera 2026；QTVI 与全因死亡相关，非 SCD 事件研究"
+    },
+    {
+      "id": "O05",
+      "type": "outcome",
+      "title": "全因死亡",
+      "evidence_level": "队列及 Meta 分析终点",
+      "source_status": "不得替代 SCD 或心血管死亡"
+    },
+    {
+      "id": "O06",
+      "type": "outcome",
+      "title": "CVD 死亡/复合 MACE",
+      "evidence_level": "一般心血管硬终点",
+      "source_status": "包括多种疾病，除非单独报告 SCD 不可归为猝死"
+    },
+    {
+      "id": "S13",
+      "type": "exposure",
+      "title": "社会时差（工作日/周末睡眠中点差）",
+      "evidence_level": "UK Biobank 51,562 人客观加速度计前瞻性队列",
+      "source_status": "Kumar 2026；复合 CVD，不是 SCD"
+    },
+    {
+      "id": "S14",
+      "type": "exposure",
+      "title": "长期夜班工作年限",
+      "evidence_level": "23 项队列系统综述与剂量反应 Meta",
+      "source_status": "Xi 2025；CVD 事件/死亡，不是 SCD"
+    },
+    {
+      "id": "O07",
+      "type": "outcome",
+      "title": "SCA 发生时刻的昼夜分布",
+      "evidence_level": "中国社区 10,210 例事件时间研究",
+      "source_status": "Yao 2024，2026 勘误已登记；事件时间不是睡眠暴露"
+    },
+    {
+      "id": "E01",
+      "type": "evidence_synthesis",
+      "title": "Heilbrunn 2021 OSA 与 all-cause sudden death Meta",
+      "evidence_level": "22 项观察性研究；主要终点 all-cause sudden death",
+      "source_status": "RR 1.74；I²72%；Egger p<0.0001；trim-fill RR1.23"
+    },
+    {
+      "id": "E02",
+      "type": "evidence_synthesis",
+      "title": "Zou 2025 OSA 与严格 SCD Meta",
+      "evidence_level": "12 项主森林图研究；14 项 Table 1 记录",
+      "source_status": "OR1.41 不显著；I²79.34%；调整后仅3项且 I²95.95%"
+    },
+    {
+      "id": "E03",
+      "type": "methodological_issue",
+      "title": "OSA 两篇 Meta 的终点与研究集合差异",
+      "evidence_level": "全文与补充材料逐项对账",
+      "source_status": "至少6项可确认原始研究重叠；结局口径不同，非直接矛盾"
+    },
+    {
+      "id": "P023",
+      "type": "primary_study",
+      "title": "Gami 2005 OSA 与心源性猝死昼夜时间分布",
+      "evidence_level": "112 名已发生心源性猝死病例；病例时间分布",
+      "source_status": "OSA 组夜间发生比例较高；不是人群绝对风险队列"
+    },
+    {
+      "id": "P024",
+      "type": "primary_study",
+      "title": "Kerns 2018 透析患者 OSA 与 SCD 前瞻性队列",
+      "evidence_level": "558 人、16 例 SCD；特殊高危临床人群",
+      "source_status": "HR 3.28；事件少、区间宽、模型敏感"
+    },
+    {
+      "id": "P025",
+      "type": "primary_study",
+      "title": "Jung 2023 韩国 CAPTURES-II：睡眠呼吸暂停与 CAD 对 SCA 的交互",
+      "evidence_level": "多中心病例对照；SCA 直接终点；按 CAD 分层",
+      "source_status": "SA 总体 AOR 1.54；无 CAD 1.62；有 CAD 0.56（不显著）"
+    },
+    {
+      "id": "E04",
+      "type": "methodological_issue",
+      "title": "Zou 2025 CPAP 亚组正文与 Fig.4 pooled 数值不一致",
+      "evidence_level": "论文内部报告不一致",
+      "source_status": "正文 CPAP OR1.55、未治疗3.87；Fig.4 CPAP pooled3.87、未治疗3.31；组间差异p=.90"
+    }
+  ],
+  "edges": [
+    {
+      "source": "S01",
+      "target": "O03",
+      "relation": "研究关联；结果不一致"
+    },
+    {
+      "source": "S01",
+      "target": "O02",
+      "relation": "复合睡眠评分包含时长；不可分解单一效应"
+    },
+    {
+      "source": "S02",
+      "target": "O01",
+      "relation": "广义 CVD 观察性关联"
+    },
+    {
+      "source": "S03",
+      "target": "O01",
+      "relation": "观察性关联；非 SCD 终点"
+    },
+    {
+      "source": "S04",
+      "target": "M01",
+      "relation": "可能的生理机制"
+    },
+    {
+      "source": "S04",
+      "target": "M02",
+      "relation": "间歇性低氧相关机制"
+    },
+    {
+      "source": "M01",
+      "target": "O03",
+      "relation": "机制假说；尚非已证实因果"
+    },
+    {
+      "source": "M02",
+      "target": "O03",
+      "relation": "观察性与机制证据支持；因果干预待验证"
+    },
+    {
+      "source": "S05",
+      "target": "O02",
+      "relation": "多维行为表型与 SCA 病例状态相关；睡眠单项效应不可分解"
+    },
+    {
+      "source": "S06",
+      "target": "O03",
+      "relation": "病例内部夜间相对日间 SCD 特征关联；非睡眠暴露因果证据"
+    },
+    {
+      "source": "S07",
+      "target": "O01",
+      "relation": "设备测量睡眠规律性与复合 MACE 观察性关联；非 SCD 终点"
+    },
+    {
+      "source": "M03",
+      "target": "O03",
+      "relation": "昼夜节律机制框架；因果效应未确立"
+    },
+    {
+      "source": "S08",
+      "target": "M04",
+      "relation": "突然改变行为与睡眠-觉醒时序可导致节律输入解耦"
+    },
+    {
+      "source": "M04",
+      "target": "O03",
+      "relation": "心律失常易感性机制支持；临床 SCD 因果关系未验证"
+    },
+    {
+      "source": "O04",
+      "target": "S04",
+      "relation": "睡眠呼吸暂停病例亚组夜间低谷未出现；探索性病例时间分布，不是独立风险估计"
+    },
+    {
+      "source": "S09",
+      "target": "O02",
+      "relation": "韩国 CAPTURES 病例对照发现夜班/晚班频次及超长工作日与 SCA 病例状态相关"
+    },
+    {
+      "source": "S10",
+      "target": "O06",
+      "relation": "系统综述支持事件性 CVD 关联；SCD 结论未建立"
+    },
+    {
+      "source": "S11",
+      "target": "O06",
+      "relation": "RAR IV/RA 与 CVD 患病或 CVD 死亡相关；非 SCD 专项"
+    },
+    {
+      "source": "S12",
+      "target": "O05",
+      "relation": "睡眠时长/规律性组合与全因死亡相关；MACE 组合结果未显著"
+    },
+    {
+      "source": "S12",
+      "target": "O06",
+      "relation": "调整后 MACE 组合结果未见显著关联"
+    },
+    {
+      "source": "S01",
+      "target": "M05",
+      "relation": "短/长睡眠与 QTVI 较高相关；仅为电生理中间表型"
+    },
+    {
+      "source": "M05",
+      "target": "O05",
+      "relation": "QTVI 与全因死亡相关；非 SCD 终点"
+    },
+    {
+      "source": "M05",
+      "target": "O03",
+      "relation": "QTVI 是已知 SCD 风险预测指标，但该睡眠研究未观察 SCD 事件，不能推断本研究的因果链"
+    },
+    {
+      "source": "S13",
+      "target": "O06",
+      "relation": "social jetlag 与复合 CVD 相关，HR 1.30（≥2h vs <1h）；不含 SCD 专项终点"
+    },
+    {
+      "source": "S14",
+      "target": "O06",
+      "relation": "夜班工作与 CVD 事件/死亡相关且有累积年限剂量反应；不含 SCD 专项合并效应"
+    },
+    {
+      "source": "O07",
+      "target": "O02",
+      "relation": "SCA 发生时间的昼夜分布观察，不提供睡眠暴露因果效应"
+    },
+    {
+      "source": "E01",
+      "target": "E03",
+      "relation": "主要终点为 all-cause sudden death，且另报 CVD mortality"
+    },
+    {
+      "source": "E02",
+      "target": "E03",
+      "relation": "以 SCD 为目标，全文排除部分未明确心源性归因研究"
+    },
+    {
+      "source": "E03",
+      "target": "O03",
+      "relation": "限制 OSA—SCD 证据合并解释；不支持直接因果结论"
+    },
+    {
+      "source": "P023",
+      "target": "O03",
+      "relation": "直接 SCD 病例时间分布；不估计 OSA 人群绝对风险"
+    },
+    {
+      "source": "P024",
+      "target": "O03",
+      "relation": "透析人群直接 SCD 观察性队列；不能外推一般人群"
+    },
+    {
+      "source": "P023",
+      "target": "E01",
+      "relation": "同时纳入 Heilbrunn 2021 和 Zou 2025 Meta"
+    },
+    {
+      "source": "P024",
+      "target": "E01",
+      "relation": "同时纳入 Heilbrunn 2021 和 Zou 2025 Meta"
+    },
+    {
+      "source": "P025",
+      "target": "O02",
+      "relation": "SA 与 SCA 病例状态相关；CAD 分层结果提示异质性，不能解释为 CAD 保护"
+    },
+    {
+      "source": "P025",
+      "target": "E02",
+      "relation": "Jung 2023 是 Zou 2025 Meta 纳入的韩国病例对照研究"
+    },
+    {
+      "source": "E04",
+      "target": "E02",
+      "relation": "限制 CPAP 亚组结果的可解释性；需要原始数据/作者澄清"
+    }
+  ],
+  "reading_paths": [
+    {
+      "id": "Q01",
+      "name": "睡眠时长与 SCD/SCA 的直接队列证据",
+      "nodes": [
+        "S01",
+        "O02",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q02",
+      "name": "昼夜节律和睡眠规律性与广义 CVD 的关系",
+      "nodes": [
+        "S02",
+        "S03",
+        "O01"
+      ]
+    },
+    {
+      "id": "Q03",
+      "name": "OSA、夜间低氧与 SCD 的机制及队列证据",
+      "nodes": [
+        "S04",
+        "M01",
+        "M02",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "多维行为表型与 SCA：如何避免把复合 OR 归因于睡眠单项？",
+      "nodes": [
+        "S05",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q05",
+      "name": "睡眠规律性是否独立于时长关联一般 CVD？",
+      "nodes": [
+        "S07",
+        "O01"
+      ]
+    },
+    {
+      "id": "Q06",
+      "name": "夜间 SCD、呼吸抑制和心脏昼夜节律",
+      "nodes": [
+        "S06",
+        "M03",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q07",
+      "name": "行为时序改变如何影响中枢与心脏局部时钟的同步？",
+      "nodes": [
+        "S08",
+        "M04",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q08",
+      "name": "SCA 事件时间分布是否固定？睡眠呼吸障碍亚组有何不同？",
+      "nodes": [
+        "O04",
+        "S04"
+      ]
+    },
+    {
+      "id": "Q09",
+      "name": "职业夜班/晚班与 SCA 的直接病例对照证据",
+      "nodes": [
+        "S09",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q10",
+      "name": "睡眠规律性与 rest-activity rhythm 的综合 CVD 证据",
+      "nodes": [
+        "S10",
+        "S11",
+        "O06"
+      ]
+    },
+    {
+      "id": "Q11",
+      "name": "睡眠时长、QTVI 与心室复极中间表型",
+      "nodes": [
+        "S01",
+        "M05",
+        "O05",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q12",
+      "name": "社会时差与一般 CVD：是否独立于睡眠时长？",
+      "nodes": [
+        "S13",
+        "O06"
+      ]
+    },
+    {
+      "id": "Q13",
+      "name": "长期夜班累积暴露与一般 CVD 风险",
+      "nodes": [
+        "S14",
+        "O06"
+      ]
+    },
+    {
+      "id": "Q14",
+      "name": "中国社区 SCA 昼夜分布及勘误",
+      "nodes": [
+        "O07",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q15",
+      "name": "OSA 两篇 Meta 终点与原始研究交叉对账",
+      "nodes": [
+        "S04",
+        "E01",
+        "E02",
+        "E03",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q16",
+      "name": "OSA—SCD 两项关键重叠原始研究：Gami 2005 与 Kerns 2018",
+      "nodes": [
+        "P023",
+        "P024",
+        "E01",
+        "E02",
+        "E03",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q17",
+      "name": "OSA 与 CAD 交互作用对 SCA 的影响",
+      "nodes": [
+        "P025",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q18",
+      "name": "Zou 2025 CPAP 亚组报告一致性核验",
+      "nodes": [
+        "E02",
+        "E04"
+      ]
+    }
+  ],
+  "constraints": [
+    "SCA 不等于 SCD；心律失常、心肌梗死、卒中和全因死亡不可混称为猝死",
+    "复合睡眠评分不能被解释为某个单一睡眠维度的独立因果效应",
+    "广义 CVD 终点不能直接升级为 SCD 终点",
+    "观察性关联和机制合理性不等于因果证明",
+    "未完成全文核验的论文不得标记为 FULL_TEXT_VERIFIED"
+  ],
+  "claim_index": "claims.md",
+  "reading_path": "reading-path.md"
+}
