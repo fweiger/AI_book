@@ -222,6 +222,20 @@
       "title": "Kerns 2018 透析患者 OSA 与 SCD 前瞻性队列",
       "evidence_level": "558 人、16 例 SCD；特殊高危临床人群",
       "source_status": "HR 3.28；事件少、区间宽、模型敏感"
+    },
+    {
+      "id": "P025",
+      "type": "primary_study",
+      "title": "Jung 2023 韩国 CAPTURES-II：睡眠呼吸暂停与 CAD 对 SCA 的交互",
+      "evidence_level": "多中心病例对照；SCA 直接终点；按 CAD 分层",
+      "source_status": "SA 总体 AOR 1.54；无 CAD 1.62；有 CAD 0.56（不显著）"
+    },
+    {
+      "id": "E04",
+      "type": "methodological_issue",
+      "title": "Zou 2025 CPAP 亚组正文与 Fig.4 pooled 数值不一致",
+      "evidence_level": "论文内部报告不一致",
+      "source_status": "正文 CPAP OR1.55、未治疗3.87；Fig.4 CPAP pooled3.87、未治疗3.31；组间差异p=.90"
     }
   ],
   "edges": [
@@ -389,6 +403,21 @@
       "source": "P024",
       "target": "E01",
       "relation": "同时纳入 Heilbrunn 2021 和 Zou 2025 Meta"
+    },
+    {
+      "source": "P025",
+      "target": "O02",
+      "relation": "SA 与 SCA 病例状态相关；CAD 分层结果提示异质性，不能解释为 CAD 保护"
+    },
+    {
+      "source": "P025",
+      "target": "E02",
+      "relation": "Jung 2023 是 Zou 2025 Meta 纳入的韩国病例对照研究"
+    },
+    {
+      "source": "E04",
+      "target": "E02",
+      "relation": "限制 CPAP 亚组结果的可解释性；需要原始数据/作者澄清"
     }
   ],
   "reading_paths": [
@@ -534,6 +563,22 @@
         "E02",
         "E03",
         "O03"
+      ]
+    },
+    {
+      "id": "Q17",
+      "name": "OSA 与 CAD 交互作用对 SCA 的影响",
+      "nodes": [
+        "P025",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q18",
+      "name": "Zou 2025 CPAP 亚组报告一致性核验",
+      "nodes": [
+        "E02",
+        "E04"
       ]
     }
   ],
