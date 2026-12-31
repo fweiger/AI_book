@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "topic_version": "0.1.0",
+  "topic_id": "TOPIC-022",
+  "title": "睡眠与心源性猝死：睡眠时长、昼夜节律与心血管事件",
+  "source_level": "首轮摘要级/权威声明级；原始论文全文审查未完成",
+  "books": [],
+  "nodes": [
+    {
+      "id": "S01",
+      "type": "exposure",
+      "title": "睡眠时长",
+      "evidence_level": "多队列关联；SCD 专项结果不一致",
+      "source_status": "已登记直接 SCD 研究；全文质量审查待完成"
+    },
+    {
+      "id": "S02",
+      "type": "exposure",
+      "title": "睡眠时相与昼夜节律错位",
+      "evidence_level": "广义 cardiometabolic/CVD 关联",
+      "source_status": "AHA 科学声明已登记；SCD 特异性证据待补"
+    },
+    {
+      "id": "S03",
+      "type": "exposure",
+      "title": "睡眠规律性与日间变异",
+      "evidence_level": "观察性复合 CVD 关联",
+      "source_status": "MESA 已登记；非 SCD 终点"
+    },
+    {
+      "id": "S04",
+      "type": "exposure",
+      "title": "阻塞性睡眠呼吸暂停与夜间低氧",
+      "evidence_level": "直接 SCD 观察性队列证据",
+      "source_status": "Gami 2013 已登记；转诊样本偏倚待审"
+    },
+    {
+      "id": "M01",
+      "type": "mechanism",
+      "title": "自主神经波动与交感激活",
+      "evidence_level": "生理机制支持；到 SCD 的因果链待审",
+      "source_status": "AHA OSA/昼夜节律声明"
+    },
+    {
+      "id": "M02",
+      "type": "mechanism",
+      "title": "间歇性低氧与电生理/心律失常负荷",
+      "evidence_level": "机制与临床观察证据",
+      "source_status": "OSA 声明及 SCD 队列；干预硬终点待验证"
+    },
+    {
+      "id": "O01",
+      "type": "outcome",
+      "title": "复合心血管事件（非 SCD 专项）",
+      "evidence_level": "观察性队列",
+      "source_status": "MESA 2020"
+    },
+    {
+      "id": "O02",
+      "type": "outcome",
+      "title": "心脏骤停 SCA",
+      "evidence_level": "前瞻性队列直接终点",
+      "source_status": "UK Biobank 2025 复合睡眠评分研究"
+    },
+    {
+      "id": "O03",
+      "type": "outcome",
+      "title": "心源性猝死 SCD",
+      "evidence_level": "观察性队列直接终点",
+      "source_status": "OSA 队列及睡眠时长队列；结果需综合审查"
+    }
+  ],
+  "edges": [
+    {
+      "source": "S01",
+      "target": "O03",
+      "relation": "研究关联；结果不一致"
+    },
+    {
+      "source": "S01",
+      "target": "O02",
+      "relation": "复合睡眠评分包含时长；不可分解单一效应"
+    },
+    {
+      "source": "S02",
+      "target": "O01",
+      "relation": "广义 CVD 观察性关联"
+    },
+    {
+      "source": "S03",
+      "target": "O01",
+      "relation": "观察性关联；非 SCD 终点"
+    },
+    {
+      "source": "S04",
+      "target": "M01",
+      "relation": "可能的生理机制"
+    },
+    {
+      "source": "S04",
+      "target": "M02",
+      "relation": "间歇性低氧相关机制"
+    },
+    {
+      "source": "M01",
+      "target": "O03",
+      "relation": "机制假说；尚非已证实因果"
+    },
+    {
+      "source": "M02",
+      "target": "O03",
+      "relation": "观察性与机制证据支持；因果干预待验证"
+    }
+  ],
+  "reading_paths": [
+    {
+      "id": "Q01",
+      "name": "睡眠时长与 SCD/SCA 的直接队列证据",
+      "nodes": ["S01", "O02", "O03"]
+    },
+    {
+      "id": "Q02",
+      "name": "昼夜节律和睡眠规律性与广义 CVD 的关系",
+      "nodes": ["S02", "S03", "O01"]
+    },
+    {
+      "id": "Q03",
+      "name": "OSA、夜间低氧与 SCD 的机制及队列证据",
+      "nodes": ["S04", "M01", "M02", "O03"]
+    }
+  ],
+  "constraints": [
+    "SCA 不等于 SCD；心律失常、心肌梗死、卒中和全因死亡不可混称为猝死",
+    "复合睡眠评分不能被解释为某个单一睡眠维度的独立因果效应",
+    "广义 CVD 终点不能直接升级为 SCD 终点",
+    "观察性关联和机制合理性不等于因果证明",
+    "未完成全文核验的论文不得标记为 FULL_TEXT_VERIFIED"
+  ],
+  "claim_index": "claims.md",
+  "reading_path": "reading-path.md"
+}
