@@ -261,3 +261,58 @@ Herrera P et al. *Heart Rhythm*. 2026;23(1):e42–e48. DOI 10.1016/j.hrthm.2025.
 - Ha SW et al. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11432743/
 - Park SJ et al. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12357935/
 - Herrera P et al. 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC13653591/
+
+## 第七轮补充：社会时差、夜班 Meta、SCA 时间分布勘误与 OSA Meta 冲突
+
+### P019｜夜班工作与一般 CVD：23 项队列剂量反应 Meta（2025）
+
+Xi J, Ma W, Tao Y, Zhang X, Liu L, Wang H. *Front Public Health*. 2025;13:1668848. DOI 10.3389/fpubh.2025.1668848；PMID 41069800；PMCID PMC12506678。
+
+- 正式系统综述检索 PubMed、Embase、Cochrane、Web of Science、CINAHL、Scopus 至 2025-08-10。
+- 纳入 23 项队列研究，双研究者独立提取和质量评价（NOS）。
+- 夜班工作与总 CVD 事件 RR 1.13（1.10–1.16）、CVD 死亡 RR 1.27（1.18–1.36）相关。
+- 每增加 5 年夜班工作，CVD 事件 RR 1.07（1.04–1.09），CVD 死亡 RR 1.05（1.03–1.06）。
+- 终点是一般 CVD，不是 SCD/SCA 专项；不可将剂量反应外推成猝死剂量反应。后续需核查队列重叠和轮班定义异质性。
+
+### P020｜社会时差与 incident CVD（2026）
+
+Kumar N, Krishnamurthy S. *J Intern Med*. 2026;300(3):360–378. DOI 10.1111/joim.70133；PMID 42387174；PMCID PMC13429008。
+
+本轮已读取 PubMed/PMC 全文。
+
+- UK Biobank 51,562 人，腕式加速度计构建 weekday/weekend 24 小时睡眠概率曲线，以 circular centroid 计算睡眠中点；social jetlag 定义为工作日与周末睡眠中点绝对差。
+- 3,853 例复合 CVD 事件；每增加 1 SD social jetlag，HR 1.052（1.020–1.086）；≥2 h vs <1 h，HR 1.305（1.109–1.536）。
+- 终点包含 MI、IHD、心衰、卒中和 AF，不含 SCD 专项效应。
+- 优势：客观加速度计、圆周统计处理中点跨午夜问题、调整睡眠时长/chronotype/insomnia/snoring/shift work 等，并做 raw accelerometer GGIR 子样本验证。
+- 局限：weekday/weekend 只是社会时程代理，并非每个人真实工作日/休息日；没有直接测量内源性褪黑素相位；加速度计测的是行为睡眠时间而非心脏局部时钟；研究为观察性，不能确立因果。
+
+### P021｜中国社区 SCA 昼夜时间分布及 2026 勘误
+
+Yao PC et al. *Open Heart*. 2024;11:e002904. DOI 10.1136/openhrt-2024-002904；PMID 39414308；PMCID PMC11487843。
+
+- 2018–2022 年远程 ECG 诊断系统；筛查 5,394,504 条 ECG，最终纳入 10,210 例 SCA（8,736 non-shockable；1,474 shockable）。
+- 08:00–11:59 为 SCA 发生高峰（30.1%），00:00–03:59 为低谷（7.5%）。
+- 2026-12-10 已发表正式勘误（PMID 43166927；DOI 10.1136/openhrt-2024-002904corr1）：原文中女性 16:00–19:59 时段的轻微较高发生率描述方向有误，应为轻微较低；勘误明确指出主要发现不变，男女均在 08:00–11:59 达峰，夜间低谷。
+- 该研究为远程 ECG 事件时间分布观察，且横断面/监测系统数据并非人群睡眠暴露队列；不回答“晚睡是否提高 SCA 风险”。登记时必须同时链接原文和勘误，以勘误后的描述为准。
+
+### P022｜OSA 与 sudden death 的 2021 Meta 与 2025 SCD 专项 Meta：不可简单合并
+
+- 2021 *BMJ Open Respiratory Research* Meta（PMID 34108135）：22 项观察性研究、42,099 人；报告 OSA 与 all-cause sudden death RR 1.74（1.44–2.10，I²=72%），与 cardiovascular mortality RR 1.94（1.39–2.70，I²=32%）相关。
+- 2025 *BMC Cardiovascular Disorders* Meta（PMID 41120867）：12 项观察性研究、527,069 人；严格 SCD 终点总体 OR 1.41（0.91–2.16，p=0.12，I²=79.3%），调整后估计也不显著且异质性很高。
+- 重要方法学解释：两篇 Meta 的“sudden death / cardiac mortality / SCD”终点定义、纳入研究、时间窗口和调整后效应不必然相同；2021 研究的 all-cause sudden death 不能直接等同于 adjudicated SCD。不能简单把两篇结果说成互相否定，必须逐项追溯纳入研究和事件定义。
+
+## 本轮结论更新
+
+1. 长期夜班与一般 CVD 有较强的队列 Meta 证据及累积年限剂量反应；但 SCD 专项证据仍不足。
+2. 社会时差即使在调整睡眠时长后仍与一般 CVD 相关，提示“睡多久”和“睡眠时间与社会节律错位多少”是不同变量；但该研究没有 SCD 终点。
+3. 中国 10,210 例 SCA 时间分布研究的勘误已核查：只更正女性一个时段的方向描述，整体早晨高峰/夜间低谷模式未改变。
+4. OSA 的 2021 与 2025 Meta 存在终点口径差异，需建立逐篇纳入研究映射后才能解释证据冲突。
+
+## 来源
+
+- Xi J et al. 2025. https://doi.org/10.3389/fpubh.2025.1668848
+- Kumar N, Krishnamurthy S. 2026. https://doi.org/10.1111/joim.70133
+- Yao PC et al. 2024. https://doi.org/10.1136/openhrt-2024-002904
+- Yao PC et al. Correction 2026. https://doi.org/10.1136/openhrt-2024-002904corr1
+- OSA sudden death Meta 2021. https://pubmed.ncbi.nlm.nih.gov/34108135/
+- OSA SCD Meta 2025. https://pubmed.ncbi.nlm.nih.gov/41120867/
