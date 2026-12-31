@@ -62,7 +62,15 @@
 | P013 | Hayter EA, Wehrens SMT, Van Dongen HPA, et al. Distinct circadian mechanisms govern cardiac rhythms and susceptibility to arrhythmia. *Nature Communications*. 2021;12:2472. DOI: 10.1038/s41467-021-22788-8. PMID: 33931651. PMCID: PMC8087694. | 人体实验 + 小鼠机制研究；人体研究包括受控睡眠/觉醒、持续清醒及轮班式睡眠时相改变；动物研究结合 ECG telemetry、心脏/中枢时钟机制。 | 证明中枢自主神经输入与心肌细胞局部时钟对窦房结、房室结和心室电生理有不同贡献；行为常规与睡眠-觉醒时序突然改变时，心脏传导系统可能出现节律输入解耦，并改变心律失常易感性。 | FULL_TEXT_READ；高价值机制与转化研究，但不以临床 SCD/SCA 事件为主要终点。受控实验的样本量较小、实验室条件不等于长期真实世界轮班或晚睡暴露。不能据此估算晚睡人群猝死风险。 | [Nature Communications](https://www.nature.com/articles/s41467-021-22788-8) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8087694/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33931651/) |
 
 
-## H. 权威指南 / 科学声明
+
+## H. 最新 AHA 昼夜时间研究方法学科学声明
+
+| ID | 文件 | 机构 / 年份 | 对本专题的价值 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| G007 | Pollock DM, Martino TA, Knutson KL, Panda S, Chaix A, Paul K, Shimbo D, Gumz ML, et al. Time of Day as a Biological Variable in Cardiovascular and Kidney Disease Research: A Scientific Statement From the American Heart Association. *Arterioscler Thromb Vasc Biol*. 2026;46(10):e000198. DOI: 10.1161/ATV.0000000000000198. PMID: 42619612. | AHA 科学声明，2026-08-20 online / 2026-10 print。 | 将时间点视为心血管与肾脏研究中的基本生物变量；讨论光照、睡眠、进食和活动时间如何影响中央/外周时钟、心血管节律及实验可重复性。强调目前没有标准化的昼夜节律紊乱定义，也没有被普遍验证的人体器官特异性昼夜相位测量方法；真实生活中不同 zeitgeber 可能相互作用。 | FULL_TEXT_READ；权威方法学科学声明，不是 SCD 专项指南。对本专题最重要的贡献是限定测量和因果解释：仅凭钟表时间或自报 bedtime，无法确定个体内源性节律相位或器官时钟状态。 | [AHA official full text](https://www.ahajournals.org/doi/full/10.1161/ATV.0000000000000198) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42619612/) · [AHA summary](https://professional.heart.org/en/science-news/time-of-day-as-a-biological-variable-in-cardiovascular-and-kidney-disease-research/top-things-to-know) |
+
+
+## I. 权威指南 / 科学声明
 
 | ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
 |---|---|---|---|---|---|
