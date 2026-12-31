@@ -194,3 +194,70 @@ MESA 研究用客观腕式活动记录测量规律性，发现高日间变异与
 来源：
 - Pollock DM et al. 2026 AHA Scientific Statement. https://doi.org/10.1161/ATV.0000000000000198
 - AHA official summary: https://professional.heart.org/en/science-news/time-of-day-as-a-biological-variable-in-cardiovascular-and-kidney-disease-research/top-things-to-know
+
+## 第六轮补充：睡眠规律性系统综述、RAR Meta、职业班次与 QTVI
+
+### P014｜睡眠规律性系统综述（2025）
+
+Kalkanis A et al. *Sleep Medicine Reviews*. 2025;84:102203. DOI 10.1016/j.smrv.2025.102203；PMID 41259946。
+
+- PROSPERO 注册综述；检索 PubMed、Cochrane、PsycINFO、Google Scholar 至 2025-07-01。
+- 3,140 条去重记录筛查，147 篇全文审查，59 项原始研究纳入。
+- 采用 Newcastle–Ottawa 风险偏倚评价和 SWiM 叙述综合；由于指标和结局异质性大，未做 Meta 分析。
+- 摘要报告：睡眠时点不规律与事件性 CVD 有中等确定性方向一致证据；五项低偏倚队列中最不规律组全因死亡风险高 20%–88%，独立于睡眠时长和质量。
+- 证据边界：没有 SCD/SCA 专项合并效应，不能把“incident CVD”称为猝死。
+
+### P015｜Rest–activity rhythm 系统综述与 Meta（AHA/JAHA, 2026）
+
+Chang F et al. *J Am Heart Assoc*. 2026;15(19):e048656. DOI 10.1161/JAHA.125.048656；PMID 42757889。
+
+- 纳入 7 项研究、109,365 人；5 项队列、2 项横断面。
+- 使用腕式活动记录的非参数 rest–activity rhythm 指标：IS（interdaily stability，日间稳定性）、IV（intradaily variability，日内碎片化）、RA（relative amplitude，昼夜活动振幅）。
+- IV 与全因死亡 HR 1.05（1.02–1.09）、CVD 患病 OR 1.73（1.21–2.47）相关；低 RA 与 CVD 死亡 HR 1.50（1.13–1.98）、全因死亡 HR 1.46（1.27–1.68）相关；IS 无显著关联。
+- 质量评价中 5 项队列 NOS 均为 9 分；2 项横断面研究 JBI 得分 6/8。每个具体结局的研究数不足 10，无法可靠检验发表偏倚。
+- 证据边界：这不是 SCD/SCA Meta 分析；RAR 不能与睡眠规律性 SRI 完全等同，RAR 同时受活动、光照和其他 zeitgeber 影响。
+
+### P016｜韩国 CAPTURES 职业班次与 SCA 病例对照（2024）
+
+Ha SW et al. *J Clin Med*. 2024;13(18):5393. DOI 10.3390/jcm13185393；PMID 39336880。
+
+- 17 家急诊与 9 个公共卫生中心；2017-09 至 2022-12；最终倾向评分匹配后 1,352 例 SCA 与 1,352 名对照。
+- 匹配变量仅为年龄、性别、社会经济地位。
+- 每月晚班工作日 OR 1.04（1.01–1.06），夜班工作日 OR 1.05（1.01–1.09），每天工作 >10 小时的工作日 OR 1.06（1.03–1.08）。
+- SCA 组每月平均晚班 13.77 天 vs 11.19 天；夜班 11.40 天 vs 9.14 天；>10 小时工作日 17.5 天 vs 12.86 天。
+- 解释：OR 是每月工作日频次的单位变化关联，不是单次夜班导致风险增加 5%。研究为病例对照，自报职业暴露，健康体检中心对照可能存在健康选择偏倚，未充分控制职业类别、基础疾病和健康工人效应。
+
+### P017｜韩国 Ansung–Ansan 睡眠健康长期队列（2025）
+
+Park SJ et al. *Scientific Reports*. 2025;15:30034. DOI 10.1038/s41598-025-15828-6；PMID 40819005。
+
+- 9,641 名 40–69 岁成人，中位随访 186 个月；1,095 例死亡、811 例 MACE。
+- 睡眠时长和规律性均为基线自报。>8 小时与全因死亡 HR 1.27（1.04–1.54）相关；<7 小时且不规律 HR 1.28（1.04–1.58）；>8 小时且规律 HR 1.26（1.01–1.58）。
+- 关键阴性结果：睡眠时长与规律性组合对调整后 MACE 均未见显著关联。
+- 研究的 CVD 死亡 ICD 编码包含 I46（fatal arrhythmia）和 R96（sudden cardiac arrest），但没有单独报告 SCD/SCA 暴露效应。
+- 局限：睡眠自报、没有客观 OSA 测量、未区分工作日/周末规律性；全因死亡关联不能替代 SCD 结论。
+
+### P018｜睡眠时长与 QT variability index（Heart Rhythm, 2026）
+
+Herrera P et al. *Heart Rhythm*. 2026;23(1):e42–e48. DOI 10.1016/j.hrthm.2025.08.029；PMID 40865593。
+
+- Sleep Heart Health Study 1,123 名无睡眠呼吸障碍成人。
+- 居家 PSG 单导联 ECG 计算 QTVI；睡眠时长为自报。
+- ≤5 h 和 ≥9 h 两组 QTVI 均高于 8 h 组（ΔQTVI 0.18 和 0.15）；最高 QTVI 四分位全因死亡 HR 2.14（1.45–3.17）；≤5 h 睡眠者 QTVI—死亡关联更强（交互 p=0.04）。
+- 解释：这是“睡眠时长—心室复极不稳定性”的人体中间表型证据。虽然 QTVI 是已知 SCD 风险预测指标，但本研究的终点是全因死亡而非 SCD，不能把它写成短/长睡眠导致猝死的直接证明。
+
+## 本轮综合修订
+
+1. 睡眠规律性与广义事件性 CVD 的证据已不止单一队列：59 项研究系统综述和 UK Biobank SRI 队列共同支持其重要性；但 SCD 专项证据仍未建立。
+2. RAR（IS/IV/RA）提供比单纯睡眠时点更广的活动-休息节律测量维度，但它同时包含活动和环境节律，不应直接等同于睡眠规律性。
+3. 韩国 CAPTURES 职业研究提供直接 SCA 病例对照证据，提示夜班/晚班频次及超长工作日值得研究；但它不能证明普通人偶尔晚睡有同样风险。
+4. 韩国长期队列显示睡眠规律性/时长与全因死亡的组合关联，但 MACE 组合结果不显著；这条阴性结果必须保留。
+5. QTVI 研究把睡眠与心脏电生理中间表型连接起来，但仍缺少直接 SCD 事件终点。
+
+## 来源
+
+- Kalkanis A et al. 2025. https://pubmed.ncbi.nlm.nih.gov/41259946/
+- Chang F et al. 2026. https://pubmed.ncbi.nlm.nih.gov/42757889/
+- Ha SW et al. 2024. https://pmc.ncbi.nlm.nih.gov/articles/PMC11432743/
+- Park SJ et al. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12357935/
+- Herrera P et al. 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC13653591/
