@@ -42,3 +42,15 @@ flowchart LR
 ```
 
 Oregon SUDS 的 SCA 事件时间研究不能作为“熬夜风险”研究；Hayter 的人体/小鼠研究提供行为时序变化影响心脏电生理的机制证据，两者之间仍缺少长期真实世界睡眠暴露与 SCD 硬终点的直接连接。
+
+## 新增：OSA 与 CAD 的交互及 Meta 报告不一致
+
+```mermaid
+flowchart LR
+  A["睡眠呼吸暂停"] -->|CAPTURES-II 总体 AOR 1.54| S["SCA"]
+  C["冠心病 CAD 状态"] -->|可能的效应修饰/分层| A
+  C --> S
+  M["Zou 2025 CPAP 亚组"] -->|正文与 Fig.4 pooled OR 不一致| R["报告差异：需作者澄清/原始数据复算"]
+```
+
+Jung 2023 的 CAD 分层结果提示需要检验 OSA×CAD 交互，但病例对照分层估计不能解释为 CAD 对 OSA 的保护。Zou 2025 的 CPAP 亚组数字存在正文与图表差异，当前不作确定性治疗效果结论。
