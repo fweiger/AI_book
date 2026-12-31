@@ -367,3 +367,32 @@ Heilbrunn 2021 另外 16 项未出现在 Zou 2025 的 14 项 Table 1 中；Zou 2
 - Heilbrunn 2021 supplement: https://bmjopenrespres.bmj.com/content/bmjresp/suppl/2021/06/09/8.1.e000656.DC1/bmjresp-2020-000656supp001_data_supplement.pdf
 - Zou 2025 full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12542175/
 - Zou 2025 PDF: https://bmccardiovascdisord.biomedcentral.com/counter/pdf/10.1186/s12872-025-05193-7
+
+## 第九轮：回到两项关键原始研究
+
+### P023｜Gami 2005：夜间 SCD 时间分布
+
+已核对 NEJM/PubMed 原始摘要和元数据。
+
+- 112 名接受过 PSG、随后发生心源性猝死的明尼苏达居民，研究时段为 1987–2003。
+- 00:00–06:00 发生比例：OSA 病例 46%，非 OSA 病例 21%，一般人群 16%，随机期望 25%。
+- OSA 患者夜间心源性猝死相对风险 2.57（95% CI 1.87–3.52）。
+- 研究对象全部是已经发生心源性猝死的病例；因此是事件时间分布分析，不是 OSA 与非 OSA 人群的前瞻性绝对风险比较。
+- 同时被 Heilbrunn 2021 和 Zou 2025 纳入，是两篇 Meta 可确认重叠的原始研究之一。
+
+### P024｜Kerns 2018：新入组血液透析患者 SCD 队列
+
+已核对 PMC 全文与 PubMed 元数据。
+
+- 558 名新入组血液透析患者，OSA 66 人（12%）；平均随访 23.2 个月，1,080 人年。
+- 随访期间 104 例死亡，其中 30 例心血管死亡、16 例 SCD。
+- OSA 与 SCD：未调整 HR 3.27（1.14–9.42）；调整年龄、性别、族裔 HR 3.28（1.12–9.57）；加入 Charlson 共病指数 HR 3.00（1.01–8.86）。
+- BMI 调整模型 HR 12.12（2.70–54.40），明显高于其他模型；说明稀少事件下估计对模型设定敏感。
+- OSA 通过病历记录识别，非统一 PSG；OSA 组肥胖、糖尿病、冠心病和 LV mass 更高。
+- 结论只能用于新入组透析人群的观察性线索，不得外推一般人群。
+- 同时被 Heilbrunn 2021 和 Zou 2025 纳入。
+
+### 对 Meta 解释的影响
+
+两项原始研究进一步显示，OSA—SCD 文献同时混合了病例时间分布研究（Gami 2005）和特殊高危人群队列（Kerns 2018）。即便两篇 Meta 都纳入这些研究，也不代表其目标人群、事件估计或因果解释完全同质。
+
