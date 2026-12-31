@@ -51,9 +51,9 @@
     {
       "id": "O01",
       "type": "outcome",
-      "title": "复合心血管事件（非 SCD 专项）",
+      "title": "复合心血管事件 MACE/CVD（非 SCD 专项）",
       "evidence_level": "观察性队列",
-      "source_status": "MESA 2020"
+      "source_status": "MESA 2020 与 UK Biobank SRI 2025；终点包括 MI/心衰/卒中等，非 SCD 专项"
     },
     {
       "id": "O02",
@@ -68,6 +68,34 @@
       "title": "心源性猝死 SCD",
       "evidence_level": "观察性队列直接终点",
       "source_status": "OSA 队列及睡眠时长队列；结果需综合审查"
+    },
+    {
+      "id": "S05",
+      "type": "exposure",
+      "title": "多维生活方式表型（吸烟、活动、睡眠时长、饮食频率）",
+      "evidence_level": "韩国多中心病例对照；复合表型与 SCA 关联",
+      "source_status": "Ahn 2026；睡眠单项效应不可分解"
+    },
+    {
+      "id": "S06",
+      "type": "exposure",
+      "title": "夜间 SCD 相关呼吸/药物环境",
+      "evidence_level": "病例内部夜间与日间比较",
+      "source_status": "Ramireddy 2021；不是睡眠时点暴露队列"
+    },
+    {
+      "id": "S07",
+      "type": "exposure",
+      "title": "睡眠规律性（SRI）",
+      "evidence_level": "大型前瞻性队列与复合 MACE 关联",
+      "source_status": "Chaput 2025；非 SCD 专项终点"
+    },
+    {
+      "id": "M03",
+      "type": "mechanism",
+      "title": "昼夜节律触发因素与心肌易感底物同步/错位",
+      "evidence_level": "NHLBI 专家研讨会综合机制",
+      "source_status": "NHLBI Workshop Part 1/2；机制框架而非临床因果估计"
     }
   ],
   "edges": [
@@ -110,23 +138,81 @@
       "source": "M02",
       "target": "O03",
       "relation": "观察性与机制证据支持；因果干预待验证"
+    },
+    {
+      "source": "S05",
+      "target": "O02",
+      "relation": "多维行为表型与 SCA 病例状态相关；睡眠单项效应不可分解"
+    },
+    {
+      "source": "S06",
+      "target": "O03",
+      "relation": "病例内部夜间相对日间 SCD 特征关联；非睡眠暴露因果证据"
+    },
+    {
+      "source": "S07",
+      "target": "O01",
+      "relation": "设备测量睡眠规律性与复合 MACE 观察性关联；非 SCD 终点"
+    },
+    {
+      "source": "M03",
+      "target": "O03",
+      "relation": "昼夜节律机制框架；因果效应未确立"
     }
   ],
   "reading_paths": [
     {
       "id": "Q01",
       "name": "睡眠时长与 SCD/SCA 的直接队列证据",
-      "nodes": ["S01", "O02", "O03"]
+      "nodes": [
+        "S01",
+        "O02",
+        "O03"
+      ]
     },
     {
       "id": "Q02",
       "name": "昼夜节律和睡眠规律性与广义 CVD 的关系",
-      "nodes": ["S02", "S03", "O01"]
+      "nodes": [
+        "S02",
+        "S03",
+        "O01"
+      ]
     },
     {
       "id": "Q03",
       "name": "OSA、夜间低氧与 SCD 的机制及队列证据",
-      "nodes": ["S04", "M01", "M02", "O03"]
+      "nodes": [
+        "S04",
+        "M01",
+        "M02",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "多维行为表型与 SCA：如何避免把复合 OR 归因于睡眠单项？",
+      "nodes": [
+        "S05",
+        "O02"
+      ]
+    },
+    {
+      "id": "Q05",
+      "name": "睡眠规律性是否独立于时长关联一般 CVD？",
+      "nodes": [
+        "S07",
+        "O01"
+      ]
+    },
+    {
+      "id": "Q06",
+      "name": "夜间 SCD、呼吸抑制和心脏昼夜节律",
+      "nodes": [
+        "S06",
+        "M03",
+        "O03"
+      ]
     }
   ],
   "constraints": [
