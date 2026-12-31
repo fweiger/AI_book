@@ -1,0 +1,33 @@
+# TOPIC-022｜论文与权威文件登记（首轮种子）
+
+> 本表为首轮检索登记，不等于完成全文阅读或系统综述。证据状态按当前实际可见材料标注；摘要级数据不得伪装成全文核验。
+
+## A. 直接涉及 SCD / SCA 的原始研究
+
+| ID | 文献 | 设计 / 样本 | 终点与结果 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| P001 | Yang F, Zhang T, Mao R, Ma Q. Association of healthy sleep patterns with incident sudden cardiac arrest: a prospective study of 414,625 UK biobank participants. *Resuscitation*. 2025;215:110756. DOI: 10.1016/j.resuscitation.2025.110756. PMID: 40783099. | UK Biobank 前瞻性队列，n=414,625；中位随访 13.93 年；报告 2,545 例 incident SCA。复合睡眠评分含 chronotype、时长、insomnia、snoring、daytime sleepiness。 | 睡眠评分 4–5 对比 0–1：HR 0.81（95% CI 0.65–1.00）；每增加 1 分，SCA 风险约低 5%。 | ABSTRACT_ONLY；直接 SCA 终点，重要新证据。复合评分不能分解为单独晚睡/时长因果效应；需核查 SCA 终点算法、缺失数据、协变量、反向因果和竞争风险。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/40783099/) · [DOI](https://doi.org/10.1016/j.resuscitation.2025.110756) · [UK Biobank record](https://www.ukbiobank.ac.uk/publications/association-of-healthy-sleep-patterns-with-incident-sudden-cardiac-arrest-a-prospective-study-of-414625-uk-biobank-participants/) |
+| P002 | Gami AS, Olson EJ, Shen WK, et al. Obstructive sleep apnea and the risk of sudden cardiac death: a longitudinal study of 10,701 adults. *J Am Coll Cardiol*. 2013;62(7):610–616. DOI: 10.1016/j.jacc.2013.04.080. PMID: 23770166. | 连续转诊接受首次诊断性多导睡眠监测的成人 10,701 人；最长随访 15 年，平均随访 5.3 年；142 例复苏成功或致死 SCD。 | 多变量分析中最低夜间氧饱和度与 SCD 独立相关（每下降 10%，HR 1.14，p=0.029）；AHI>20、平均夜间 O2<93%、最低 O2<78% 是预测指标。 | ABSTRACT_ONLY；直接 SCD 终点。样本为睡眠监测转诊人群，不能直接代表一般人群；需审查模型、绝对风险、事件判定和外部验证。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/23770166/) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3851022/) · [DOI](https://doi.org/10.1016/j.jacc.2013.04.080) |
+| P003 | Khan H, Kella D, Kunutsor SK, Savonen K, Laukkanen JA. Sleep Duration and Risk of Fatal Coronary Heart Disease, Sudden Cardiac Death, Cancer Death, and All-Cause Mortality. *Am J Med*. 2018;132(1):e26? DOI: 10.1016/j.amjmed.2018.07.010. PMID: 30076817. | Kuopio Ischemic Heart Disease 队列；2,361 名 42–61 岁男性；中位随访 25.9 年；141 sudden cardiac events。基线睡眠时长自报。 | >10 小时 vs <8 小时：SCD HR 1.20（95% CI 0.78–1.86），未达统计显著；全因死亡 HR 1.19（1.01–1.43）。 | ABSTRACT_ONLY；直接 SCD 终点的阴性/不确定结果。不能据此证明长睡眠无风险；样本量、男性单一人群、睡眠自报及置信区间宽度需纳入评价。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30076817/) · [DOI](https://doi.org/10.1016/j.amjmed.2018.07.010) |
+
+## B. 睡眠规律性 / 昼夜节律研究（非 SCD 终点）
+
+| ID | 文献 | 设计 / 样本 | 终点与结果 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| P004 | Huang T, Mariani S, Redline S. Sleep Irregularity and Risk of Cardiovascular Events: The Multi-Ethnic Study of Atherosclerosis. *J Am Coll Cardiol*. 2020;75(9):991–999. DOI: 10.1016/j.jacc.2019.12.054. PMID: 32138974. | MESA 前瞻性队列；1,992 名基线无 CVD 参与者；7 天腕式活动记录测量睡眠；中位随访 4.9 年，111 例 CVD。 | 睡眠时长日间 SD>120 分钟 vs ≤60 分钟：HR 2.14（95% CI 1.24–3.68）；入睡时点 SD>90 分钟 vs ≤30 分钟：HR 2.11（1.13–3.91）。 | ABSTRACT_ONLY；终点为复合 CVD（非 SCD/SCA），事件数较少，观察性关联；不能把 HR 说成猝死风险翻倍。 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/32138974/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7237955/) · [DOI](https://doi.org/10.1016/j.jacc.2019.12.054) |
+
+## C. 权威指南 / 科学声明
+
+| ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| G001 | 2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease. DOI: 10.1161/CIR.0000000000001498. | ACC/AHA 联合临床实践指南，2026 | 成人常规评估睡眠健康（重点时长）属合理建议；成人睡眠建议 7–9 小时；睡眠健康还包括时点、规律性、连续性、日间功能和满意度。指南指出 OSA 治疗改善部分风险因素，但随机试验未证明降低一级预防 ASCVD 事件。 | 官方指南摘要/章节可见；需阅读全文核对睡眠章节证据等级。该建议针对一级预防与 ASCVD 风险，不是 SCD 专项指南。 | [AHA Circulation](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498) · [JACC full text](https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.038) |
+| G002 | Obstructive Sleep Apnea and Cardiovascular Disease: A Scientific Statement From the American Heart Association. DOI: 10.1161/CIR.0000000000000988. | AHA，2021 | 总结 OSA 与心血管病、心律失常和 SCD 证据；引用 10,071 人纵向研究，指出 OSA 严重度和夜间低氧与 SCD 相关。 | 声明摘要/检索片段已核对；需全文核对证据等级、CPAP 干预与硬终点。 | [AHA Circulation](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000988) · [PubMed PMID 34148375](https://pubmed.ncbi.nlm.nih.gov/34148375/) |
+| G003 | Role of Circadian Health in Cardiometabolic Health and Disease Risk: A Scientific Statement From the American Heart Association. DOI: 10.1161/CIR.0000000000001388. | AHA，2025 | 轮班/夜班造成的昼夜节律错位与广义 CVD 风险相关；睡眠规律性及 rest–activity rhythm 也与 CVD 相关。声明明确指出因果证据和干预效果仍需进一步研究。 | 摘要/检索片段已核对；主要是 cardiometabolic/CVD 证据，不是 SCD 专项证据。需全文核验。 | [AHA Circulation](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001388) |
+| G004 | Multidimensional Sleep Health: Definitions and Implications for Cardiometabolic Health: A Scientific Statement From the American Heart Association. DOI: 10.1161/HCQ.0000000000000139. | AHA，2024 | 将睡眠健康定义为多维概念；睡眠连续性/满意度与若干心血管风险指标有关，但不同终点的证据并不一致。 | 检索片段已核对；需全文核对定义、工具和证据表。不是 SCD 专项文件。 | [AHA journal](https://www.ahajournals.org/doi/10.1161/HCQ.0000000000000139) |
+
+## 首轮结论边界
+
+- 目前已经找到直接研究 SCA 的大样本前瞻性队列、直接研究 SCD 的 OSA 队列，以及睡眠时长与 SCD 结果不显著的男性队列。
+- 现有睡眠规律性研究显示与复合 CVD 相关，但不能直接升级为 SCD 结论。
+- 2026 ACC/AHA 一级预防指南支持睡眠健康评估和 7–9 小时睡眠建议；它不是“凌晨几点必须入睡”的阈值指南，也没有证明某个固定 bedtime 能降低 SCD。
+- 当前所有原始研究仍待全文和方法学审查；本登记表不能视为系统综述或最终证据等级裁决。
