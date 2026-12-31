@@ -396,3 +396,35 @@ Heilbrunn 2021 另外 16 项未出现在 Zou 2025 的 14 项 Table 1 中；Zou 2
 
 两项原始研究进一步显示，OSA—SCD 文献同时混合了病例时间分布研究（Gami 2005）和特殊高危人群队列（Kerns 2018）。即便两篇 Meta 都纳入这些研究，也不代表其目标人群、事件估计或因果解释完全同质。
 
+
+## 第十轮：核查 Zou 2025 CPAP 亚组图表，并补充 Jung 2023 CAD 交互研究
+
+### 一、CPAP 亚组的正文与 Fig.4 存在内部报告不一致
+
+本轮直接核对 Springer 正式全文和 Fig.4 森林图数据：
+
+- 正文叙述：CPAP-treated pooled OR 1.55（95% CI 0.07–32.47，p=0.23）。
+- Fig.4 表格：CPAP-treated pooled OR 3.87（0.42–35.81）；其中两项单独研究为 Korostovtseva 11.09（0.42–290.62）和 Martínez-García 1.55（0.07–32.47）。
+- 正文叙述：untreated pooled OR 3.87（1.09–13.81，p=0.04）。
+- Fig.4 表格：untreated pooled OR 3.31（1.09–10.08）；三项单独研究为 Korostovtseva 5.28、Wang 3.38、Martínez-García 1.66。
+- 亚组差异检验 p=0.90。
+
+因此，正文似乎把某个单项研究的 OR 与亚组 pooled 估计混写，或者正文/图表存在未解释的版本差异。当前没有原始数据或作者更正可用，不能自行决定哪个值正确。正式引用应将正文和图表并列记录为 REPORTING_DISCREPANCY。无论采用哪组数字，CPAP 只有两项研究且置信区间极宽，亚组差异不显著，不能得出治疗因果保护结论。
+
+### 二、14 项纳入与 12 项 Fig.2 研究的解释也需要保守
+
+论文 PRISMA 与正文称 14 项纳入研究，Table 1 列 14 项；Fig.2 主森林图只有 12 行，Noheria 2013 和 Sweed 2019 未进入该图。论文没有明确解释两项为何未进入主合并，不能直接把它们定义为“只做定性、不做定量”。目前保留为研究数量/主森林图口径未解释差异。
+
+### 三、P025｜Jung 2023：韩国 CAPTURES-II OSA 与 CAD 交互作用
+
+Jung E et al. *Yonsei Med J*. 2023;64(1):48–53. DOI 10.3349/ymj.2022.0417；PMID 36579379；PMCID PMC9826959。
+
+- 韩国多中心前瞻性病例对照研究，SCA 病例与社区对照 1:1 匹配年龄、性别和居住地。
+- 既往睡眠呼吸暂停与 SCA AOR 1.54（1.16–2.03）；CAD AOR 3.94（2.50–6.18）。
+- 无 CAD 亚组中睡眠呼吸暂停 AOR 1.62（1.21–2.17）；有 CAD 亚组 AOR 0.56（0.20–1.53），不显著。
+- 这项研究的价值在于提示 OSA 与 SCA 的关联可能受基础 CAD 状态影响；但不能将 CAD 亚组不显著解释为保护作用。SA 是既往病史，不是所有受试者统一 PSG；需进一步审查交互项、分层样本数和残余混杂。
+- 该研究进入 Zou 2025 的 SCD Meta，说明其 SCA/ presumed cardiac etiology 结局在综述中被归入 SCD；这也提示终点分类和定义应逐篇核查。
+
+来源：
+- https://pubmed.ncbi.nlm.nih.gov/36579379/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9826959/
