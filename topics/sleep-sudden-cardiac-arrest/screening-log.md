@@ -53,3 +53,22 @@
 4. 直接 SCD/SCA 研究数量有限，暴露定义异质。
 5. 观察性研究的残余混杂、反向因果、健康工人效应和选择偏倚需要逐篇评价。
 6. 尚未开展正式双人筛选与风险偏倚评级。
+
+## 6. 第二轮定向 PubMed/文献索引检索（2026-12-31）
+
+> 以下为针对既定检索块的定向探索性检索，来源包含 PubMed 记录、PMC/期刊全文和权威机构出版记录。由于本轮使用网页检索入口而非 PubMed E-utilities/数据库导出，未取得可审计的完整命中总数与导出文件，因此不登记伪造的 hit count，不视为正式系统检索完成。
+
+| 日期 | 检索块 | 新发现 / 核验结果 | 筛选状态 |
+|---|---|---|---|
+| 2026-12-31 | OSA × sudden death / SCD | 2021 BMJ Open Respir Res Meta（PMID 34108135）与 2025 SCD 专项 Meta（PMID 41120867）并列；终点口径可能不同，待逐篇追溯。 | 候选纳入；全文映射待完成 |
+| 2026-12-31 | night shift work × CVD / mortality | Xi 2025 Meta，23 项队列，夜班与 CVD 事件/死亡相关，累积年限有剂量反应；无 SCD 专项合并效应。 | 摘要级纳入 |
+| 2026-12-31 | social jetlag × CVD | Kumar 2026 UK Biobank 51,562 人，客观加速度计；已核对 PubMed/PMC 全文。 | 全文阅读完成；非 SCD 终点 |
+| 2026-12-31 | SCA circadian event timing | Yao 2024 中国社区 10,210 例 SCA；核对 2026-12-10 正式勘误，主要早晨高峰/夜间低谷结论未变。 | 原文+勘误核验完成；非睡眠暴露研究 |
+
+## 7. 新增检索缺口
+
+1. 需要用 PubMed E-utilities 或可导出数据库结果的实际检索执行正式检索，记录确切 query、日期、hit count 和导出记录。
+2. Embase、Cochrane、Web of Science/Scopus 本轮未执行，不能声称覆盖。
+3. OSA Meta 2021 与 2025 的纳入研究需逐篇映射，判断结局定义、队列重叠和调整方式。
+4. Social jetlag 研究仍为一般 CVD，不是 SCD；应继续查找直接 SCD/SCA 结局的 circadian misalignment 研究。
+5. 轮班 Meta 仅提供一般 CVD 终点；需要直接 SCA/SCD 职业队列/病例对照及潜在健康工人效应评估。
