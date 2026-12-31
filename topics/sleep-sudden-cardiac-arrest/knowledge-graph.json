@@ -208,6 +208,20 @@
       "title": "OSA 两篇 Meta 的终点与研究集合差异",
       "evidence_level": "全文与补充材料逐项对账",
       "source_status": "至少6项可确认原始研究重叠；结局口径不同，非直接矛盾"
+    },
+    {
+      "id": "P023",
+      "type": "primary_study",
+      "title": "Gami 2005 OSA 与心源性猝死昼夜时间分布",
+      "evidence_level": "112 名已发生心源性猝死病例；病例时间分布",
+      "source_status": "OSA 组夜间发生比例较高；不是人群绝对风险队列"
+    },
+    {
+      "id": "P024",
+      "type": "primary_study",
+      "title": "Kerns 2018 透析患者 OSA 与 SCD 前瞻性队列",
+      "evidence_level": "558 人、16 例 SCD；特殊高危临床人群",
+      "source_status": "HR 3.28；事件少、区间宽、模型敏感"
     }
   ],
   "edges": [
@@ -355,6 +369,26 @@
       "source": "E03",
       "target": "O03",
       "relation": "限制 OSA—SCD 证据合并解释；不支持直接因果结论"
+    },
+    {
+      "source": "P023",
+      "target": "O03",
+      "relation": "直接 SCD 病例时间分布；不估计 OSA 人群绝对风险"
+    },
+    {
+      "source": "P024",
+      "target": "O03",
+      "relation": "透析人群直接 SCD 观察性队列；不能外推一般人群"
+    },
+    {
+      "source": "P023",
+      "target": "E01",
+      "relation": "同时纳入 Heilbrunn 2021 和 Zou 2025 Meta"
+    },
+    {
+      "source": "P024",
+      "target": "E01",
+      "relation": "同时纳入 Heilbrunn 2021 和 Zou 2025 Meta"
     }
   ],
   "reading_paths": [
@@ -484,6 +518,18 @@
       "name": "OSA 两篇 Meta 终点与原始研究交叉对账",
       "nodes": [
         "S04",
+        "E01",
+        "E02",
+        "E03",
+        "O03"
+      ]
+    },
+    {
+      "id": "Q16",
+      "name": "OSA—SCD 两项关键重叠原始研究：Gami 2005 与 Kerns 2018",
+      "nodes": [
+        "P023",
+        "P024",
         "E01",
         "E02",
         "E03",
