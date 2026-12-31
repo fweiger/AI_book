@@ -35,3 +35,8 @@
 | C019 | 夜班、晚班和频繁超长工作日与 SCA 有关联 | PARTIAL_SUPPORT | 韩国 CAPTURES 2024 病例对照匹配 1,352 对，晚班、夜班和每月 >10 小时工作日频次均与 SCA 病例状态相关；职业暴露自报、匹配变量有限，不能直接推出因果或单次夜班风险。 |
 | C020 | 睡眠时长与规律性组合已被证明影响猝死 | NOT_ESTABLISHED | 韩国 Ansung–Ansan 9,641 人队列中，睡眠时长/规律性组合与全因死亡有关，但调整后 MACE 组合结果未显著；CVD 死亡虽编码包含 I46/R96，未单独报告 SCD/SCA 效应。 |
 | C021 | 短/长睡眠通过心室复极不稳定性提高 SCD 风险 | MECHANISTIC_INTERMEDIATE_SUPPORT_ONLY | SHHS 1,123 人研究发现短/长睡眠与 QTVI 较高相关，QTVI 与全因死亡相关；本研究没有 SCD 终点，不能将中间表型和全因死亡拼接成已证实的 SCD 因果链。 |
+
+| C022 | 长期夜班工作与一般 CVD 风险增加相关 | SUPPORT_FOR_GENERAL_CVD_NOT_SCD | Xi 2025 Meta 纳入 23 项队列，夜班与 CVD 事件 RR 1.13、CVD 死亡 RR 1.27，并有年限剂量反应；不含 SCD 专项合并效应，不能外推普通人偶尔晚睡。 |
+| C023 | 社会时差在睡眠时长之外与 CVD 发生相关 | PARTIAL_SUPPORT_FOR_GENERAL_CVD_NOT_SCD | Kumar 2026 UK Biobank 51,562 人腕式加速度计队列：≥2 h social jetlag 与复合 CVD HR 1.30；终点包括 MI/IHD/心衰/卒中/AF，不含 SCD。weekday/weekend 是社会时程代理，未直接测量内源性相位，且非标准工作日/休息日。 |
+| C024 | 中国社区 SCA 具有早晨高峰、夜间低谷 | SUPPORT_FOR_EVENT_TIME_PATTERN | Yao 2024 10,210 例社区 SCA 记录显示 08:00–11:59 高峰、00:00–03:59 低谷；2026 勘误仅修正女性 16:00–19:59 的文字方向，主要男女共同时间模式不变。该命题是病例事件时间分布，不是睡眠时点暴露效应。 |
+| C025 | OSA 与猝死/心源性死亡的证据方向一致且确定 | CONFLICTING_EVIDENCE | 2021 Meta 对 all-cause sudden death 与 cardiovascular mortality 报告正相关；2025 严格 SCD Meta 的总体合并 OR 不显著且高度异质。两篇结局定义、纳入研究和调整方法不同，需做逐研究映射，不能简单择一。 |
