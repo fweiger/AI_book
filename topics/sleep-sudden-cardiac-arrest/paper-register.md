@@ -44,7 +44,16 @@
 | P011 | Ramireddy A, Chugh HS, Reinier K, et al. Sudden cardiac death during nighttime hours. *Heart Rhythm*. 2021;18(5):778–784. DOI: 10.1016/j.hrthm.2020.12.035. PMID: 33482388. | Oregon Sudden Unexpected Death Study 人群基础病例系列；4,126 例 SCD，夜间定义为 22:00–06:00；918 例（22.3%）发生于夜间。 | 女性比男性更常发生夜间 SCD（25.4% vs 20.6%）。多变量分析：女性 OR 1.3（1.1–1.5）；与嗜睡/呼吸抑制相关药物 OR 1.2（1.1–1.4）；COPD/哮喘 OR 1.4（1.1–1.6），均与夜间相对日间 SCD 相关。 | FULL_TEXT_READ（期刊全文/摘要与表格）；研究比较的是已发生 SCD 病例中的夜间与日间特征，不是夜班/晚睡人群与规律睡眠人群的发生率比较。不能据此推断“夜间睡觉本身导致猝死”。药物关联也可能受基础疾病和适应证混杂。 | [Heart Rhythm full text](https://www.heartrhythmjournal.com/article/S1547-5271(21)00036-9/fulltext) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33482388/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8096654/) |
 
 
-## F. 权威指南 / 科学声明
+
+## F. NHLBI 专家研讨会报告（昼夜节律与 SCD）
+
+| ID | 文件 | 机构 / 内容 | 当前审查 | 来源 |
+|---|---|---|---|---|
+| G005 | Understanding Circadian Mechanisms of Sudden Cardiac Death: A Report From the NHLBI Workshop, Part 1: Basic and Translational Aspects. *Circ Res*. 2022. | NHLBI 专家研讨会报告，梳理内源性细胞生物钟、心肌代谢、炎症、神经体液调节、电生理及昼夜节律紊乱如何影响致心律失常触发因素（triggers）与心肌易感底物（substrate）。强调心脏各组织存在自主分子时钟，行为、环境和内源性节律可能共同形成 24 小时风险模式。 | FULL_TEXT_READ（PMC 全文）；属于机制与转化研究综述/研讨会报告，不是单一临床队列，也不提供晚睡导致 SCD 的直接风险估计。 | [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8815462/) |
+| G006 | Understanding Circadian Mechanisms of Sudden Cardiac Death: A Report From the NHLBI Workshop, Part 2: Population and Clinical Considerations. *Circ Arrhythm Electrophysiol*. 2021;14:e010190. DOI: 10.1161/CIRCEP.121.010190. | NHLBI 专家研讨会报告，讨论人群昼夜节律、SCD 时间分布、临床易感人群和研究方法学。强调需要区分外部环境时间、行为睡眠/活动时间和内源性生物钟，并推进对心脏时钟、节律错位及临床风险标志物的研究。 | 官方期刊全文可访问；本轮已核对报告定位与摘要/章节，详细章节级提取待完成。属于专家研讨会报告，不是临床实践指南或对固定 bedtime 的建议。 | [Circulation: Arrhythmia and Electrophysiology](https://www.ahajournals.org/doi/full/10.1161/CIRCEP.121.010190) |
+
+
+## G. 权威指南 / 科学声明
 
 | ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
 |---|---|---|---|---|---|
