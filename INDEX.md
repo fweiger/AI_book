@@ -34,6 +34,7 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 
 | ID | 核心研究问题及权威入口 | 研究文件 / 审核入口 | 索引状态 |
 | --- | --- | --- | --- |
+| TOPIC-022 | [睡眠与心源性猝死：睡眠时长、昼夜节律与心血管事件的证据链 #157](https://github.com/fweiger/AI_book/issues/157) | [专题研究分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-022/sleep-sudden-cardiac-arrest-20261231/topics/sleep-sudden-cardiac-arrest/) · [论文登记](https://github.com/fweiger/AI_book/blob/topic/TOPIC-022/sleep-sudden-cardiac-arrest-20261231/topics/sleep-sudden-cardiac-arrest/paper-register.md) | `ISSUE · EVIDENCE_REGISTER_SEEDED` |
 | TOPIC-005 | [英国如何失去世界霸权？战争债务、英镑、美元流动性与战略收缩 #20](https://github.com/fweiger/AI_book/issues/20) | [研究草稿 PR #21](https://github.com/fweiger/AI_book/pull/21) · [入库文档](topics/uk-us-public-debt-history/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-006 | [金融 AI 的真实能力边界：可信数据、建模、Agent 与可验证预测 #22](https://github.com/fweiger/AI_book/issues/22) | [研究草稿 PR #23](https://github.com/fweiger/AI_book/pull/23) · [入库文档](topics/financial-ai-data-to-decision/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-007 | [GitHub × Claude Code / Codex：真实开源项目与可复制工程实践 #26](https://github.com/fweiger/AI_book/issues/26) | Issue 内持续整理 | `ISSUE` |
