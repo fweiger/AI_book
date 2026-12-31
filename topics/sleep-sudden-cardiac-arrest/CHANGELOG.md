@@ -22,3 +22,12 @@
 - 新增韩国 Ansung–Ansan 长期睡眠健康队列及 SHHS QTVI 电生理中间表型研究。
 - 扩展 paper-register、claims、knowledge graph、reading path、README 和 session。
 - 强化 SCD/SCA、CVD/MACE、全因死亡和电生理替代/中间表型之间的终点边界。
+
+## 0.4.0 — 2026-12-31
+
+- 新增夜班工作与一般 CVD 的 23 队列剂量反应 Meta（Xi 2025）。
+- 新增 UK Biobank 51,562 人客观 social jetlag 与复合 CVD 队列（Kumar 2026），完成 PMC 全文核查。
+- 新增中国社区 10,210 例 SCA 昼夜时间分布研究（Yao 2024），并记录 2026-12-10 勘误。
+- 新增 OSA sudden death 2021 Meta，与 2025 SCD 专项 Meta 建立终点口径差异台账。
+- 新增 claims C022–C025、knowledge graph 新节点、session 与 screening log 更新。
+- 研究来源登记扩展至 22 项；正式多数据库检索仍未完成，不以探索性检索替代。
