@@ -146,3 +146,50 @@ Martínez-García 在 Table 1 中非 OSA 对照组为 0，但 Figure 2 仍出现
 
 这两项原始研究说明：OSA—SCD 文献中既有“病例发生时间”研究，也有特殊高危临床队列。若把它们与一般人群队列混在一个总体效应中，临床可解释性会下降。
 
+
+## 9. 重要更正：2025 Meta 的 CPAP 亚组正文与 Fig.4 不一致
+
+此前摘要只转录了正文叙述的数字，没有并列核对 Fig.4 森林图表格。进一步核对 Springer 正式全文与 PMC PDF 后，发现论文内部存在实质性报告不一致：
+
+| 项目 | 正文叙述 | Fig.4 表格 |
+|---|---:|---:|
+| CPAP-treated pooled OR | 1.55（0.07–32.47），p=0.23 | 3.87（0.42–35.81）；图表中两项研究分别为 Korostovtseva 11.09（0.42–290.62）与 Martínez-García 1.55（0.07–32.47） |
+| Untreated pooled OR | 3.87（1.09–13.81），p=0.04 | 3.31（1.09–10.08）；图表三项研究分别为 Korostovtseva 5.28、Wang 3.38、Martínez-García 1.66 |
+| 亚组差异 | Qb=0.02，p=0.90 | Fig.4 表格同样为 Qb=0.02，p=0.90 |
+
+因此，1.55（0.07–32.47）实际也是 Fig.4 中 Martínez-García 的单项估计；正文把它写成 CPAP 合并估计，而 Fig.4 表格给出另一个 pooled OR。未治疗组的正文合并估计也与 Fig.4 表格不同。
+
+**处理原则：**
+- 不自行猜测哪一组 pooled OR 是作者的真实计算结果。
+- 正文与 Fig.4 分别登记为不同报告值，并标记 REPORTING_DISCREPANCY。
+- CPAP 亚组只有两项研究，置信区间极宽；即使采用任一报告值，也不能推断 CPAP 有因果保护作用。
+- 亚组差异检验 p=0.90，不能认为治疗与未治疗亚组效应存在统计学差异。
+- 正式引用该 Meta 的治疗亚组时，应注明原文内部数字不一致，并等待作者更正或原始数据复算。
+
+## 10. 14 项纳入研究与 12 项主森林图的口径
+
+进一步核对正式全文：
+- PRISMA 流程与正文称 14 项研究纳入综述，并称纳入 qualitative and quantitative synthesis。
+- Table 1 列 14 项研究。
+- Fig.2 主森林图实际列出 12 项研究。
+- Noheria 2013 与 Sweed 2019 在 Table 1，但不在 Fig.2 主森林图。
+- 论文没有明确解释这两项为何未进入 Fig.2 主合并。
+
+所以不能把此前“14 项定性、12 项定量”的推断当作论文明确说明。当前应登记为**研究纳入数量与主森林图研究数存在未解释差异**。
+
+## 11. 新增 Jung 2023：OSA 与 CAD 的交互作用
+
+Jung E, Ryu HH, Ro YS, Cha KC, Shin SD, Hwang SO. Interactions between Sleep Apnea and Coronary Artery Disease on the Incidence of Sudden Cardiac Arrest: A Multi-Center Case-Control Study. *Yonsei Med J*. 2023;64(1):48–53. DOI: 10.3349/ymj.2022.0417. PMID: 36579379. PMCID: PMC9826959.
+
+- 韩国 CAPTURES-II 前瞻性多中心病例对照研究；SCA 病例与社区对照 1:1 匹配年龄、性别和居住地。
+- 睡眠呼吸暂停总体与 SCA：AOR 1.54（1.16–2.03）。
+- CAD 与 SCA：AOR 3.94（2.50–6.18）。
+- 无 CAD 人群中睡眠呼吸暂停 AOR 1.62（1.21–2.17）。
+- 有 CAD 人群中 AOR 0.56（0.20–1.53），不显著。
+- 这是交互/分层分析的观察性病例对照结果。不能将 CAD 亚组不显著解释为 CAD 对 OSA 有保护作用；需核查交互项、OSA 定义（既往病史而非统一 PSG）、病例对照抽样和残余混杂。
+- 该研究是 SCA（可复苏或未复苏的心脏骤停相关病例）证据，不应与仅死亡的 SCD 终点混为一谈。
+
+来源：
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/36579379/
+- PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9826959/
+- DOI: https://doi.org/10.3349/ymj.2022.0417
