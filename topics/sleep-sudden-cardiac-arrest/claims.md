@@ -40,3 +40,8 @@
 | C023 | 社会时差在睡眠时长之外与 CVD 发生相关 | PARTIAL_SUPPORT_FOR_GENERAL_CVD_NOT_SCD | Kumar 2026 UK Biobank 51,562 人腕式加速度计队列：≥2 h social jetlag 与复合 CVD HR 1.30；终点包括 MI/IHD/心衰/卒中/AF，不含 SCD。weekday/weekend 是社会时程代理，未直接测量内源性相位，且非标准工作日/休息日。 |
 | C024 | 中国社区 SCA 具有早晨高峰、夜间低谷 | SUPPORT_FOR_EVENT_TIME_PATTERN | Yao 2024 10,210 例社区 SCA 记录显示 08:00–11:59 高峰、00:00–03:59 低谷；2026 勘误仅修正女性 16:00–19:59 的文字方向，主要男女共同时间模式不变。该命题是病例事件时间分布，不是睡眠时点暴露效应。 |
 | C025 | OSA 与猝死/心源性死亡的证据方向一致且确定 | CONFLICTING_EVIDENCE | 2021 Meta 对 all-cause sudden death 与 cardiovascular mortality 报告正相关；2025 严格 SCD Meta 的总体合并 OR 不显著且高度异质。两篇结局定义、纳入研究和调整方法不同，需做逐研究映射，不能简单择一。 |
+
+| C026 | Heilbrunn 2021 与 Zou 2025 OSA Meta 得出直接矛盾的 SCD 结论 | NOT_A_DIRECT_CONTRADICTION | Heilbrunn 2021 的主要终点为 all-cause sudden death，次要终点为 CVD mortality；Zou 2025 以 SCD 为主终点并排除多篇未明确心源性归因的研究。两篇有 6 项可确认原始研究重叠，但结局口径和纳入集合不同，不能将 RR 1.74 与 OR 1.41 直接比较。 |
+| C027 | 2025 OSA-SCD Meta 的摘要、正文纳入数量和主森林图样本完全一致 | REPORTING_DISCREPANCY | Zou 2025 摘要称 12 项研究、527,069 人；正文 Table 1 列 14 项，Figure 2 主森林图列 12 项，Table 1 总样本数与摘要 527,069 对应。Noheria 2013、Sweed 2019 在 Table 1 但未进入主森林图。需保留内部数量口径不一致，不自行推定作者意图。 |
+| C028 | OSA 与 SCD 的 CPAP 保护作用已被 Meta 证实 | NOT_ESTABLISHED | Zou 2025 CPAP 亚组仅 2 项研究，OR 1.55（0.07–32.47），极不精确；治疗与未治疗亚组差异检验 p=0.90。未治疗亚组 OR 3.87 不能证明 CPAP 因果保护。 |
+| C029 | OSA 与 SCD 的调整后关联已被可靠排除 | NOT_ESTABLISHED | Zou 2025 调整后合并仅 3 项研究，aOR 0.90（0.17–1.98），I²=95.95%；区间宽且异质性极高，既不能确认风险增加，也不能排除有临床意义的效应。 |
