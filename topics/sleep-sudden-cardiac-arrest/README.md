@@ -60,6 +60,7 @@
 上述为首轮摘要级证据地图，全文方法学审查和证据等级仍待完成。
 
 ## 目录导航
+- [OSA 两篇 Meta 的逐篇对账](osa-meta-crosswalk.md)
 - [正式检索策略](search-strategy.md)
 - [检索与筛选日志](screening-log.md)
 
