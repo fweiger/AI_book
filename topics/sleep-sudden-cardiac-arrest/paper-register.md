@@ -53,7 +53,16 @@
 | G006 | Understanding Circadian Mechanisms of Sudden Cardiac Death: A Report From the NHLBI Workshop, Part 2: Population and Clinical Considerations. *Circ Arrhythm Electrophysiol*. 2021;14:e010190. DOI: 10.1161/CIRCEP.121.010190. | NHLBI 专家研讨会报告，讨论人群昼夜节律、SCD 时间分布、临床易感人群和研究方法学。强调需要区分外部环境时间、行为睡眠/活动时间和内源性生物钟，并推进对心脏时钟、节律错位及临床风险标志物的研究。 | 官方期刊全文可访问；本轮已核对报告定位与摘要/章节，详细章节级提取待完成。属于专家研讨会报告，不是临床实践指南或对固定 bedtime 的建议。 | [Circulation: Arrhythmia and Electrophysiology](https://www.ahajournals.org/doi/full/10.1161/CIRCEP.121.010190) |
 
 
-## G. 权威指南 / 科学声明
+
+## G. 心脏骤停昼夜分布与昼夜节律机制研究
+
+| ID | 文献 | 设计 / 样本 | 主要发现 | 当前审查 | 来源 |
+|---|---|---|---|---|---|
+| P012 | Ni Y-M, Rusinaru C, Reinier K, Uy-Evanado A, Chugh H, Stecker EC, Jui J, Chugh SS. Unexpected Shift in Circadian and Septadian Variation of Sudden Cardiac Arrest: The Oregon Sudden Unexpected Death Study. *Heart Rhythm*. 2019;16(3):411–415. DOI: 10.1016/j.hrthm.2018.08.034. PMID: 30193852. | 美国 Oregon SUDS 社区前瞻性研究；2002–2014 年 2,631 例有 EMS 呼叫时间的 SCA，其中 1,535 例为目击事件，主要分析使用目击病例以提高时间准确性。 | 目击 SCA 病例中未观察到传统预期的早晨高峰；00:00–06:00 仅占 13.9%。无周一高峰，周日出现低谷。既往睡眠呼吸暂停病例亚组没有观察到夜间低谷（circadian distribution p=0.39），但研究并非为评估睡眠呼吸障碍风险而设计。 | FULL_TEXT_READ；直接 SCA 终点的事件时间分布研究。它研究的是病例发生时刻，不是个体睡眠时点或作息规律性的暴露队列；睡眠呼吸暂停亚组结果属于探索性线索，不是独立风险估计。研究缺少详细睡眠-工作时程和工作时长数据。 | [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6399053/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/30193852/) · [DOI](https://doi.org/10.1016/j.hrthm.2018.08.034) |
+| P013 | Hayter EA, Wehrens SMT, Van Dongen HPA, et al. Distinct circadian mechanisms govern cardiac rhythms and susceptibility to arrhythmia. *Nature Communications*. 2021;12:2472. DOI: 10.1038/s41467-021-22788-8. PMID: 33931651. PMCID: PMC8087694. | 人体实验 + 小鼠机制研究；人体研究包括受控睡眠/觉醒、持续清醒及轮班式睡眠时相改变；动物研究结合 ECG telemetry、心脏/中枢时钟机制。 | 证明中枢自主神经输入与心肌细胞局部时钟对窦房结、房室结和心室电生理有不同贡献；行为常规与睡眠-觉醒时序突然改变时，心脏传导系统可能出现节律输入解耦，并改变心律失常易感性。 | FULL_TEXT_READ；高价值机制与转化研究，但不以临床 SCD/SCA 事件为主要终点。受控实验的样本量较小、实验室条件不等于长期真实世界轮班或晚睡暴露。不能据此估算晚睡人群猝死风险。 | [Nature Communications](https://www.nature.com/articles/s41467-021-22788-8) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8087694/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33931651/) |
+
+
+## H. 权威指南 / 科学声明
 
 | ID | 文件 | 机构 / 年份 | 关键内容 | 当前审查 | 来源 |
 |---|---|---|---|---|---|
