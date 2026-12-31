@@ -29,3 +29,9 @@
 | C015 | 睡眠-觉醒时间突然改变可影响心脏电生理节律同步 | MECHANISTIC_SUPPORT | Hayter 2021 人体受控实验与小鼠机制研究显示中枢自主神经输入和心肌局部时钟对传导系统的贡献不同，行为常规突然改变可导致节律输入解耦并改变心律失常易感性；未证明真实世界晚睡导致 SCD 的临床风险大小。 |
 
 | C016 | 仅凭钟表时间或自报 bedtime 就能确定个体昼夜节律相位 | NOT_ESTABLISHED | AHA 2026 科学声明指出目前没有被普遍验证的人体器官特异性昼夜相位测量方法，也没有标准化的 circadian disruption/desynchrony 定义；必须区分行为时间、环境 zeitgeber 与内源性节律。 |
+
+| C017 | 睡眠规律性与多种心代谢/事件性 CVD 风险相关 | SUPPORT_FOR_GENERAL_CVD_NOT_SCD | Kalkanis 2025 系统综述纳入 59 项研究，认为睡眠时点不规律与事件性 CVD 有中等确定性方向一致证据；异质性阻止 Meta 分析，且没有 SCD 专项合并效应。 |
+| C018 | rest–activity 节律碎片化/振幅降低与 CVD 死亡相关 | PARTIAL_SUPPORT_FOR_CVD_MORTALITY | Chang 2026 Meta 分析纳入 7 项研究、109,365 人，IV 与全因死亡/CVD 患病相关，RA 与 CVD 死亡相关；不是 SCD 专项终点，且每项结局研究数量少，发表偏倚检验能力不足。 |
+| C019 | 夜班、晚班和频繁超长工作日与 SCA 有关联 | PARTIAL_SUPPORT | 韩国 CAPTURES 2024 病例对照匹配 1,352 对，晚班、夜班和每月 >10 小时工作日频次均与 SCA 病例状态相关；职业暴露自报、匹配变量有限，不能直接推出因果或单次夜班风险。 |
+| C020 | 睡眠时长与规律性组合已被证明影响猝死 | NOT_ESTABLISHED | 韩国 Ansung–Ansan 9,641 人队列中，睡眠时长/规律性组合与全因死亡有关，但调整后 MACE 组合结果未显著；CVD 死亡虽编码包含 I46/R96，未单独报告 SCD/SCA 效应。 |
+| C021 | 短/长睡眠通过心室复极不稳定性提高 SCD 风险 | MECHANISTIC_INTERMEDIATE_SUPPORT_ONLY | SHHS 1,123 人研究发现短/长睡眠与 QTVI 较高相关，QTVI 与全因死亡相关；本研究没有 SCD 终点，不能将中间表型和全因死亡拼接成已证实的 SCD 因果链。 |
