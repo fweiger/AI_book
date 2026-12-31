@@ -14,3 +14,11 @@
 - 新增 AHA 2026 时间点作为心血管/肾脏研究生物变量的科学声明。
 - 更新 claims、knowledge graph、knowledge map、reading path 和 session。
 - 研究明确区分事件时间分布、睡眠行为暴露和心脏局部时钟机制，避免相互替代。
+
+## 0.3.0 — 2026-12-31
+
+- 新增睡眠规律性系统综述（59 项研究）及 2026 RAR Meta（109,365 人）。
+- 新增韩国 CAPTURES 职业班次与 SCA 病例对照研究。
+- 新增韩国 Ansung–Ansan 长期睡眠健康队列及 SHHS QTVI 电生理中间表型研究。
+- 扩展 paper-register、claims、knowledge graph、reading path、README 和 session。
+- 强化 SCD/SCA、CVD/MACE、全因死亡和电生理替代/中间表型之间的终点边界。
