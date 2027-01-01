@@ -138,6 +138,27 @@ NASA 公开说明提供三个正例：ISS036-E-22863（闪电）、ISS044-E-4521
 [AI_Tools/rare-event-discovery/v0.1.0](https://drive.google.com/drive/folders/1q-3YMde296XKe36G9gtFuXGSiKRVAB3U)；
 [AI_Results/AI_BOOK-160/RARE-EVENT-DISCOVERY/RUN-20270101-211410](https://drive.google.com/drive/folders/1W1EmaED2m8dsAEZfC8BeThXWd65X9zHi)。
 
+## 2027-01-01 扩展至16个非 Apollo 事件候选（80张序列图像）
+
+在 8 个事件样本基础上，新增 8 个 NASA Gateway 的 ML LIGHTNING 标签候选，当前共 16 个事件帧、64 张邻帧、80 张图像：
+- Caption tier：5 个，有明确 NASA caption。
+- Manual-feature tier：3 个，NASA 人工 Features 字段，无描述性 caption。
+- ML-feature tier：8 个，NASA 的机器学习特征标签，不是独立人工真值。
+
+### 每个事件所在五帧组内排序
+
+| Tier | 事件数 | 局部残差 p99.9 Top-1 / Top-3 | 连通域 t20 Top-1 / Top-3 | 连通域 t40 Top-1 / Top-3 |
+|---|---:|---:|---:|---:|
+| Caption | 5 | 1/5 / 3/5 | 4/5 / 5/5 | 5/5 / 5/5 |
+| Manual-feature | 3 | 1/3 / 2/3 | 1/3 / 2/3 | 1/3 / 1/3 |
+| ML-feature | 8 | 1/8 / 2/8 | 6/8 / 6/8 | 6/8 / 6/8 |
+
+时序残差在小图统一到 320×214 后：caption tier Top-1 2/5、Top-3 3/5；manual-feature tier Top-1 0/3、Top-3 3/3；ML-feature tier 6 个可配准样本 Top-1 2/6、Top-3 4/6，另有 2 个配准失败未计作负例。
+
+**证据边界：** ML-feature 标签来自 NASA 自身机器学习，不能当作独立人工真值；manual-feature 证据弱于 caption；所有特征/阈值仍为标签后探索，非预注册盲测。阈值40的 caption tier 5/5 Top-1 可能严重过拟合。邻帧不保证严格无事件。不能外推为跨任务总体 Recall。
+
+16事件的来源清单、特征表、时序表和摘要已归档至 [Drive RUN-20270101-211410](https://drive.google.com/drive/folders/1W1EmaED2m8dsAEZfC8BeThXWd65X9zHi)，新增5个文件独立MD5核验 PASS。
+
 ## 当前证据边界
 
 - Opus 5.6 实际 Token、调用次数、扫描图片数、GPU/CPU、耗时、费用：UNKNOWN。
