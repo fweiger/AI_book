@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "topic_version": "0.2.1",
+  "topic_version": "0.2.2",
   "topic_id": "TOPIC-022",
   "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
   "source_level": "Apollo 8 870张、ISS067随机100张及3个NASA已标注事件序列已在Colab运行；统一预处理Apollo 2%预算3/3已知目标命中；跨任务仅3正例，通用召回仍UNKNOWN",
@@ -26,14 +26,14 @@
       "title": "廉价视觉异常排序",
       "type": "algorithm",
       "evidence_level": "PARTIAL / exploratory",
-      "source_status": "Apollo 870张统一预处理2%预算78候选、3/3已知目标；非Apollo 8事件样本显示连通域特征有潜力，但标签后探索。"
+      "source_status": "Apollo 870张统一预处理2%预算78候选、3/3已知目标；16个非Apollo事件候选显示高亮连通域特征有潜力，但阈值为标签后探索。"
     },
     {
       "id": "R04",
       "title": "连续帧与事件簇关联",
       "type": "temporal_spatial",
       "evidence_level": "PARTIAL / exploratory",
-      "source_status": "8个非Apollo五帧序列；caption tier序列残差Top-1 2/5、Top-3 3/5；manual-feature tier Top-3 3/3。仍有曝光/配准域差异。"
+      "source_status": "16事件序列时序正残差：caption tier Top-1 2/5、Top-3 3/5；manual-feature tier Top-3 3/3；ML tier 6个成功配准样本Top-1 2/6、Top-3 4/6，2个配准失败。"
     },
     {
       "id": "R05",
@@ -61,7 +61,7 @@
       "title": "跨任务与跨相机泛化",
       "type": "evaluation",
       "evidence_level": "PARTIAL / exploratory",
-      "source_status": "8个非Apollo事件帧、32张邻帧、40张图像；5个caption tier、3个manual-feature tier。特征/阈值后验探索，留任务/留相机泛化尚未验收。"
+      "source_status": "16个非Apollo事件候选、64张邻帧、80张图像：5 caption、3 manual-feature、8 NASA ML-feature。ML标签非独立真值；标签后探索，留任务/留相机泛化未验收。"
     }
   ],
   "edges": [
@@ -167,7 +167,9 @@
     "Apollo开发集的已知目标帧必须从调参中隔离；跨任务盲测必须使用非Apollo独立数据",
     "Apollo 2%预算命中3/3是在已知目标标签条件下校准，不得称为独立盲测",
     "三例非Apollo事件的Top-K仅为探索性结果，不得外推为通用召回率",
-    "8事件样本特征/阈值为标签后探索，不能作为预注册盲测或通用Recall"
+    "8事件样本特征/阈值为标签后探索，不能作为预注册盲测或通用Recall",
+    "NASA ML-feature tier不是独立人工真值，不得与caption tier混合估计总体Recall",
+    "16事件候选仍为标签后探索，不是预注册盲测"
   ],
   "claim_index": "claims.md (C001-C004)",
   "reading_path": "reading-path.md"
