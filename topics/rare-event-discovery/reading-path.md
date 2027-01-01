@@ -4,7 +4,9 @@
 1. NASA Gateway Search Photos：确认 AS08、Photo ID、帧范围检索能力。
 2. NASA Photos Database API 文档：核对 frames/images/nadir/mlfeat/mlcoord 字段和下载 URL 规则。
 3. NASA Apollo 8 Photography Analysis 与 Apollo Flight Journal：逐帧核对胶卷、序列和任务记录。
-4. ApolloSpace Magazine 16/A 与 LPI Apollo Image Atlas：构建独立影像清单。
+4. [March to the Moon Apollo gallery](https://tothemoon.im-ldi.com/gallery/Apollo)：核实 Apollo 8 Hasselblad 500EL 70mm 的 870 张任务级影像目录。
+5. [March to the Moon About the Scans](https://tothemoon.im-ldi.com/about)：核实 raw scan 与 processed derivative 的分辨率、位深、体量和许可边界。
+6. ApolloSpace Magazine 16/A 与 LPI Apollo Image Atlas：构建胶卷级 75 张子集清单。
 
 ## 第二阶段：算法来源
 - 图像质量/曝光归一化、局部对比度、饱和区域与连通域检测。

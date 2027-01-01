@@ -30,13 +30,18 @@
 
 两条路线不得混用一个 Recall 结果。
 
-## Apollo 8 最小基准
+## Apollo 8 最小基准与真实搜索空间
 
+- [March to the Moon 的 Apollo 相机目录](https://tothemoon.im-ldi.com/gallery/Apollo)列出 Apollo 8 Hasselblad 500EL 70mm 影像 **870 张**；这才是本专题第一阶段的完整任务级盲筛选集。
+- 全局检索页显示 **25,800 条目录记录**，覆盖 Mercury、Gemini、Apollo 等任务；这是元数据记录数，不是下载文件数或原始字节量。
 - 目标序列：AS08-16-2650、AS08-16-2651、AS08-16-2652。
-- ApolloSpace 的 Magazine 16/A 页面列出 75 张彩色照片，编号范围 2581–2658；75 张数量与总字节量仍需下载清单后核实。
-- 公开原图为 4400×4600；已查到的单张文件约 1.84 MB。整卷约 135 MB 只是粗估，不是实测。
-- NASA Gateway 可选 AS08 任务并支持 Mission-Roll-Frame / 帧范围检索；NASA Photos Database API 文档公开了 frames、images、nadir、mlfeat、mlcoord 等表。
-- 不能因为目标三帧已知就只筛这三张；最小实验必须对整卷候选集盲排序，才能计算 Top-K。
+- ApolloSpace Magazine 16/A 画廊列出 75 张彩色照片，编号范围 2581–2658；这是 870 张 Apollo 8 影像中的一个胶卷子集，不应误认为 Apollo 8 全部影像。
+- NASA/JSC 的 About the Scans 说明：全项目约 20,000 张 Hasselblad 照片已扫描；Apollo 原始扫描使用 Leica DSW700，最高约 200 pixels/mm、14-bit A/D。Metric 原始扫描约 1.3 GB/帧，Panoramic 为约 1.9 GB/瓦片且每图 8 瓦片；这些是不同相机系统，不能套用到 Hasselblad。
+- Hasselblad 原始扫描的逐文件字节数尚未从目录导出。网上约 1.84 MB 的 4400×4600 图像属于公开派生/压缩文件，不可用来估算原始扫描容量。
+- NASA/JSC 原始扫描被说明为 public domain；ASU 派生/处理图像另有使用限制。需要进行图像处理时优先取得 raw scan，并记录具体文件类型与许可。
+- NASA Gateway 可选 AS08 任务并支持 Mission-Roll-Frame / 帧范围检索；NASA Photos Database API 文档公开 frames、images、nadir、mlfeat、mlcoord 等表。
+- 实验顺序：先对 870 张 Apollo 8 Hasselblad 影像做 metadata-only 与低分辨率 cheap-CV 盲排序；75 张 Magazine 16/A 用作第二个更小的胶卷级复现集；最后放大到全 Apollo 约 20,000 张 Hasselblad 影像。
+- 不能因为目标三帧已知就只筛这三张；Top-K 必须在完整 870 张任务级集合上计算。
 
 ## 数据源入口
 
@@ -44,7 +49,10 @@
 - [NASA Photos Database API](https://eol.jsc.nasa.gov/SearchPhotos/PhotosDatabaseAPI/)：元数据、图像文件路径/尺寸/字节数、已有 ML 特征和坐标字段。API key 免费申请但需邮件申请；网页检索可先用于目录核对。
 - [NASA Apollo 8 摄影分析报告](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/pdf/as08-analysis_photography_visual_obs.pdf)：官方胶卷/帧号及摄影记录。
 - [Apollo Flight Journal Magazine 16/A 索引](https://www.apollojournals.org/afj/ap08fj/photos/16-a.html)：逐帧目录。
-- [ApolloSpace Magazine 16/A 图像集](https://apollospace.com/images/apollo-missions/apollo-8/apollo-8-magazine-16a/)：画廊及整卷下载入口。
+- [March to the Moon — Apollo 相机/任务目录](https://tothemoon.im-ldi.com/gallery/Apollo)：Apollo 8 Hasselblad 500EL 70mm 870 张影像目录。
+- [March to the Moon — 全局影像检索](https://tothemoon.im-ldi.com/search?page=249)：全局目录分页，显示 25,800 条记录。
+- [March to the Moon — 原始胶片扫描说明与许可](https://tothemoon.im-ldi.com/about)：扫描设备、分辨率、位深、原始文件体量边界及使用政策。
+- [ApolloSpace Magazine 16/A 图像集](https://apollospace.com/images/apollo-missions/apollo-8/apollo-8-magazine-16a/)：目标 75 张彩色照片的胶卷级子集。
 - [LPI Apollo Image Atlas：EARTH 检索](https://www.lpi.usra.edu/resources/apollo/search/descrip/?search=earth&startrow=141)：历史影像描述索引。
 - [原始研究者公开说明的新闻转述](https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546)：仅披露其要求 Opus 搜索太空地球影像中的核试验迹象；没有 Token/算力/工具链数据。
 
@@ -52,7 +60,7 @@
 
 - Opus 5.6 实际 Token、调用次数、扫描图片数、GPU/CPU、耗时、费用：UNKNOWN。
 - Claude 的内部搜索路径：UNKNOWN；不把我们的算法设计写成作者真实实现。
-- Apollo 8 Magazine 16/A 全量文件清单、实际总字节数：NOT_RUN。
+- Apollo 8 870 张 Hasselblad 影像的完整文件清单、raw scan 字节数：NOT_RUN；Magazine 16/A 的 75 张是其子集。
 - 传统视觉筛选、选择性模型调用、候选召回和成本账本：NOT_RUN。
 
 ## 工作入口

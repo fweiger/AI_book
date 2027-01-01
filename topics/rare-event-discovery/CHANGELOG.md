@@ -1,5 +1,12 @@
 # TOPIC-022 · 变更日志
 
+## 0.1.1 — 2027-01-01 数据范围修正
+- 新增 March to the Moon 的任务/相机目录：Apollo 8 Hasselblad 500EL 70mm 为 870 张；全局搜索目录显示 25,800 条记录。
+- 修正 75 张的范围：它是 Magazine 16/A 胶卷子集，不是 Apollo 8 全任务集合；任务级盲筛选基准改为 870 张。
+- 补充 raw scan 与 processed image 区别：Apollo raw scan 采用 Leica DSW700、最高 200 pixels/mm、14-bit；Metric/Panoramic 多 GB 文件体量不能套用于 Hasselblad，后者实际字节数仍待导出。
+- 补充原始 NASA 扫描与 ASU 派生图像的许可差异；图像处理实验优先使用 raw scan。
+- 本轮仍未下载 870 张，也未运行视觉算法。
+
 ## 0.1.0 — 2027-01-01
 - 建立研究专题工作区，关联 AI_book #160。
 - 初步核实 NASA Gateway 支持 AS08 任务与 Photo ID/帧范围检索；NASA Photos Database API 有元数据、图像文件信息和机器学习特征表。
