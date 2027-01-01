@@ -179,6 +179,49 @@ NASA 公开说明提供三个正例：ISS036-E-22863（闪电）、ISS044-E-4521
 
 16事件的清单、特征表、时序表和摘要已归档在 [Drive RUN-20270101-211410](https://drive.google.com/drive/folders/1W1EmaED2m8dsAEZfC8BeThXWd65X9zHi)。
 
+## 2027-01-01 · Spritacular 平台验证 TLE 样本扩展
+
+### 数据源
+发现并使用 [Spritacular 公共 Gallery](https://spritacular.org/gallery) 的公开观测目录。项目政策：[Spritacular Policy](https://spritacular.org/policy)。匿名 Gallery 本轮返回 521 条平台状态为 `verified` 的观测记录、563 个图像记录，覆盖 235 个观测日期、22 个国家代码、86 种相机类型和 255 条故事说明。类别分配数（类别可重叠）：Sprite 481、Elve 32、Halo 25、Secondary Jet 9、Gigantic Jet 9、Blue Jet 7。
+
+**证据口径：** `verified` 是平台审核状态，不等同于 NASA 独立科学真值或完整人工标注。不得把平台状态升级成“科学家确认”。Spritacular 政策要求研究致谢项目和贡献者；实质依赖数据库的研究在发表前应联系项目团队；图片再分发需要单独许可。本轮仅在 Colab 内分析压缩图，未把图片上传 Drive/GitHub，也未再分发图片；归档不含贡献者身份、故事原文或精确坐标。
+
+### 事件去重与30条样本
+按 UTC 时间差不超过 15 分钟、观测坐标距离不超过 300 km、类别至少重叠一项，得到 343 个操作性候选簇。该聚类规则只用于去重辅助，不是科学事件身份判定；部分可读地点文本与坐标字段存在不一致，位置字段需要后续核验。
+
+从不同候选簇中选取 30 条平台 verified 观测，每个本地日期最多一条，全部带故事说明：
+- Sprite 15
+- Secondary Jet 3
+- Gigantic Jet 3
+- Blue Jet 3
+- Elve 3
+- Halo 3
+
+覆盖 30 个不同日期、21 个国家代码、26 种相机类型。30 张压缩图合计 4,967,109 bytes（约 4.74 MiB）。样本是按类别分层的便利样本，不是随机抽样，不能估计总体类别先验。
+
+### 低成本视觉特征诊断
+对压缩图保留宽高比、最长边限制 1600 px，提取灰度高频残差、红/蓝色差、亮度分位数和连通域面积/形状。
+
+| 特征中位数 | Spritacular 30 TLE | ISS067 随机100张异域控制 |
+|---|---:|---:|
+| 红色差 p99.9 | 85.0 | 31.5 |
+| 红色最大连通域面积 | 1,072 px | 88 px |
+| 高频残差 p99.9 | 57.05 | 53.31 |
+| 灰度 p99.9 | 185.51 | 202.88 |
+
+130 张混合样本内的排序诊断：
+- 红色差 p99.9 Top-10：10 张 TLE；Top-20：16 张；Top-30：19 张。
+- 红色连通域面积 Top-10：10 张 TLE；Top-20：16 张；Top-30：20 张。
+- 高频残差 p99.9 Top-10：0 张 TLE；Top-20：3 张；Top-30：7 张。
+
+### 解释边界
+- 红色差和红色连通域在这批样本中呈现更强信号，值得继续验证；单纯亮度/高频残差不稳定。
+- ISS067 控制图是太空拍摄地球照片，与地面夜空相机存在显著域差异，不是同相机负样本。
+- TLE 样本按类别挑选，且阈值/特征是探索性对比，不是预注册盲测；不能报告 Precision、Recall 或未知事件发现概率。
+- 匿名 Gallery API 未向本轮访问提供未验证观测；未获得同相机夜空负样本。
+
+结果归档：[Drive Spritacular 30-event validation](https://drive.google.com/drive/folders/1nLwEss5RHgArd5dskkaF2wmFPNbU_Mx_)。归档只有观测 ID、粗粒度元数据、哈希和派生特征，不含图片文件。
+
 ## 当前证据边界
 
 - Opus 5.6 实际 Token、调用次数、扫描图片数、GPU/CPU、耗时、费用：UNKNOWN。

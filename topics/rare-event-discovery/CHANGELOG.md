@@ -1,5 +1,13 @@
 # TOPIC-022 · 变更日志
 
+## 0.4.0 — 2027-01-01 Spritacular 30条TLE跨相机探索
+- 发现Spritacular公共Gallery匿名API：521条平台verified观测、563个图像记录、235个观测日期、22个国家代码、86种相机类型。
+- 按UTC时间±15分钟、观测坐标≤300km、类别重叠的操作性规则得到343个候选簇；规则仅作去重辅助，非科学事件真值。
+- 选取30条不同日期观测：15 Sprite、3 Secondary Jet、3 Gigantic Jet、3 Blue Jet、3 Elve、3 Halo；覆盖21个国家代码、26种相机类型。下载30张压缩图共4,967,109 bytes，仅在Colab分析。
+- 红色差p99.9中位数85、红色最大连通域面积中位数1072px；100张ISS067异域控制分别为31.5和88px。高频残差没有明显区分能力。
+- 明确30条为类别分层便利样本，ISS067为异域控制；没有同相机夜空负样本，不能估计Precision/Recall。
+- 按Spritacular政策不上传或再分发原图；仅归档观测ID、粗粒度元数据、哈希和派生特征。Drive结果子目录7/7独立MD5核验PASS。
+
 ## 0.2.2 — 2027-01-01 扩展至16个非 Apollo 事件候选
 - 新增8个 NASA Gateway 的 ML LIGHTNING 标签候选，每个配同任务邻帧；累计16个事件帧、64张邻帧、80张图像。
 - 标签分层为5个 caption、3个 manual-feature、8个 ML-feature；明确ML tier不是独立人工真值。

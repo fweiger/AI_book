@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "topic_version": "0.2.2",
+  "topic_version": "0.4.0",
   "topic_id": "TOPIC-022",
   "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
-  "source_level": "Apollo 8 870张、ISS067随机100张及3个NASA已标注事件序列已在Colab运行；统一预处理Apollo 2%预算3/3已知目标命中；跨任务仅3正例，通用召回仍UNKNOWN",
+  "source_level": "Apollo 8 870张、NASA ISS 16事件候选、Spritacular 30条平台verified TLE观测已运行；TLE样本跨21国家代码/26相机；红色差/连通域呈探索性信号；同相机负样本未取得",
   "books": [],
   "related_books": [],
   "nodes": [
@@ -11,29 +11,29 @@
       "id": "R01",
       "title": "数据源发现与可追溯索引",
       "type": "data",
-      "evidence_level": "设计/待实测",
-      "source_status": "全局目录25,800条记录；Apollo 8 Hasselblad 870张；Metric/Panoramic约83.3TB为估算，Hasselblad raw字节量未知"
+      "evidence_level": "PARTIAL",
+      "source_status": "NASA Gateway Lightning caption/feature检索已发现129条相关记录；Spritacular匿名公共Gallery 521条平台verified观测、563图像、235日期、22国家代码、86相机类型。"
     },
     {
       "id": "R02",
       "title": "元数据与时空粗筛",
       "type": "retrieval",
-      "evidence_level": "设计/待实测",
-      "source_status": "任务/相机/胶卷元数据可排除无关相机系统；候选压缩量未实测"
+      "evidence_level": "PARTIAL",
+      "source_status": "Spritacular观测按UTC±15分钟、坐标≤300km、类别重叠操作性去重得到343候选簇；部分文本地点与坐标不一致，规则仅作辅助。"
     },
     {
       "id": "R03",
       "title": "廉价视觉异常排序",
       "type": "algorithm",
       "evidence_level": "PARTIAL / exploratory",
-      "source_status": "Apollo 870张统一预处理2%预算78候选、3/3已知目标；16个非Apollo事件候选显示高亮连通域特征有潜力，但阈值为标签后探索。"
+      "source_status": "Apollo 870张复测；NASA ISS 16事件候选；Spritacular 30条TLE平台verified观测。TLE样本中红色差/红色连通域较高频残差更有区分信号，但无同域负样本。"
     },
     {
       "id": "R04",
       "title": "连续帧与事件簇关联",
       "type": "temporal_spatial",
       "evidence_level": "PARTIAL / exploratory",
-      "source_status": "16事件序列时序正残差：caption tier Top-1 2/5、Top-3 3/5；manual-feature tier Top-3 3/3；ML tier 6个成功配准样本Top-1 2/6、Top-3 4/6，2个配准失败。"
+      "source_status": "NASA ISS序列配准结果有限；Spritacular样本选取一簇一观测/一日期，事件簇仍为操作性定义。"
     },
     {
       "id": "R05",
@@ -47,21 +47,21 @@
       "title": "成本、召回与候选质量审计",
       "type": "evaluation",
       "evidence_level": "PARTIAL",
-      "source_status": "Colab 2 CPU、无GPU；下载约306.9MB；0 LLM调用/Token；Drive 26项独立MD5核验PASS。"
+      "source_status": "Spritacular 30张压缩图共4,967,109 bytes；0 LLM调用、0 Token；仅归档派生特征和粗粒度元数据，Drive 7/7 MD5核验PASS。"
     },
     {
       "id": "R07",
       "title": "独立证据与人工复核",
       "type": "validation",
-      "evidence_level": "部分外部报道/专家意见",
-      "source_status": "新闻交叉核查已有；复现候选证据卡未建立"
+      "evidence_level": "PARTIAL",
+      "source_status": "Spritacular公开Gallery提供平台verified状态与故事说明，但不等同NASA独立科学真值；政策要求研究致谢并在发表前联系项目团队。"
     },
     {
       "id": "R08",
       "title": "跨任务与跨相机泛化",
       "type": "evaluation",
-      "evidence_level": "PARTIAL / exploratory",
-      "source_status": "16个非Apollo事件候选、64张邻帧、80张图像：5 caption、3 manual-feature、8 NASA ML-feature。ML标签非独立真值；标签后探索，留任务/留相机泛化未验收。"
+      "evidence_level": "PARTIAL / cross-camera exploratory",
+      "source_status": "30条Spritacular TLE观测覆盖21国家代码、26种相机类型；ISS067 100张仅为异域控制，尚无同相机夜空负样本或留相机测试。"
     }
   ],
   "edges": [
@@ -169,8 +169,12 @@
     "三例非Apollo事件的Top-K仅为探索性结果，不得外推为通用召回率",
     "8事件样本特征/阈值为标签后探索，不能作为预注册盲测或通用Recall",
     "NASA ML-feature tier不是独立人工真值，不得与caption tier混合估计总体Recall",
-    "16事件候选仍为标签后探索，不是预注册盲测"
+    "16事件候选仍为标签后探索，不是预注册盲测",
+    "Spritacular平台verified状态不等同NASA独立科学真值",
+    "Spritacular图片不得再分发；研究发表前按项目政策联系团队",
+    "无同相机负样本时不得报告TLE检测Precision、FPR或未知事件发现概率",
+    "NASA ISS地球摄影只作异域控制，不得冒充地面夜空同域负样本"
   ],
-  "claim_index": "claims.md (C001-C004)",
+  "claim_index": "claims.md (C001-C007)",
   "reading_path": "reading-path.md"
 }
