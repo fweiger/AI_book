@@ -1,5 +1,12 @@
 # TOPIC-022 · 变更日志
 
+## 0.2.2 — 2027-01-01 扩展至16个非 Apollo 事件候选
+- 新增8个 NASA Gateway 的 ML LIGHTNING 标签候选，每个配同任务邻帧；累计16个事件帧、64张邻帧、80张图像。
+- 标签分层为5个 caption、3个 manual-feature、8个 ML-feature；明确ML tier不是独立人工真值。
+- Caption tier 连通域特征 Top-3 5/5；ML tier 连通域 t20 Top-3 6/8；后两者均为标签后探索，不可外推为总体召回。
+- ML tier 时序配准 6/8 成功，2个低纹理序列未评分；成功样本 Top-1 2/6、Top-3 4/6。
+- 新增5个16事件清单/特征/时序/摘要文件，Drive独立大小与MD5核验5/5 PASS。
+
 ## 0.2.1 — 2027-01-01 扩展到8个非 Apollo 事件
 - 新增 ISS025-E-11794、ISS040-E-81424、ISS066-E-25062 三个事件序列；累计8个事件帧、32张邻帧、40张图像。
 - 分为5个caption tier和3个manual-feature tier。
