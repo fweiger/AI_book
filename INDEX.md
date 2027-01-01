@@ -1,6 +1,6 @@
 # AI_book · 全仓研究专题与项目索引
 
-> 快照：2026-11-15（北京时间）。索引同时覆盖 `main` 已入库资料、GitHub Issue 研究入口和未合并 PR。**被索引不代表结论成立或研究完成。**
+> 快照：2027-01-01（北京时间）。索引同时覆盖 `main` 已入库资料、GitHub Issue 研究入口和未合并 PR。**被索引不代表结论成立或研究完成。**
 > 详细进度、验收和最新变更以各 Issue / PR 为准；本文件是导航，不复制另一份研究进度账本。
 
 ## 读懂状态
@@ -45,6 +45,7 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 | TOPIC-014 | [四论与哲学思想体系：本体论、认识论、价值论、方法论的关系及哲学史比较 #66](https://github.com/fweiger/AI_book/issues/66) | [V1.2 草稿 PR #67](https://github.com/fweiger/AI_book/pull/67)：朱熹31B短评已在《晦菴集》卷48获原著回证，局部赞同不证明全论转向；27候选主张、31节点/130关系，署期及独立学术复核未完成 · [入库文档](topics/philosophical-system-four-domains/README.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-017 | [个人全基因组 WGS：开源工具、基因组研究、古 DNA 与医学证据 #72](https://github.com/fweiger/AI_book/issues/72) | [研究目录（Draft）](topics/wgs-open-genomics/README.md) · [32 开源项目](topics/wgs-open-genomics/open-source-projects.md) · [论文与权威来源](topics/wgs-open-genomics/sources.md) | `MAIN · RESEARCH_DRAFT` |
 | TOPIC-019 | [前沿AI为什么需要降速？递归自我改进、可控性与竞争治理 #78](https://github.com/fweiger/AI_book/issues/78) | [M0 原始资料与研究草稿](topics/frontier-ai-pacing/README.md) | `MAIN · RESEARCH_DRAFT` |
+| TOPIC-022 | [大规模数据小概率事件发现 #160](https://github.com/fweiger/AI_book/issues/160) | [研究草稿 PR #162](https://github.com/fweiger/AI_book/pull/162) · [专题工作区](topics/rare-event-discovery/README.md) | `DRAFT · EXPERIMENTAL_PARTIAL` |
 
 **TOPIC-009 编号保留，不列为在库研究。** 睡眠科学专题曾经合并至公开仓库，但已通过 [2026-11-14 迁出提交 37f5189](https://github.com/fweiger/AI_book/commit/37f518998fb3a86ed6a3a2ef9dda56e054bfb3f0) 从公开 `main` 删除；不要从历史 PR 复制内容来恢复，也不要重复使用该编号。
 
