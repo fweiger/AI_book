@@ -1,0 +1,62 @@
+# TOPIC-022 · 大规模数据小概率事件发现：低成本级联检索与选择性推理
+
+- 创建于：2027-01-01
+- topic_version：0.1.0；状态：SOURCE_AUDIT_PARTIAL（新闻与数据源初查完成，实测尚未开始）
+- 形态：问题驱动研究专题 + 可复现方法试验；不是已验证的通用方法产品。
+- 规范研究任务：[AI_book #160](https://github.com/fweiger/AI_book/issues/160)；管理记录：[ #161](https://github.com/fweiger/AI_book/issues/161)。
+
+## 核心问题
+
+**面对 TB/PB 级数据，如何先用低成本数据检索与传统计算缩小搜索空间，再用极少量高成本模型调用发现并验证低概率事件，同时控制漏检？**
+
+本专题以 Apollo 8 三张连续照片中的疑似核试验闪光为案例。目标不是猜测 Claude Opus 5.6 的内部实现，而是用公开数据复现相同发现结果，并测量我们自己的资源成本。
+
+## 当前核心判断（研究假设，不是已验证结论）
+
+采用 coarse-to-fine cascade：
+
+1. 数据源与目录发现：先找到可查询的数据源，不下载整个数据湖。
+2. 元数据/时空粗筛：按任务、时间、地理范围、设备、帧序列和已有标签缩小范围。
+3. 廉价批量视觉计算：缩略图、亮度分布、局部对比度、异常区域、去重、连续帧变化。
+4. 候选事件聚合：将相邻帧、相邻时空位置的异常聚成候选事件。
+5. 选择性模型推理：只把少量高排名候选及上下文交给便宜视觉模型；疑难样本才升级 Opus。
+6. 独立验证：人工复核、历史事件记录、时空关系、替代解释和反证。
+7. 成本审计：记录数据字节、I/O、CPU/GPU、模型调用、Token、费用、人工时间和漏检。
+
+## 必须并行评估的两种搜索路线
+
+- **A：已知事件驱动的反向搜索**。从已知事件记录建立时间/地点候选，再寻找当时可能观测到它的数据。成本低，适合复现已知事件；不能证明发现未知事件。
+- **B：盲异常发现**。不依赖事件标签，对明确界定的数据全集做异常排序，保留无标签和未编目数据。它才检验未知小概率事件发现能力。
+
+两条路线不得混用一个 Recall 结果。
+
+## Apollo 8 最小基准
+
+- 目标序列：AS08-16-2650、AS08-16-2651、AS08-16-2652。
+- ApolloSpace 的 Magazine 16/A 页面列出 75 张彩色照片，编号范围 2581–2658；75 张数量与总字节量仍需下载清单后核实。
+- 公开原图为 4400×4600；已查到的单张文件约 1.84 MB。整卷约 135 MB 只是粗估，不是实测。
+- NASA Gateway 可选 AS08 任务并支持 Mission-Roll-Frame / 帧范围检索；NASA Photos Database API 文档公开了 frames、images、nadir、mlfeat、mlcoord 等表。
+- 不能因为目标三帧已知就只筛这三张；最小实验必须对整卷候选集盲排序，才能计算 Top-K。
+
+## 数据源入口
+
+- [NASA Gateway 宇航员地球摄影检索](https://eol.jsc.nasa.gov/searchphotos/)：AS08 任务、Photo ID 与帧范围检索。
+- [NASA Photos Database API](https://eol.jsc.nasa.gov/SearchPhotos/PhotosDatabaseAPI/)：元数据、图像文件路径/尺寸/字节数、已有 ML 特征和坐标字段。API key 免费申请但需邮件申请；网页检索可先用于目录核对。
+- [NASA Apollo 8 摄影分析报告](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/pdf/as08-analysis_photography_visual_obs.pdf)：官方胶卷/帧号及摄影记录。
+- [Apollo Flight Journal Magazine 16/A 索引](https://www.apollojournals.org/afj/ap08fj/photos/16-a.html)：逐帧目录。
+- [ApolloSpace Magazine 16/A 图像集](https://apollospace.com/images/apollo-missions/apollo-8/apollo-8-magazine-16a/)：画廊及整卷下载入口。
+- [LPI Apollo Image Atlas：EARTH 检索](https://www.lpi.usra.edu/resources/apollo/search/descrip/?search=earth&startrow=141)：历史影像描述索引。
+- [原始研究者公开说明的新闻转述](https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546)：仅披露其要求 Opus 搜索太空地球影像中的核试验迹象；没有 Token/算力/工具链数据。
+
+## 当前证据边界
+
+- Opus 5.6 实际 Token、调用次数、扫描图片数、GPU/CPU、耗时、费用：UNKNOWN。
+- Claude 的内部搜索路径：UNKNOWN；不把我们的算法设计写成作者真实实现。
+- Apollo 8 Magazine 16/A 全量文件清单、实际总字节数：NOT_RUN。
+- 传统视觉筛选、选择性模型调用、候选召回和成本账本：NOT_RUN。
+
+## 工作入口
+
+- [研究问题](questions.md) · [候选主张](claims.md) · [知识地图](knowledge-map.md) · [阅读路径](reading-path.md)
+- [研究下一步](NEXT.md) · [对话/研究记录](sessions/README.md) · [变更日志](CHANGELOG.md)
+- 详细 Goal、Scope、AC 和执行合同见 [Issue #160](https://github.com/fweiger/AI_book/issues/160)。

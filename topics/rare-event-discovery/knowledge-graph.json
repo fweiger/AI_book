@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "topic_version": "0.1.0",
+  "topic_id": "TOPIC-022",
+  "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
+  "source_level": "Apollo 8 新闻事实和公开数据入口已初步核查；实际影像清单、下载字节量、传统视觉筛选和模型 Token 实测尚未完成",
+  "books": [],
+  "related_books": [],
+  "nodes": [
+    {
+      "id": "R01",
+      "title": "数据源发现与可追溯索引",
+      "type": "data",
+      "evidence_level": "设计/待实测",
+      "source_status": "NASA API 文档已核验；AS08 实际查询未运行"
+    },
+    {
+      "id": "R02",
+      "title": "元数据与时空粗筛",
+      "type": "retrieval",
+      "evidence_level": "设计/待实测",
+      "source_status": "任务/胶卷/帧号检索能力已核验；候选缩减量未知"
+    },
+    {
+      "id": "R03",
+      "title": "廉价视觉异常排序",
+      "type": "algorithm",
+      "evidence_level": "假设/待实测",
+      "source_status": "尚未下载全卷或运行算法"
+    },
+    {
+      "id": "R04",
+      "title": "连续帧与事件簇关联",
+      "type": "temporal_spatial",
+      "evidence_level": "设计/待实测",
+      "source_status": "目标三帧序列已知；配准与时空验证未运行"
+    },
+    {
+      "id": "R05",
+      "title": "选择性模型推理",
+      "type": "inference",
+      "evidence_level": "设计/待实测",
+      "source_status": "Opus 实际 Token 未披露；复现调用尚未运行"
+    },
+    {
+      "id": "R06",
+      "title": "成本、召回与候选质量审计",
+      "type": "evaluation",
+      "evidence_level": "验收要求/待实测",
+      "source_status": "尚无实际成本账本或标注集"
+    },
+    {
+      "id": "R07",
+      "title": "独立证据与人工复核",
+      "type": "validation",
+      "evidence_level": "部分外部报道/专家意见",
+      "source_status": "新闻交叉核查已有；复现候选证据卡未建立"
+    }
+  ],
+  "edges": [
+    {
+      "source": "R01",
+      "target": "R02",
+      "relation": "提供可查询元数据"
+    },
+    {
+      "source": "R02",
+      "target": "R03",
+      "relation": "缩小视觉处理范围"
+    },
+    {
+      "source": "R03",
+      "target": "R04",
+      "relation": "输出异常候选"
+    },
+    {
+      "source": "R04",
+      "target": "R05",
+      "relation": "只提交少量候选"
+    },
+    {
+      "source": "R05",
+      "target": "R07",
+      "relation": "提出待验证解释"
+    },
+    {
+      "source": "R07",
+      "target": "R06",
+      "relation": "提供质量与误报证据"
+    },
+    {
+      "source": "R06",
+      "target": "R02",
+      "relation": "反馈阈值与预算"
+    }
+  ],
+  "reading_paths": [
+    {
+      "id": "Q01",
+      "name": "数据源与元数据检索",
+      "nodes": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "id": "Q02",
+      "name": "盲异常候选发现",
+      "nodes": [
+        "R02",
+        "R03",
+        "R04"
+      ]
+    },
+    {
+      "id": "Q03",
+      "name": "选择性推理与独立验证",
+      "nodes": [
+        "R04",
+        "R05",
+        "R07"
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "成本与召回审计",
+      "nodes": [
+        "R03",
+        "R05",
+        "R06"
+      ]
+    }
+  ],
+  "constraints": [
+    "不得将 Opus 未公开的检索路径、Token、算力或费用写成事实",
+    "已知事件驱动反向检索与未知事件盲异常发现必须分开评价",
+    "优先元数据、缩略图和低成本算法；仅对候选下载高分辨率原图",
+    "不以降低 Token 为由牺牲召回率；无标注集不得声称真实 Recall",
+    "不为模拟 PB 级数据而无意义下载全库"
+  ],
+  "claim_index": "claims.md (C001-C002)",
+  "reading_path": "reading-path.md"
+}
