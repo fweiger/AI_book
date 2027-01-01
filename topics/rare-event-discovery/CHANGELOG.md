@@ -1,5 +1,13 @@
 # TOPIC-022 · 变更日志
 
+## 0.2.0 — 2027-01-01 Colab 实测与跨任务小样本
+- 申请 Colab 新实例并实际运行 Apollo 8 870 张、ISS067 随机 100 张及 3 个 NASA 已标注瞬态事件序列。
+- 统一预处理后 Apollo 1%预算候选 18 张、目标命中 0/3；2%预算 78 张、命中 3/3；5%预算 141 张、命中 3/3。阈值已知标签校准，非独立盲测。
+- 非 Apollo 正例三张：单帧残差 Top-1 1/3、Top-3 2/3；高亮连通域面积 Top-1 2/3、Top-3 3/3；简单时序正残差 Top-1 0/3、Top-3 1/3。
+- ISS067 随机样本单帧地平线假阳性在序列残差排序中从第1降至第4；无标签数据不估计 Recall/Precision。
+- 0 次 LLM 调用、0 Token、无 GPU；下载约306.9 MB。Drive 工具包与结果文件共26项独立核验 PASS。
+- 固化 label-free 核心代码 v0.1.0；通用未知事件发现仍 UNKNOWN，后续扩充至少30个标注事件并做留任务/留相机测试。
+
 ## 0.1.2 — 2027-01-01 数据目录计数冲突与 NASA API 漏项风险
 - 发现 Apollo 8 Hasselblad 数量存在来源冲突：March to the Moon 870 张、LPI 70mm Hasselblad Catalog 865 张、ApolloSpace 866 exposures。暂停将 870 作为唯一已核实样本数；下一步按 mission-roll-frame 建逐帧 manifest。
 - NASA API 文档说明 frames 仅有人工编目照片，大多数照片未编目并在 nadir 表；多表 return 使用 inner join。必须分开查询 cataloged 与 uncataloged 路径再合并，避免系统性漏掉未编目影像。

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "topic_version": "0.1.1",
+  "topic_version": "0.2.0",
   "topic_id": "TOPIC-022",
   "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
-  "source_level": "NASA Gateway 与 March to the Moon 任务/相机目录已核实；Apollo 8 Hasselblad 870 张任务集已定位；Metric/Panoramic 两类原始影像量级可粗估约83.3TB，但Hasselblad逐文件raw字节量、视觉筛选和模型Token实测尚未完成",
+  "source_level": "Apollo 8 870张、ISS067随机100张及3个NASA已标注事件序列已在Colab运行；统一预处理Apollo 2%预算3/3已知目标命中；跨任务仅3正例，通用召回仍UNKNOWN",
   "books": [],
   "related_books": [],
   "nodes": [
@@ -25,29 +25,29 @@
       "id": "R03",
       "title": "廉价视觉异常排序",
       "type": "algorithm",
-      "evidence_level": "假设/待实测",
-      "source_status": "尚未下载 870 张影像或运行算法"
+      "evidence_level": "PARTIAL / exploratory",
+      "source_status": "870张Apollo缩略图已运行；统一预处理2%预算+帧扩展78候选、3/3已知目标；1%预算0/3。另有15张外部已知事件小样本。"
     },
     {
       "id": "R04",
       "title": "连续帧与事件簇关联",
       "type": "temporal_spatial",
-      "evidence_level": "设计/待实测",
-      "source_status": "目标三帧序列已知；配准与时空验证未运行"
+      "evidence_level": "PARTIAL / exploratory",
+      "source_status": "SIFT/RANSAC序列配准已运行；简单时序正残差未稳定提高正例排序，但将ISS067地平线假阳性由单帧Top-1降至序列第4。"
     },
     {
       "id": "R05",
       "title": "选择性模型推理",
       "type": "inference",
       "evidence_level": "设计/待实测",
-      "source_status": "Opus 实际 Token 未披露；复现调用尚未运行"
+      "source_status": "本轮未调用LLM，0 Token；选择性推理策略仍NOT_RUN。"
     },
     {
       "id": "R06",
       "title": "成本、召回与候选质量审计",
       "type": "evaluation",
-      "evidence_level": "验收要求/待实测",
-      "source_status": "尚无实际成本账本或标注集"
+      "evidence_level": "PARTIAL",
+      "source_status": "Colab 2 CPU、无GPU；下载约306.9MB；0 LLM调用/Token；Drive 26项独立MD5核验PASS。"
     },
     {
       "id": "R07",
@@ -60,8 +60,8 @@
       "id": "R08",
       "title": "跨任务与跨相机泛化",
       "type": "evaluation",
-      "evidence_level": "设计/待实测",
-      "source_status": "NASA Gateway提供跨任务地球摄影入口；尚未获取非Apollo测试集"
+      "evidence_level": "PARTIAL / small labelled sample",
+      "source_status": "ISS067随机100张+3个NASA已标注事件序列；只有3个正例，真实跨任务Recall/Precision仍不可估计。"
     }
   ],
   "edges": [
@@ -164,8 +164,10 @@
     "优先元数据、缩略图和低成本算法；仅对候选下载高分辨率原图",
     "不以降低 Token 为由牺牲召回率；无标注集不得声称真实 Recall",
     "不为模拟 PB 级数据而无意义下载全库",
-    "Apollo开发集的已知目标帧必须从调参中隔离；跨任务盲测必须使用非Apollo独立数据"
+    "Apollo开发集的已知目标帧必须从调参中隔离；跨任务盲测必须使用非Apollo独立数据",
+    "Apollo 2%预算命中3/3是在已知目标标签条件下校准，不得称为独立盲测",
+    "三例非Apollo事件的Top-K仅为探索性结果，不得外推为通用召回率"
   ],
-  "claim_index": "claims.md (C001-C002)",
+  "claim_index": "claims.md (C001-C004)",
   "reading_path": "reading-path.md"
 }
