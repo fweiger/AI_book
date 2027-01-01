@@ -5,7 +5,7 @@
 2. NASA Photos Database API 文档：核对 frames/images/nadir/mlfeat/mlcoord 字段和下载 URL 规则。
 3. NASA Apollo 8 Photography Analysis 与 Apollo Flight Journal：逐帧核对胶卷、序列和任务记录。
 4. [March to the Moon Apollo gallery](https://tothemoon.im-ldi.com/gallery/Apollo)：核实 Apollo 8 Hasselblad 500EL 70mm 的 870 张任务级影像目录。
-5. [March to the Moon About the Scans](https://tothemoon.im-ldi.com/about)：核实 raw scan 与 processed derivative 的分辨率、位深、体量和许可边界。
+5. [March to the Moon About the Scans](https://tothemoon.im-ldi.com/about)：核实 raw scan 与 processed derivative 的分辨率、位深、体量和许可边界；Metric/Panoramic 粗估约 83.3 TB，不能把这部分体量套到 Hasselblad。
 6. ApolloSpace Magazine 16/A 与 LPI Apollo Image Atlas：构建胶卷级 75 张子集清单。
 
 ## 第二阶段：算法来源

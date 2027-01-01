@@ -3,7 +3,7 @@
   "topic_version": "0.1.0",
   "topic_id": "TOPIC-022",
   "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
-  "source_level": "NASA Gateway 和 March to the Moon 任务/相机目录已核实；Apollo 8 Hasselblad 870 张任务级集合已定位；原始文件字节量、传统视觉筛选和模型 Token 实测尚未完成",
+  "source_level": "NASA Gateway 与 March to the Moon 任务/相机目录已核实；Apollo 8 Hasselblad 870 张任务集已定位；Metric/Panoramic 两类原始影像量级可粗估约83.3TB，但Hasselblad逐文件raw字节量、视觉筛选和模型Token实测尚未完成",
   "books": [],
   "related_books": [],
   "nodes": [
@@ -12,14 +12,14 @@
       "title": "数据源发现与可追溯索引",
       "type": "data",
       "evidence_level": "设计/待实测",
-      "source_status": "NASA Gateway API 与 March to the Moon 目录已核验；Apollo 8 Hasselblad 870 张任务集已定位，逐文件元数据未导出"
+      "source_status": "全局目录25,800条记录；Apollo 8 Hasselblad 870张；Metric/Panoramic约83.3TB为估算，Hasselblad raw字节量未知"
     },
     {
       "id": "R02",
       "title": "元数据与时空粗筛",
       "type": "retrieval",
       "evidence_level": "设计/待实测",
-      "source_status": "AS08/roll/frame 与相机目录可用于粗筛；实际候选缩减量未知"
+      "source_status": "任务/相机/胶卷元数据可排除无关相机系统；候选压缩量未实测"
     },
     {
       "id": "R03",

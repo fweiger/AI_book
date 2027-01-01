@@ -30,6 +30,16 @@
 
 两条路线不得混用一个 Recall 结果。
 
+## 为什么整个原始档案可能很大，但本案例不需要全量扫描
+
+About the Scans 页面列出的不同相机系统体量差异很大：
+- Metric：10,153 帧，约 1.3 GB/帧；
+- Panoramic：4,612 帧，约 1.9 GB/瓦片、每幅 8 瓦片；
+- 仅这两类按公布数量和单文件/瓦片体量相乘，粗略约 **83.3 TB**（Metric 约 13.2 TB + Panoramic 约 70.1 TB）。这是量级估算，不是下载账单或精确清单；未包含 Hasselblad。
+- 全项目约 20,000 张 Hasselblad 照片；Apollo 8 Hasselblad 500EL 70mm 子集为 870 张。Hasselblad raw scan 的单文件大小尚未公开核实。
+
+这说明“整个航天影像库可能很大”是合理的，但本案例的关键不是压缩 83 TB 图像，而是先通过相机/任务/胶卷元数据排除不相关的 Metric、Panoramic 等数据，只对相关的 Hasselblad 影像做筛选。对已知事件路线，事件时间和任务窗口还可进一步缩小范围；盲异常路线则不能使用事件日期作为过滤条件。
+
 ## Apollo 8 最小基准与真实搜索空间
 
 - [March to the Moon 的 Apollo 相机目录](https://tothemoon.im-ldi.com/gallery/Apollo)列出 Apollo 8 Hasselblad 500EL 70mm 影像 **870 张**；这才是本专题第一阶段的完整任务级盲筛选集。
