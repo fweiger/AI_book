@@ -3,6 +3,15 @@
 ## 起始问题
 如何用极少高成本模型调用，在海量数据中筛出极少数小概率事件候选，并把这次 Apollo 8 发现转化为可复现方法。
 
+## 2027-01-01 21:00 继续：数据清单计数与 API 漏项审计
+- 实时再次查询 Colab：sessions=[]；active jobs total=0；全局 compute overview 显示 colab=[]。无可见闲置实例，本轮未提交计算。
+- March to the Moon Apollo gallery 显示 Apollo 8 Hasselblad 500EL 70mm 为 870 张。
+- LPI 70mm Hasselblad Image Catalog 显示 Apollo 8 为 865 张。
+- ApolloSpace Apollo 8 页面写 866 exposures（589 B&W + 276 color 的文字相加为 865；七卷页面所列数量也应另行核对）。因此 870/865/866 存在口径/计数冲突，不能直接把 870 作为最终 manifest N。
+- ApolloSpace 提供 NASA 1969 Apollo 8 70mm Photo Indices PDF，按胶卷/帧号列出曝光目录，可作为对账基准。
+- NASA Photos Database API 文档说明：frames 仅存人工编目照片，大多数照片未编目；未编目记录在 nadir。多表 return 要求各表均有记录，采用 inner join。若 frames 与 images 一次联接，会漏掉无 frames 记录的照片。应分别查询 frames+images 与 nadir+images，再按 mission-roll-frame 合并。
+- NASA API images 表提供 directory、filename、width、height、filesize、annotated、cropped；下载 URL 可按文档格式由 directory+filename 组成。API key 免费但需邮件申请。
+
 ## 已核实
 - March to the Moon Apollo 相机目录显示 Apollo 8 Hasselblad 500EL 70mm 有 870 张影像；全局检索页显示 25,800 条 Mercury/Gemini/Apollo 目录记录。
 - 75 张彩色照片只属于 Magazine 16/A 胶卷子集，不能代表 Apollo 8 全任务影像。任务级盲筛选集应为 870 张，75 张用于胶卷级小样本复现。

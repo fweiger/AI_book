@@ -1,5 +1,11 @@
 # TOPIC-022 · 变更日志
 
+## 0.1.2 — 2027-01-01 数据目录计数冲突与 NASA API 漏项风险
+- 发现 Apollo 8 Hasselblad 数量存在来源冲突：March to the Moon 870 张、LPI 70mm Hasselblad Catalog 865 张、ApolloSpace 866 exposures。暂停将 870 作为唯一已核实样本数；下一步按 mission-roll-frame 建逐帧 manifest。
+- NASA API 文档说明 frames 仅有人工编目照片，大多数照片未编目并在 nadir 表；多表 return 使用 inner join。必须分开查询 cataloged 与 uncataloged 路径再合并，避免系统性漏掉未编目影像。
+- 增加 NASA 1969 Apollo 8 70mm Photo Indices PDF 作为逐帧原始目录交叉核对来源。
+- 最新 Colab 仍无可见闲置实例；本轮继续只做数据源与输入清单核验，没有提交计算。
+
 ## 0.1.1 — 2027-01-01 跨任务泛化验收
 - 根据用户最新要求，明确两阶段设计：Apollo 8 870 张作为编码开发集；同一冻结代码迁移到 NASA Gateway 的非 Apollo 任务影像做跨任务盲测。
 - 将目标三帧从 Apollo 开发/调参集隔离，避免已知答案泄漏；锁定代码后才评估目标 Top-K。

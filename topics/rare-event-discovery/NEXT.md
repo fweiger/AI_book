@@ -11,7 +11,7 @@
 ## 执行顺序
 1. 通过 March to the Moon / NASA Gateway 获取 Apollo 8 Hasselblad 500EL 70mm 的 870 张完整目录；同时核对 Magazine 16/A 75 张子集。
 2. 通过 NASA Gateway 获取至少一个非 Apollo 任务的地球摄影目录（优先 ISS），构建独立跨任务测试清单；保留无描述/未编目影像。
-3. 记录每张图的实际字节数、分辨率、raw/processed 状态、许可、下载时间和来源 URL；不要用压缩 JPEG 估算 raw scan。
+3. NASA API 的 frames 只覆盖人工编目照片，nadir 覆盖未编目照片；分别查询两类后合并。不要因多表 inner join 漏掉未编目记录。\n4. 记录每张图的实际字节数、分辨率、raw/processed 状态、许可、下载时间和来源 URL；不要用压缩 JPEG 估算 raw scan。
 4. 在 Apollo 8 开发样本（排除目标三帧）上运行 metadata-only 与 cheap-CV 两组基线；冻结算法、参数和版本。
 5. 对隔离的三张目标帧做一次排序，记录 Top-1/3/5/10、候选压缩比、误报和资源消耗。
 6. 不修改代码/参数，将其应用到非 Apollo 任务数据；按任务/相机分层抽查候选，评估跨任务稳定性。

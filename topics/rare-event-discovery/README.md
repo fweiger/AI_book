@@ -74,15 +74,24 @@ About the Scans 页面列出的不同相机系统体量差异很大：
 ## 数据源入口
 
 - [NASA Gateway 宇航员地球摄影检索](https://eol.jsc.nasa.gov/searchphotos/)：AS08 任务、Photo ID 与帧范围检索。
-- [NASA Photos Database API](https://eol.jsc.nasa.gov/SearchPhotos/PhotosDatabaseAPI/)：元数据、图像文件路径/尺寸/字节数、已有 ML 特征和坐标字段。API key 免费申请但需邮件申请；网页检索可先用于目录核对。
+- [NASA Photos Database API](https://eol.jsc.nasa.gov/SearchPhotos/PhotosDatabaseAPI/)：元数据、图像文件路径/尺寸/字节数、已有 ML 特征和坐标字段。API key 免费申请但需邮件申请。重要限制：NASA 文档说明大多数照片尚未人工编目；frames 只包含已编目照片，nadir 包含未编目照片。多表 return 会做 inner join，必须分别查询 frames/images 与 nadir/images 后按 mission-roll-frame 合并，否则会漏掉未编目照片。
 - [NASA Apollo 8 摄影分析报告](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/pdf/as08-analysis_photography_visual_obs.pdf)：官方胶卷/帧号及摄影记录。
 - [Apollo Flight Journal Magazine 16/A 索引](https://www.apollojournals.org/afj/ap08fj/photos/16-a.html)：逐帧目录。
-- [March to the Moon — Apollo 相机/任务目录](https://tothemoon.im-ldi.com/gallery/Apollo)：Apollo 8 Hasselblad 500EL 70mm 870 张影像目录。
+- [March to the Moon — Apollo 相机/任务目录](https://tothemoon.im-ldi.com/gallery/Apollo)：Apollo 8 Hasselblad 500EL 70mm 页面计数 870 张；与 LPI 865、ApolloSpace 866 exposures 不一致，必须先逐帧对账。
 - [March to the Moon — 全局影像检索](https://tothemoon.im-ldi.com/search?page=249)：全局目录分页，显示 25,800 条记录。
 - [March to the Moon — 原始胶片扫描说明与许可](https://tothemoon.im-ldi.com/about)：扫描设备、分辨率、位深、原始文件体量边界及使用政策。
 - [ApolloSpace Magazine 16/A 图像集](https://apollospace.com/images/apollo-missions/apollo-8/apollo-8-magazine-16a/)：目标 75 张彩色照片的胶卷级子集。
 - [LPI Apollo Image Atlas：EARTH 检索](https://www.lpi.usra.edu/resources/apollo/search/descrip/?search=earth&startrow=141)：历史影像描述索引。
 - [原始研究者公开说明的新闻转述](https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546)：仅披露其要求 Opus 搜索太空地球影像中的核试验迹象；没有 Token/算力/工具链数据。
+
+## 数据清单计数冲突与 API 查询注意事项
+
+- March to the Moon Apollo 8 Hasselblad 500EL 页面计数 870。
+- LPI 70mm Hasselblad Catalog 的 Apollo 8 计数 865。
+- ApolloSpace Apollo 8 页面写总计 866 exposures，并列出 7 卷（卷页计数之和需另行核算）。
+- NASA 1969 Apollo 8 70mm Photo Indices PDF 是按胶卷/帧号列出的原始目录，可作为逐帧核对依据。
+- 三种数字可能来自影像条目、曝光数、目录收录范围或缺帧/重复/派生文件差异；目前不推测原因。建立 manifest 时以唯一 mission-roll-frame 为主键，逐源保留存在/缺失状态与 URL，再确定实际样本 N。
+- NASA Gateway API 明确说明 frames 只含人工编目照片，大多数照片未编目并存于 nadir 表；return 跨多表时要求每张照片在所有 return 表都有记录（inner join）。所以不能把 frames+images 一次联接当成完整宇航员影像全集；必须分别取 cataloged 与 uncataloged 两条路径，再按 mission-roll-frame 去重合并。
 
 ## 当前证据边界
 

@@ -1,7 +1,7 @@
 # TOPIC-022 · 阅读与复现路径
 
 ## 第一阶段：原始资料与数据目录
-1. NASA Gateway Search Photos：确认 AS08、Photo ID、帧范围检索能力。
+1. NASA Gateway Search Photos：确认 AS08、Photo ID、帧范围检索能力；注意大多数照片未编目，frames 与 nadir 必须分开查询。
 2. NASA Photos Database API 文档：核对 frames/images/nadir/mlfeat/mlcoord 字段和下载 URL 规则。
 3. NASA Apollo 8 Photography Analysis 与 Apollo Flight Journal：逐帧核对胶卷、序列和任务记录。
 4. [March to the Moon Apollo gallery](https://tothemoon.im-ldi.com/gallery/Apollo)：核实 Apollo 8 Hasselblad 500EL 70mm 的 870 张任务级影像目录。
