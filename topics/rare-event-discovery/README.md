@@ -154,3 +154,22 @@ NASA 公开说明提供三个正例：ISS036-E-22863（闪电）、ISS044-E-4521
 - [研究问题](questions.md) · [候选主张](claims.md) · [知识地图](knowledge-map.md) · [阅读路径](reading-path.md)
 - [研究下一步](NEXT.md) · [对话/研究记录](sessions/README.md) · [变更日志](CHANGELOG.md)
 - 详细 Goal、Scope、AC 和执行合同见 [Issue #160](https://github.com/fweiger/AI_book/issues/160)。
+
+
+## 2027-01-01 非 Apollo 事件样本扩展
+
+在此前 3 个事件样本基础上，新增 ISS025-E-11794、ISS040-E-81424、ISS066-E-25062。累计 8 个事件帧、32 张同卷邻帧、40 张图像：
+- Caption tier 5 个：ISS036-E-22863、ISS040-E-81424、ISS044-E-45215、ISS066-E-25062、ISS071-E-234765。
+- Manual-feature tier 3 个：ISS006-E-32170、ISS025-E-11794、ISS030-E-265035；来自 NASA Gateway Features 字段，无描述性 caption。
+
+每组五帧内排名：
+| 方法 | Caption Top-1 | Caption Top-3 | Manual-feature Top-1 | Manual-feature Top-3 |
+|---|---:|---:|---:|---:|
+| 单帧局部残差 p99.9 | 1/5 | 3/5 | 1/3 | 2/3 |
+| 高亮连通域面积（阈值20、组件>1000px） | 4/5 | 5/5 | 1/3 | 2/3 |
+| 高亮连通域面积（阈值40、组件>1000px） | 5/5 | 5/5 | 1/3 | 1/3 |
+| 序列正残差 | 2/5 | 3/5 | 0/3 | 3/3 |
+
+以上特征和阈值均为观察标签后的探索性比较，非预注册盲测；阈值40的5/5尤其可能过拟合。邻帧不保证绝对无事件，不能作为严格负例。真实未知事件召回率仍 UNKNOWN。
+
+新增数据及报告已归档至 [Drive RUN-20270101-211410](https://drive.google.com/drive/folders/1W1EmaED2m8dsAEZfC8BeThXWd65X9zHi)，5个新增文件独立 MD5 核验 PASS。
