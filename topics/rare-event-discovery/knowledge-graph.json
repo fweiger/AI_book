@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "topic_version": "0.1.0",
+  "topic_version": "0.1.1",
   "topic_id": "TOPIC-022",
   "title": "大规模数据小概率事件发现：低成本级联检索与选择性推理",
   "source_level": "NASA Gateway 与 March to the Moon 任务/相机目录已核实；Apollo 8 Hasselblad 870 张任务集已定位；Metric/Panoramic 两类原始影像量级可粗估约83.3TB，但Hasselblad逐文件raw字节量、视觉筛选和模型Token实测尚未完成",
@@ -55,6 +55,13 @@
       "type": "validation",
       "evidence_level": "部分外部报道/专家意见",
       "source_status": "新闻交叉核查已有；复现候选证据卡未建立"
+    },
+    {
+      "id": "R08",
+      "title": "跨任务与跨相机泛化",
+      "type": "evaluation",
+      "evidence_level": "设计/待实测",
+      "source_status": "NASA Gateway提供跨任务地球摄影入口；尚未获取非Apollo测试集"
     }
   ],
   "edges": [
@@ -92,6 +99,16 @@
       "source": "R06",
       "target": "R02",
       "relation": "反馈阈值与预算"
+    },
+    {
+      "source": "R06",
+      "target": "R08",
+      "relation": "验证跨任务迁移"
+    },
+    {
+      "source": "R08",
+      "target": "R03",
+      "relation": "反馈成像域差异"
     }
   ],
   "reading_paths": [
@@ -129,6 +146,16 @@
         "R05",
         "R06"
       ]
+    },
+    {
+      "id": "Q07",
+      "name": "跨任务与跨相机泛化",
+      "nodes": [
+        "R01",
+        "R03",
+        "R06",
+        "R08"
+      ]
     }
   ],
   "constraints": [
@@ -136,7 +163,8 @@
     "已知事件驱动反向检索与未知事件盲异常发现必须分开评价",
     "优先元数据、缩略图和低成本算法；仅对候选下载高分辨率原图",
     "不以降低 Token 为由牺牲召回率；无标注集不得声称真实 Recall",
-    "不为模拟 PB 级数据而无意义下载全库"
+    "不为模拟 PB 级数据而无意义下载全库",
+    "Apollo开发集的已知目标帧必须从调参中隔离；跨任务盲测必须使用非Apollo独立数据"
   ],
   "claim_index": "claims.md (C001-C002)",
   "reading_path": "reading-path.md"
