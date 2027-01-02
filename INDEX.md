@@ -144,3 +144,10 @@ TOPIC-001 的开放讨论：[玻姆力学与意识测量 #8](https://github.com/
 | TOPIC-018 | [Lean 形式化证明与跨学科可验证系统 #74](https://github.com/fweiger/AI_book/issues/74) | [Merged PR #75](https://github.com/fweiger/AI_book/pull/75) · [专题分支](https://github.com/fweiger/AI_book/tree/topic/TOPIC-018/lean-formal-verification-20261122) · [入库文档](topics/lean-formal-verification/README.md) | `MAIN · RESEARCH_DRAFT` |
 
 **编号说明**：本轮已核对 TOPIC-015、016、017 分别由 #68、#70、#72 使用；新专题使用 TOPIC-018。TOPIC-004 冲突和 TOPIC-009 迁出规则保持不变。
+
+
+## 九、全球政治与国际秩序研究（2027-01-02 候选架构）
+
+- [体系建设规范 Issue #168](https://github.com/fweiger/AI_book/issues/168)：建立全球政治与国际秩序上位分类、现有资产映射、美国国家运行框架及案例证据规则。
+- [候选架构 README](https://github.com/fweiger/AI_book/blob/topic/global-politics-international-order-20270102/topics/global-politics-international-order/README.md) · [现有资产映射](https://github.com/fweiger/AI_book/blob/topic/global-politics-international-order-20270102/topics/global-politics-international-order/existing-assets.md) · [美国—伊朗观点拆解卡](https://github.com/fweiger/AI_book/blob/topic/global-politics-international-order-20270102/topics/global-politics-international-order/cases/us-iran-2027-01-02.md)。
+- 分支：`topic/global-politics-international-order-20270102`。**候选稿未合并 main，不属于正式入库知识；** 资料盘点与事实核查仍有未完成项。
