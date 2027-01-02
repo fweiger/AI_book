@@ -36,7 +36,7 @@
 
 - fweiger/AI_book：public，默认分支 main；本轮已读 README、INDEX、AGENTS、WORKFLOW及若干专题文件/Issue。
 - fweiger/AI_book_private：private；本轮读取其 README 和 INDEX，内容与公开仓库当前导航文本一致；对政治/地缘关键词的 Issue 检索未返回候选。尚未完成 private 仓库全部目录、PR、分支与历史文件逐项审计，因此不能宣称 private 资产为零。
-- #113、#163、#168均为公开仓库 Issue；#113的Draft PR #114未合并；TOPIC-011 PR #51未合并。Issue索引或分支文件不能标记为 main 正式成果。
+- #113、#163、#168均为公开仓库 Issue；#113的Draft PR #114未合并；TOPIC-011 PR #51未合并。private main 中部分 TOPIC-005、010、011、殖民帝国案例及淮海总纲文件与 public main 对应文件 SHA 相同，属于共有底层内容；private 另有补充资料。Issue索引或分支文件不能标记为 main 正式成果。
 
 ## D. 关键结构性发现
 
